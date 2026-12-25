@@ -1,0 +1,75 @@
+[
+ {
+  "q": "ما عاصمة كازاخستان التي تغيّر اسمها إلى «نور سلطان» عام 2019، ثم استعادت اسمها السابق عام 2022؟",
+  "a": "أستانا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Astana"
+  ],
+  "fact": "Renamed Nur-Sultan in March 2019; reverted to Astana in September 2022."
+ },
+ {
+  "q": "ما الدولة الصغيرة، غير الفاتيكان، التي تحيط بها إيطاليا من كل الجهات؟",
+  "a": "سان مارينو",
+  "src": [
+   "https://en.wikipedia.org/wiki/San_Marino"
+  ],
+  "fact": "San Marino is an enclave completely surrounded by Italy."
+ },
+ {
+  "q": "فازت الرياض عام 2023 باستضافة إكسبو 2030 بعد منافسة روما ومدينة من كوريا الجنوبية. ما هذه المدينة؟",
+  "a": "بوسان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Expo_2030"
+  ],
+  "fact": "On 28 Nov 2023 Riyadh won with 119 votes over Busan (29) and Rome (17)."
+ },
+ {
+  "q": "في أي مدينة وُقّع ميثاق تأسيس مجلس التعاون لدول الخليج العربية عام 1981؟",
+  "a": "أبوظبي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council"
+  ],
+  "fact": "The GCC Charter was signed on 25 May 1981 in Abu Dhabi."
+ },
+ {
+  "q": "ما المنتجع الرئاسي الأمريكي الذي حملت اسمه الاتفاقيات الموقّعة بين مصر وإسرائيل عام 1978؟",
+  "a": "كامب ديفيد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Camp_David"
+  ],
+  "fact": "Camp David is the country retreat of the US president; the Camp David Accords date from 1978."
+ },
+ {
+  "q": "ما الاسم الرسمي منذ عام 2012 للبرج الذي يسمّيه الناس «بيغ بن» في لندن؟",
+  "a": "برج إليزابيث (Elizabeth Tower)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Big_Ben"
+  ],
+  "fact": "The tower was renamed Elizabeth Tower in 2012 for the Diamond Jubilee of Queen Elizabeth II."
+ },
+ {
+  "q": "من السياسي الأمريكي مؤلف مذكرات Hillbilly Elegy التي صارت فيلماً عام 2020، ثم أصبح نائباً للرئيس في يناير 2025؟",
+  "a": "جيه دي فانس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hillbilly_Elegy",
+   "https://en.wikipedia.org/wiki/JD_Vance"
+  ],
+  "fact": "Hillbilly Elegy is a 2016 memoir by JD Vance, adapted into a 2020 film directed by Ron Howard."
+ },
+ {
+  "q": "أي مهندس فرنسي شهير شارك في بناء الهيكل المعدني داخل تمثال الحرية في نيويورك؟",
+  "a": "غوستاف إيفل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+  ],
+  "fact": "The statue was designed by sculptor Bartholdi and its metal framework was built by Gustave Eiffel."
+ },
+ {
+  "q": "ما الدولة التي لها حدود برية مع النرويج ومع كوريا الشمالية في الوقت نفسه؟",
+  "a": "روسيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Geography_of_Russia"
+  ],
+  "fact": "Russia borders 14 countries by land, including Norway and North Korea."
+ }
+]

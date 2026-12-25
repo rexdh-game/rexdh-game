@@ -1,0 +1,134 @@
+[
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "المسجد الأقصى (الجامع القبلي)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg",
+   "https://en.wikipedia.org/wiki/Al-Aqsa_Mosque",
+   "https://ar.wikipedia.org/wiki/المصلى_القبلي"
+  ],
+  "vis": "img/q/d5b6112602a25038.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Godot13"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "جامع السلطان أحمد (المسجد الأزرق)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul",
+   "https://ar.wikipedia.org/wiki/جامع_السلطان_أحمد"
+  ],
+  "vis": "img/q/18b771309cc1cb1a.webp",
+  "license": "CC BY-SA 2.0",
+  "author": "Pedro Szekely from Los Angeles, USA"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "مسجد الحسن الثاني (الدار البيضاء)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Mosque_Hassan_Ii_2_(133662553).jpeg",
+   "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
+   "https://ar.wikipedia.org/wiki/مسجد_الحسن_الثاني"
+  ],
+  "vis": "img/q/1441038a9b29a6ce.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "Nabil Elminaoui"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "مسجد قباء",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Quba_Mosque_Full_Picture_(2024).jpg",
+   "https://en.wikipedia.org/wiki/Quba_Mosque",
+   "https://ar.wikipedia.org/wiki/مسجد_قباء"
+  ],
+  "vis": "img/q/06f6ecbb80b93a74.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Kaliper1"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "مسجد الملك فيصل (إسلام آباد)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg",
+   "https://en.wikipedia.org/wiki/Faisal_Mosque",
+   "https://ar.wikipedia.org/wiki/مسجد_الملك_فيصل"
+  ],
+  "vis": "img/q/0eb39a9060b7edeb.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Ali Mujtaba"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "مسجد محمد علي (قلعة القاهرة)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG",
+   "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque",
+   "https://ar.wikipedia.org/wiki/مسجد_محمد_علي"
+  ],
+  "vis": "img/q/1a67016625765d93.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "Ahmed Ragheb 97"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "جامع عقبة بن نافع (القيروان)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan",
+   "https://ar.wikipedia.org/wiki/جامع_عقبة_بن_نافع"
+  ],
+  "vis": "img/q/5aa8cab0945b69fb.webp",
+  "license": "CC BY-SA 2.0",
+  "author": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND"
+ },
+ {
+  "q": "ما اسم هذا الجامع التاريخي؟",
+  "a": "جامع قرطبة",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+   "https://en.wikipedia.org/wiki/Mosque–Cathedral_of_Córdoba",
+   "https://ar.wikipedia.org/wiki/كاتدرائية_قرطبة_وجامعها"
+  ],
+  "vis": "img/q/bdcf358dbce5f5ca.webp",
+  "license": "CC BY-SA 2.0",
+  "author": "Toni Castillo Quero"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "مسجد أحمد بن طولون (القاهرة)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+   "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
+   "https://ar.wikipedia.org/wiki/مسجد_ابن_طولون"
+  ],
+  "vis": "img/q/2b02d34b961c02bb.webp",
+  "license": "CC BY 3.0",
+  "author": "User:Berthold Werner"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "جامع سامراء الكبير (الملوية)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg",
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra",
+   "https://ar.wikipedia.org/wiki/جامع_الملوية_(سامراء)"
+  ],
+  "vis": "img/q/33aaf616b31e14bc.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Fakhri Mahmood"
+ },
+ {
+  "q": "ما اسم هذا المسجد؟",
+  "a": "الجامع الكبير في جينيه (مالي)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenné",
+   "https://ar.wikipedia.org/wiki/الجامع_الكبير_في_جينيه"
+  ],
+  "vis": "img/q/1b0129e885913a36.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "Ruud Zwart"
+ }
+]

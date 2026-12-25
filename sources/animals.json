@@ -1,0 +1,431 @@
+[
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الكركدن البحري (النروال)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+   "https://en.wikipedia.org/wiki/Narwhal"
+  ],
+  "vis": "img/q/3b1745ebc228010c.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "пресс-служба ПАО \"Газпром нефть\""
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "السرقاط (الميركات)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg",
+   "https://en.wikipedia.org/wiki/Meerkat"
+  ],
+  "vis": "img/q/1450b9673ca50b1b.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Charles J. Sharp"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "المدرّع (Armadillo)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Dasypus_novemcinctus_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg",
+   "https://en.wikipedia.org/wiki/Nine-banded_armadillo"
+  ],
+  "vis": "img/q/55a17c78c16dde2a.webp",
+  "license": "CC BY 4.0",
+  "author": "Aramburu Carlos"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الماندريل (Mandrill)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg",
+   "https://en.wikipedia.org/wiki/Mandrill"
+  ],
+  "vis": "img/q/ad4e1fc7d69e0d26.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Katma0601"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الأوكابي (Okapi)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+   "https://en.wikipedia.org/wiki/Okapi"
+  ],
+  "vis": "img/q/0eb758ace29104f1.webp",
+  "license": "CC BY 2.0",
+  "author": "Daniel Jolivet"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "البنغول (آكل النمل الحرشفي)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Eupholidota.jpg",
+   "https://en.wikipedia.org/wiki/Pangolin"
+  ],
+  "vis": "img/q/f616ae269ef9250d.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "derivative work: user:The Explaner"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الأكسولوتل (Axolotl)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
+   "https://en.wikipedia.org/wiki/Axolotl"
+  ],
+  "vis": "img/q/b1fdac2943a720b5.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "LoKiLeCh"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "التابير (Tapir)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
+   "https://en.wikipedia.org/wiki/Malayan_tapir"
+  ],
+  "vis": "img/q/67f7610e35fbfb3f.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "Rufus46"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الكوكا (Quokka)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+   "https://en.wikipedia.org/wiki/Quokka"
+  ],
+  "vis": "img/q/82a33e7a58cb9c1b.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Christophe95"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الوومبات (Wombat)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+   "https://en.wikipedia.org/wiki/Common_wombat"
+  ],
+  "vis": "img/q/44a583f8b6920072.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "JJ Harrison"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الترسير (Tarsier)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg",
+   "https://en.wikipedia.org/wiki/Philippine_tarsier"
+  ],
+  "vis": "img/q/73185768d73fb0b7.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Charles J. Sharp"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "آكل النمل الشوكي (Echidna)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Echidna_burningwell.jpg",
+   "https://en.wikipedia.org/wiki/Short-beaked_echidna"
+  ],
+  "vis": "img/q/c1882e52d7eaa73b.webp",
+  "license": "Public domain",
+  "author": "Allan Whittome (Whitto)"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الشبنم (Cassowary)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+   "https://en.wikipedia.org/wiki/Southern_cassowary"
+  ],
+  "vis": "img/q/ec6a7802212e8e34.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Summerdrought"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "غرير العسل",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Honey_Badger.jpg",
+   "https://en.wikipedia.org/wiki/Honey_badger"
+  ],
+  "vis": "img/q/f1436c8100c04196.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Sumeet Moghe"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "خنزير الأرض (Aardvark)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Orycteropus_afer_175359469.jpg",
+   "https://en.wikipedia.org/wiki/Aardvark"
+  ],
+  "vis": "img/q/a958ec9291c78016.webp",
+  "license": "CC BY 4.0",
+  "author": "Kelly Abram"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "السحلية المزركشة (Frilled lizard)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Chlamydosaurus_kingii.jpg",
+   "https://en.wikipedia.org/wiki/Frilled_lizard"
+  ],
+  "vis": "img/q/237b4f744f324976.webp",
+  "license": "Public domain",
+  "author": "Miklos Schiberna"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "قرد الخرطوم (Proboscis monkey)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Proboscis_Monkey_in_Borneo.jpg",
+   "https://en.wikipedia.org/wiki/Proboscis_monkey"
+  ],
+  "vis": "img/q/634c9f7739ba5fad.webp",
+  "license": "CC BY-SA 2.0",
+  "author": "David Dennis"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الطائر الكاتب (Secretary bird)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Secretary_bird_Mara_for_WC.jpg",
+   "https://en.wikipedia.org/wiki/Secretarybird"
+  ],
+  "vis": "img/q/ca1856d8ba792f4e.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Sumeet Moghe"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الكاراكال (عناق الأرض)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Caracal_on_the_road,_early_morning_in_Kgalagadi_(36173878220)_(cropped).jpg",
+   "https://en.wikipedia.org/wiki/Caracal"
+  ],
+  "vis": "img/q/d487885aa9b3df34.webp",
+  "license": "CC BY 2.0",
+  "author": "Derek Keats"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الكوآتي (Coati)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Nasenbaer_Nasua_nasua_Zoo_Augsburg-04.jpg",
+   "https://en.wikipedia.org/wiki/South_American_coati"
+  ],
+  "vis": "img/q/6a664220bcdfa1a3.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "Rufus46"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "اللوريس البطيء (Slow loris)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Nycticebus_javanicus_by_OpenCage.jpg",
+   "https://en.wikipedia.org/wiki/Javan_slow_loris"
+  ],
+  "vis": "img/q/16b5040b8c1efcda.webp",
+  "license": "CC BY-SA 2.5",
+  "author": "User:OpenCage"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "سمكة المانتا (شيطان البحر)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Action_shot_diagonal_manta_german_channel_palau_(12673153054).jpg",
+   "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray"
+  ],
+  "vis": "img/q/2222b9d044f97baa.webp",
+  "license": "CC BY 2.0",
+  "author": "amanderson2"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الآي آي (Aye-aye)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Wild_aye_aye.jpg",
+   "https://en.wikipedia.org/wiki/Aye-aye"
+  ],
+  "vis": "img/q/bfa4064b1ceee2c2.webp",
+  "license": "CC BY 2.0",
+  "author": "nomis-simon"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "ظبي السايغا (Saiga)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+   "https://en.wikipedia.org/wiki/Saiga_antelope"
+  ],
+  "vis": "img/q/dd7f34846e256017.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Andrey Giljov"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "أبو مركوب (Shoebill)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex.jpg",
+   "https://en.wikipedia.org/wiki/Shoebill"
+  ],
+  "vis": "img/q/085449b48538ff42.webp",
+  "license": "CC BY-SA 3.0",
+  "author": "Hans Hillewaert"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الخلد نجمي الأنف (Star-nosed mole)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Condylura.jpg",
+   "https://en.wikipedia.org/wiki/Star-nosed_mole"
+  ],
+  "vis": "img/q/77d55c4b45a23708.webp",
+  "license": "Public domain",
+  "author": "US National Parks Service"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الغزال الزرافي (Gerenuk)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Gerenuk_-_Samburu,_Kenya_-_2014.JPG",
+   "https://en.wikipedia.org/wiki/Gerenuk"
+  ],
+  "vis": "img/q/5270439a73d8dcc5.webp",
+  "license": "CC0",
+  "author": "Fabiola Leyton and Carlos Castillo"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الذئب ذو العرف (Maned wolf)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_-_Phoenix_Zoo.jpg",
+   "https://en.wikipedia.org/wiki/Maned_wolf"
+  ],
+  "vis": "img/q/36a83b87f7c36f68.webp",
+  "license": "Public domain",
+  "author": "Dave Pape"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "البنتورونغ (Binturong)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Arctictis_binturong,_Singapore_Zoo_-_20061122.jpg",
+   "https://en.wikipedia.org/wiki/Binturong"
+  ],
+  "vis": "img/q/9a8f6ac2cded1446.webp",
+  "license": "CC BY 2.5",
+  "author": "Terence Ong."
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الهوأتزين (Hoatzin)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg",
+   "https://en.wikipedia.org/wiki/Hoatzin"
+  ],
+  "vis": "img/q/f49d224a011946bb.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Charles J. Sharp"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "النمبات (Numbat)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Numbat_gnangarra_03.jpg",
+   "https://en.wikipedia.org/wiki/Numbat"
+  ],
+  "vis": "img/q/af5281072d03a80f.webp",
+  "license": "CC BY 2.5 au",
+  "author": "Gnangarra"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الفوسا (Fossa)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cryptoprocta_ferox_1_-_Syracuse_Zoo.jpg",
+   "https://en.wikipedia.org/wiki/Fossa_(animal)"
+  ],
+  "vis": "img/q/1dd863f3df98e328.webp",
+  "license": "Public domain",
+  "author": "Dave Pape"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "البابيروسا (Babirusa)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Babirusa_Sulawesi.jpg",
+   "https://en.wikipedia.org/wiki/North_Sulawesi_babirusa"
+  ],
+  "vis": "img/q/63c8a692319dbc6d.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Hardi A. Gani"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الغاريال (تمساح الغانج)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female.jpg",
+   "https://en.wikipedia.org/wiki/Gharial"
+  ],
+  "vis": "img/q/5b43d454148ab302.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Charles J. Sharp"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "تنين البحر المورق",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg",
+   "https://en.wikipedia.org/wiki/Leafy_seadragon"
+  ],
+  "vis": "img/q/d96d008ca82bc094.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "James Rosindell"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "طائر فم الضفدع (Frogmouth)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Tawny_Frogmouth_-_Sydney_Olympic_Park.jpg",
+   "https://en.wikipedia.org/wiki/Tawny_frogmouth"
+  ],
+  "vis": "img/q/1bc9a9917d32ae44.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "JJ Harrison"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "سمكة الخفاش حمراء الشفاه",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Ogcocephalus_darwini_426721656.jpg",
+   "https://en.wikipedia.org/wiki/Red-lipped_batfish"
+  ],
+  "vis": "img/q/bcf96d5c0f0a21ae.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Georgina Jones"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "سرطان جوز الهند",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Birgus_latro_climbing.jpg",
+   "https://en.wikipedia.org/wiki/Coconut_crab"
+  ],
+  "vis": "img/q/e4a02f1f0c013909.webp",
+  "license": "CC BY 2.0",
+  "author": "fearlessRich"
+ },
+ {
+  "q": "ما هذا الحيوان؟",
+  "a": "الجمبري السرعوف (Mantis shrimp)",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg",
+   "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+  ],
+  "vis": "img/q/b166eb6aa81447f2.webp",
+  "license": "CC BY-SA 4.0",
+  "author": "Cédric Péneau"
+ }
+]

@@ -1,0 +1,444 @@
+[
+ {
+  "q": "أي حيوان كان نوتش يحاول صنعه عندما أخطأ في الأبعاد فخرج له الكريبر (Creeper)؟",
+  "a": "الخنزير",
+  "src": [
+   "https://minecraft.wiki/w/Creeper"
+  ],
+  "fact": "minecraft.wiki (Creeper, history): it was supposed to be the pig, but Notch mixed the height and width values."
+ },
+ {
+  "q": "ماذا يحدث للمووشروم الأحمر (البقرة الفطرية) إذا ضربته صاعقة؟",
+  "a": "يتحوّل إلى مووشروم بني",
+  "src": [
+   "https://minecraft.wiki/w/Mooshroom"
+  ],
+  "fact": "A red mooshroom transforms into a brown mooshroom, and vice versa, when struck by lightning."
+ },
+ {
+  "q": "أي وحش يجب أن يقتل الكريبر حتى يُسقط قرص موسيقى (Music Disc)؟",
+  "a": "الهيكل العظمي (Skeleton) بسهمه",
+  "src": [
+   "https://minecraft.wiki/w/Creeper"
+  ],
+  "fact": "Creepers drop a music disc when killed by an arrow shot by a skeleton (or stray and similar)."
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "عين الإندر (Eye of Ender)",
+  "src": [
+   "https://minecraft.wiki/w/File:Eye_of_Ender_JE2_BE2.png",
+   "https://minecraft.wiki/w/Eye_of_Ender"
+  ],
+  "vis": "img/q/21d6e8fa350bdc66.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "الإليترا (Elytra)",
+  "src": [
+   "https://minecraft.wiki/w/File:Elytra_(item)_JE2_BE2.png",
+   "https://minecraft.wiki/w/Elytra"
+  ],
+  "vis": "img/q/e04426915a7eaef4.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "الماغما كيوب (Magma Cube)",
+  "src": [
+   "https://minecraft.wiki/w/File:Magma_Cube_JE2_BE2.png",
+   "https://minecraft.wiki/w/Magma_Cube"
+  ],
+  "vis": "img/q/d98e81ddda5d88e8.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الوحش؟",
+  "a": "البليز (Blaze)",
+  "src": [
+   "https://minecraft.wiki/w/File:Blaze_without_particles.gif",
+   "https://minecraft.wiki/w/Blaze"
+  ],
+  "vis": "img/q/4927bc31be5ba329.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "بقرة الفطر (Mooshroom)",
+  "src": [
+   "https://minecraft.wiki/w/File:Red_Mooshroom_JE5_BE3.png",
+   "https://minecraft.wiki/w/Mooshroom"
+  ],
+  "vis": "img/q/96f7abff1468088c.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "الهوغلين (Hoglin)",
+  "src": [
+   "https://minecraft.wiki/w/File:Hoglin_JE3.png",
+   "https://minecraft.wiki/w/Hoglin"
+  ],
+  "vis": "img/q/e703702c06e15507.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "الحبار المضيء (Glow Squid)",
+  "src": [
+   "https://minecraft.wiki/w/File:Glow_Squid_JE1.gif",
+   "https://minecraft.wiki/w/Glow_Squid"
+  ],
+  "vis": "img/q/e1395e98609ad90a.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "الإلدر غارديان (Elder Guardian)",
+  "src": [
+   "https://minecraft.wiki/w/File:Elder_Guardian_JE2_BE2.gif",
+   "https://minecraft.wiki/w/Elder_Guardian"
+  ],
+  "vis": "img/q/e14022028aa4474a.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "السباونر (Monster Spawner)",
+  "src": [
+   "https://minecraft.wiki/w/File:Monster_Spawner_JE4.png",
+   "https://minecraft.wiki/w/Monster_Spawner"
+  ],
+  "vis": "img/q/fb6e4e96f0a4e13c.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "إطار بوابة الإند (End Portal Frame)",
+  "src": [
+   "https://minecraft.wiki/w/File:End_Portal_Frame_(S)_JE7.png",
+   "https://minecraft.wiki/w/End_Portal_Frame"
+  ],
+  "vis": "img/q/9b93b521e0a81dc2.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "الإسفنج (Sponge)",
+  "src": [
+   "https://minecraft.wiki/w/File:Sponge_JE3_BE3.png",
+   "https://minecraft.wiki/w/Sponge"
+  ],
+  "vis": "img/q/98c448e0dbe33f76.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "بلوك السلايم (Slime Block)",
+  "src": [
+   "https://minecraft.wiki/w/File:Slime_Block_JE2_BE3.png",
+   "https://minecraft.wiki/w/Slime_Block"
+  ],
+  "vis": "img/q/5af062e36b2fc6cc.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "الأوبزرفر (Observer)",
+  "src": [
+   "https://minecraft.wiki/w/File:Observer_JE4_BE3.png",
+   "https://minecraft.wiki/w/Observer"
+  ],
+  "vis": "img/q/a71c172fec51875f.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "الأوبسيديان الباكي (Crying Obsidian)",
+  "src": [
+   "https://minecraft.wiki/w/File:Crying_Obsidian_JE1_BE1.png",
+   "https://minecraft.wiki/w/Crying_Obsidian"
+  ],
+  "vis": "img/q/2622c3d8b5c390aa.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "قلب البحر (Heart of the Sea)",
+  "src": [
+   "https://minecraft.wiki/w/File:Heart_of_the_Sea_JE1_BE2.png",
+   "https://minecraft.wiki/w/Heart_of_the_Sea"
+  ],
+  "vis": "img/q/1d6cf5282c61a7d0.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "قضيب البليز (Blaze Rod)",
+  "src": [
+   "https://minecraft.wiki/w/File:Blaze_Rod_JE1_BE1.png",
+   "https://minecraft.wiki/w/Blaze_Rod"
+  ],
+  "vis": "img/q/fb12de39dc08ea68.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "المنظار (Spyglass)",
+  "src": [
+   "https://minecraft.wiki/w/File:Spyglass_(item)_JE3_BE1.png",
+   "https://minecraft.wiki/w/Spyglass"
+  ],
+  "vis": "img/q/dc71c4bbf0df85f0.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "الحبل (Lead)",
+  "src": [
+   "https://minecraft.wiki/w/File:Lead_JE2_BE2.png",
+   "https://minecraft.wiki/w/Lead"
+  ],
+  "vis": "img/q/a667d5ed7507362e.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "فاكهة الكوروس (Chorus Fruit)",
+  "src": [
+   "https://minecraft.wiki/w/File:Chorus_Fruit_JE2_BE2.png",
+   "https://minecraft.wiki/w/Chorus_Fruit"
+  ],
+  "vis": "img/q/831ef4a210e90666.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "دمعة الغاست (Ghast Tear)",
+  "src": [
+   "https://minecraft.wiki/w/File:Ghast_Tear_JE2_BE2.png",
+   "https://minecraft.wiki/w/Ghast_Tear"
+  ],
+  "vis": "img/q/007bb6b1588b43a8.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "الهابي غاست (Happy Ghast)",
+  "src": [
+   "https://minecraft.wiki/w/File:Happy_Ghast_Harnessed_Render_JE1_BE1.png",
+   "https://minecraft.wiki/w/Happy_Ghast"
+  ],
+  "vis": "img/q/0fdb5adb968b5f39.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق البحري؟",
+  "a": "النوتيلوس (Nautilus)",
+  "src": [
+   "https://minecraft.wiki/w/File:Nautilus_Breathe_JE1_BE2.gif",
+   "https://minecraft.wiki/w/Nautilus"
+  ],
+  "vis": "img/q/6cb0a4cb60c8d75b.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الوحش؟",
+  "a": "البريز (Breeze)",
+  "src": [
+   "https://minecraft.wiki/w/File:Breeze_BE1_JE2.webp",
+   "https://minecraft.wiki/w/Breeze"
+  ],
+  "vis": "img/q/bf53a31c62c24dd9.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق الصغير؟",
+  "a": "الشرغوف (Tadpole)",
+  "src": [
+   "https://minecraft.wiki/w/File:Tadpole_JE1.png",
+   "https://minecraft.wiki/w/Tadpole"
+  ],
+  "vis": "img/q/c6204bbae58b9724.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المخلوق؟",
+  "a": "حصان الهيكل العظمي (Skeleton Horse)",
+  "src": [
+   "https://minecraft.wiki/w/File:Skeleton_Horse.png",
+   "https://minecraft.wiki/w/Skeleton_Horse"
+  ],
+  "vis": "img/q/4a53a464aab351b6.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الوحش؟",
+  "a": "الزوغلين (Zoglin)",
+  "src": [
+   "https://minecraft.wiki/w/File:Zoglin_JE1.png",
+   "https://minecraft.wiki/w/Zoglin"
+  ],
+  "vis": "img/q/92947c5353e574f4.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "السكالك كاتاليست (Sculk Catalyst)",
+  "src": [
+   "https://minecraft.wiki/w/File:Sculk_Catalyst_JE1.png",
+   "https://minecraft.wiki/w/Sculk_Catalyst"
+  ],
+  "vis": "img/q/a2b6cf09ded02275.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "سباونر التحدي (Trial Spawner)",
+  "src": [
+   "https://minecraft.wiki/w/File:Active_Trial_Spawner_JE4_BE3.png",
+   "https://minecraft.wiki/w/Trial_Spawner"
+  ],
+  "vis": "img/q/0ca28060fa8e1c54.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "الإناء المزخرف (Decorated Pot)",
+  "src": [
+   "https://minecraft.wiki/w/File:Decorated_Pot_(N)_JE2_BE2.png",
+   "https://minecraft.wiki/w/Decorated_Pot"
+  ],
+  "vis": "img/q/e0810aa622c643ad.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك الذي تجده داخل أشجار الحديقة الشاحبة (Pale Garden)؟",
+  "a": "قلب الكريكينغ (Creaking Heart)",
+  "src": [
+   "https://minecraft.wiki/w/File:Active_Creaking_Heart_JE1_BE1.png",
+   "https://minecraft.wiki/w/Creaking_Heart"
+  ],
+  "vis": "img/q/f2af6267f1c5f960.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "الغاست المجفف (Dried Ghast)",
+  "src": [
+   "https://minecraft.wiki/w/File:Dried_Ghast_(S)_JE1_BE1.png",
+   "https://minecraft.wiki/w/Dried_Ghast"
+  ],
+  "vis": "img/q/90b85ae9750c8f09.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا البلوك؟",
+  "a": "بيضة السنيفر (Sniffer Egg)",
+  "src": [
+   "https://minecraft.wiki/w/File:Sniffer_Egg_JE1_BE1.png",
+   "https://minecraft.wiki/w/Sniffer_Egg"
+  ],
+  "vis": "img/q/457d6e762db8fce3.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض الذي تجده فقط في المدن القديمة (Ancient City)؟",
+  "a": "شظية الصدى (Echo Shard)",
+  "src": [
+   "https://minecraft.wiki/w/File:Echo_Shard_JE1_BE1.png",
+   "https://minecraft.wiki/w/Echo_Shard"
+  ],
+  "vis": "img/q/9a24f5226b2221df.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذه البوصلة الخاصة؟",
+  "a": "بوصلة الاسترجاع (Recovery Compass)",
+  "src": [
+   "https://minecraft.wiki/w/File:Recovery_Compass_JE1_BE1.gif",
+   "https://minecraft.wiki/w/Recovery_Compass"
+  ],
+  "vis": "img/q/2fa3181a48506dba.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "شحنة الرياح (Wind Charge)",
+  "src": [
+   "https://minecraft.wiki/w/File:Wind_Charge_(item)_JE1_BE1.png",
+   "https://minecraft.wiki/w/Wind_Charge"
+  ],
+  "vis": "img/q/9a96937fd10851c4.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا المفتاح؟",
+  "a": "مفتاح التحدي (Trial Key)",
+  "src": [
+   "https://minecraft.wiki/w/File:Trial_Key_JE2_BE2.png",
+   "https://minecraft.wiki/w/Trial_Key"
+  ],
+  "vis": "img/q/08b1e379ba7eb7b5.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا الغرض؟",
+  "a": "البندل (Bundle)",
+  "src": [
+   "https://minecraft.wiki/w/File:Bundle_JE2_BE2.png",
+   "https://minecraft.wiki/w/Bundle"
+  ],
+  "vis": "img/q/3c18aa13f96fc06b.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ },
+ {
+  "q": "ما اسم هذا السلاح؟",
+  "a": "الرمح (Spear)",
+  "src": [
+   "https://minecraft.wiki/w/File:Diamond_Spear_JE1_BE1.png",
+   "https://minecraft.wiki/w/Spear"
+  ],
+  "vis": "img/q/f02d97c2374fbf03.webp",
+  "license": "Mojang asset via minecraft.wiki",
+  "author": "Mojang Studios"
+ }
+]

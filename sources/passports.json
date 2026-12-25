@@ -1,0 +1,962 @@
+[
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "قطر",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Qatari_Passport.png",
+   "https://en.wikipedia.org/wiki/Qatari_passport"
+  ],
+  "fact": "Current Qatari biometric passport (Commons: 'The current Qatari biometric passport'; used in en.wiki Qatari passport infobox): maroon cover, centre of the national emblem (dhow, palm tree, crossed swords); ring text cropped out.",
+  "vis": "img/passports/qatar.jpg",
+  "license": "Public domain",
+  "author": "JohnGold6000"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "البحرين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passport_front_cover_BHR.png",
+   "https://en.wikipedia.org/wiki/Bahraini_passport"
+  ],
+  "fact": "Bahraini biometric passport first issued 20 March 2023 (en.wiki infobox); red cover with the Bahrain coat of arms; country name cropped out.",
+  "vis": "img/passports/bahrain.jpg",
+  "license": "Public domain",
+  "author": "Government of Bahrain"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "العراق",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:IraqiPassport23.png",
+   "https://en.wikipedia.org/wiki/Iraqi_passport"
+  ],
+  "fact": "Current Iraqi passport (A-series, 2023 photo used in en.wiki infobox): navy cover with the Eagle of Saladin emblem; the scroll with the country name cropped out.",
+  "vis": "img/passports/iraq.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Fareeq Almayoofee"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "سوريا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Syrian_passport.svg",
+   "https://en.wikipedia.org/wiki/Syrian_passport"
+  ],
+  "fact": "New Syrian passport unveiled 3 July 2025 with green cover and the new national emblem (golden eagle with three stars), per en.wiki Syrian passport; Commons file is 'The current Syrian passport' (Dec 2025).",
+  "vis": "img/passports/syria.jpg",
+  "license": "Public domain",
+  "author": "JohnGold6000"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "اليمن",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Yemen_Passport.svg",
+   "https://en.wikipedia.org/wiki/Yemeni_passport"
+  ],
+  "fact": "Ordinary Yemeni passport as shown in en.wiki Yemeni passport infobox ('front cover of a contemporary Yemeni passport'): dark blue with the eagle emblem; scroll with the country name cropped out.",
+  "vis": "img/passports/yemen.jpg",
+  "license": "CC BY 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "فلسطين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Palestinian_Authority_Biometric_Passport.jpg",
+   "https://en.wikipedia.org/wiki/Palestinian_passport"
+  ],
+  "fact": "Ordinary Palestinian passport with chip, new design issued since 2022 (en.wiki infobox): dark cover with the eagle emblem; scroll text cropped out.",
+  "vis": "img/passports/palestine.jpg",
+  "license": "Public domain",
+  "author": "Dylam X"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "المغرب",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Moroccan_passport.svg",
+   "https://en.wikipedia.org/wiki/Moroccan_passport"
+  ],
+  "fact": "Moroccan biometric passport (issued since 15 Dec 2009, en.wiki infobox): green cover with the royal coat of arms (two lions and crown).",
+  "vis": "img/passports/morocco.jpg",
+  "license": "Public domain",
+  "author": "Pintaxy"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الجزائر",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Algerian-Passport.png",
+   "https://en.wikipedia.org/wiki/Algerian_passport"
+  ],
+  "fact": "Current Algerian biometric passport issued since January 2012 (en.wiki infobox): green cover with the national seal (crescent and star, hand, sun); seal text cropped out.",
+  "vis": "img/passports/algeria.jpg",
+  "license": "CC0",
+  "author": "Algerian Government"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "تونس",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passeport_Tunisie_2014.jpg",
+   "https://en.wikipedia.org/wiki/Tunisian_passport"
+  ],
+  "fact": "Tunisian passport, current version since 1 Sept 2003 per en.wiki infobox (photo of a 2014 passport): coat of arms with ship, lion and scales.",
+  "vis": "img/passports/tunisia.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Mohatatou"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ليبيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Libyan_New_Passport.jpg",
+   "https://en.wikipedia.org/wiki/Libyan_passport"
+  ],
+  "fact": "Current Libyan passport with MRZ, issued since 2014 (en.wiki infobox): dark blue cover with crescent and star; country name cropped out.",
+  "vis": "img/passports/libya.jpg",
+  "license": "Public domain",
+  "author": "Xd silvernickel"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الصومال",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passport_of_the_Federal_Republic_of_Somalia.png",
+   "https://en.wikipedia.org/wiki/Somali_passport"
+  ],
+  "fact": "Somali biometric passport, current version since 28 Feb 2007 (en.wiki infobox): blue cover with the coat of arms (two leopards holding a shield with a star).",
+  "vis": "img/passports/somalia.jpg",
+  "license": "Public domain",
+  "author": "Passport Index"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "موريتانيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Mauritanian_Biometric_Passport_Front_Cover_v2.0.jpg",
+   "https://en.wikipedia.org/wiki/Mauritanian_passport"
+  ],
+  "fact": "Mauritanian biometric passport, first issued 1 Jan 2013 (en.wiki infobox): green cover with the national seal (star, crescent, palm); seal text cropped out.",
+  "vis": "img/passports/mauritania.jpg",
+  "license": "Public domain",
+  "author": "Mauritania"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بريطانيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:British_Passport_December_2025.png",
+   "https://en.wikipedia.org/wiki/British_passport"
+  ],
+  "fact": "New British passport cover issued since December 2025 with King Charles III's royal coat of arms (lion and unicorn); navy blue; motto scroll and country name cropped out.",
+  "vis": "img/passports/united_kingdom.jpg",
+  "license": "CC0",
+  "author": "Thepekinite"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الصين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%8A%A4%E7%85%A7.jpg",
+   "https://en.wikipedia.org/wiki/Chinese_passport"
+  ],
+  "fact": "Current Chinese e-passport (with chip) issued since May 2012 (en.wiki infobox): red cover with the national emblem (five stars over Tiananmen).",
+  "vis": "img/passports/china.jpg",
+  "license": "Public domain",
+  "author": "国家移民管理局"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "روسيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Russian_Passport_%28External%29.svg",
+   "https://en.wikipedia.org/wiki/Russian_passport"
+  ],
+  "fact": "Russian international biometric passport, current version since 1 March 2010 (en.wiki infobox): red cover with the double-headed eagle coat of arms.",
+  "vis": "img/passports/russia.jpg",
+  "license": "Public domain",
+  "author": "Swapnil1101"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "إيطاليا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passaportoitaliano2006.jpg",
+   "https://en.wikipedia.org/wiki/Italian_passport"
+  ],
+  "fact": "Italian passports (current version 27 Sept 2023, en.wiki) are burgundy with the Emblem of Italy (star, cogwheel, olive and oak) in the centre; photo of a biometric passport, ribbon with the country name cropped out.",
+  "vis": "img/passports/italy.jpg",
+  "license": "CC BY 3.0",
+  "author": "Alblefter (derivative work: Fred the Oyster)"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "إسبانيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pasaporte_ES.svg",
+   "https://en.wikipedia.org/wiki/Spanish_passport"
+  ],
+  "fact": "Contemporary Spanish biometric passport (en.wiki infobox): burgundy cover with the coat of arms of Spain (crown, castle, lion); pillars and motto cropped out.",
+  "vis": "img/passports/spain.jpg",
+  "license": "Public domain",
+  "author": "Spain Government vectorized by: Amartin2671"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "باكستان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pakistani_e-Passport_Front_New.png",
+   "https://en.wikipedia.org/wiki/Pakistani_passport"
+  ],
+  "fact": "Current Pakistani e-passport with chip, issued since 2023 (en.wiki infobox): dark green cover with the state emblem (crescent and star over the shield); motto scroll cropped out.",
+  "vis": "img/passports/pakistan.jpg",
+  "license": "Public domain",
+  "author": "MuhammadSarimShoukat"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "المكسيك",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pasaporte_electr%C3%B3nico_Mexicano_2021.svg",
+   "https://en.wikipedia.org/wiki/Mexican_passport"
+  ],
+  "fact": "Current Mexican biometric passport (2021 e-passport, en.wiki infobox): dark green cover with the coat of arms of Mexico (eagle on a cactus eating a snake); the ring text 'Estados Unidos Mexicanos' was blanked out.",
+  "vis": "img/passports/mexico.jpg",
+  "license": "Public domain",
+  "author": "Colohisto"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الأرجنتين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Argentine-passport-ecover-front.jpg",
+   "https://en.wikipedia.org/wiki/Argentine_passport"
+  ],
+  "fact": "Argentine passport new series and design of February 2026 (en.wiki infobox; Commons: eCover 2026): dark blue with the Argentine coat of arms (sun, hands holding a pike and Phrygian cap).",
+  "vis": "img/passports/argentina.jpg",
+  "license": "CC BY 4.0",
+  "author": "Argentine government"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أستراليا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:R-series-cover-front.jpg",
+   "https://en.wikipedia.org/wiki/Australian_passport"
+  ],
+  "fact": "Current Australian R-series passport (en.wiki infobox, image from the Australian Passport Office): navy cover with the coat of arms (kangaroo and emu).",
+  "vis": "img/passports/australia.jpg",
+  "license": "CC BY 3.0",
+  "author": "Australian Government - Australian Passport Office"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "هولندا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Nederlanden_paspoort_2011.jpg",
+   "https://en.wikipedia.org/wiki/Dutch_passport"
+  ],
+  "fact": "Dutch passports are burgundy with the coat of arms of the Kingdom of the Netherlands (two lions, crown) on the front cover (en.wiki Design section; scan of a 2011-model ePassport); motto scroll cropped out.",
+  "vis": "img/passports/netherlands.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Blagomeni"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "إندونيسيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Indonesian_Passport.png",
+   "https://en.wikipedia.org/wiki/Indonesian_passport"
+  ],
+  "fact": "Indonesian ordinary passport (en.wiki infobox): teal-green cover with the Garuda Pancasila emblem; motto scroll and country name cropped out.",
+  "vis": "img/passports/indonesia.jpg",
+  "license": "Public domain",
+  "author": "Amadhannn"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ماليزيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Malaysian_passport_2026_ver.png",
+   "https://en.wikipedia.org/wiki/Malaysian_passport"
+  ],
+  "fact": "Latest Malaysian passport version issued from 30 June 2026 (en.wiki infobox; image from the Immigration Department of Malaysia): red cover with the coat of arms (two tigers, crescent and star); motto scroll cropped out.",
+  "vis": "img/passports/malaysia.jpg",
+  "license": "Public domain",
+  "author": "Immigration Department of Malaysia"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الفلبين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Regular_Philippine_Passport.svg",
+   "https://en.wikipedia.org/wiki/Philippine_passport"
+  ],
+  "fact": "Contemporary regular (ordinary) Philippine biometric passport (en.wiki infobox): maroon cover with the coat of arms (sun, three stars, eagle and lion); scroll 'Republika ng Pilipinas' cropped out.",
+  "vis": "img/passports/philippines.jpg",
+  "license": "Public domain",
+  "author": "Department of Foreign Affairs Vectorization: Sean Ronquillo (Ubediplomacy)"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أفغانستان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Afghan_Passport.svg",
+   "https://en.wikipedia.org/wiki/Afghan_passport"
+  ],
+  "fact": "Afghan passport: en.wiki caption says new passports continue to carry this design after 2021; dark teal cover with the emblem (mosque with mihrab and minbar, wheat wreath); date and country-name ribbon cropped out.",
+  "vis": "img/passports/afghanistan.jpg",
+  "license": "CC BY 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "تايلاند",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Thai_Passport_V.3_%282020-2021%29.svg",
+   "https://en.wikipedia.org/wiki/Thai_passport"
+  ],
+  "fact": "Thai biometric passport 3rd version released 2020, the latest version (en.wiki infobox): dark maroon cover with the Garuda emblem.",
+  "vis": "img/passports/thailand.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "إثيوبيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Ethiopian_Passport.png",
+   "https://en.wikipedia.org/wiki/Ethiopian_passport"
+  ],
+  "fact": "Regular passport of Ethiopia (en.wiki infobox, Commons 2025): burgundy cover with the national emblem (pentagram star in a gold disc).",
+  "vis": "img/passports/ethiopia.jpg",
+  "license": "Public domain",
+  "author": "Abushe Abichu Mosisa Ethiopia."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "جيبوتي",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:New_Djiboutian_Passport_2022.png",
+   "https://en.wikipedia.org/wiki/Djiboutian_passport"
+  ],
+  "fact": "Current Djiboutian biometric passport, issued since 2017 (en.wiki infobox, Commons photo of the 2022 booklet): blue cover with the emblem (shield, spear, two knives, laurel wreath).",
+  "vis": "img/passports/djibouti.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Skilla1st"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بلجيكا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:2022_Passeport_Belge.jpg",
+   "https://en.wikipedia.org/wiki/Belgian_passport"
+  ],
+  "fact": "Contemporary Belgian biometric passport, 2022 version (en.wiki infobox): burgundy cover with the Belgian coat of arms (lion shield, crown, sceptres); motto scroll and names cropped out.",
+  "vis": "img/passports/belgium.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Cazzy82"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "السويد",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Nya_svensk_pass.png",
+   "https://en.wikipedia.org/wiki/Swedish_passport"
+  ],
+  "fact": "Swedish biometric passport issued since 1 January 2022 (en.wiki infobox): burgundy cover with the lesser coat of arms (three crowns) at the left.",
+  "vis": "img/passports/sweden.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Pandrej01"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "النمسا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passport_of_Austria_%282024%29.png",
+   "https://en.wikipedia.org/wiki/Austrian_passport"
+  ],
+  "fact": "Austrian biometric passport, current version since 1 December 2023 (en.wiki infobox shows the 2024 cover): burgundy with the Austrian eagle (red-white-red shield).",
+  "vis": "img/passports/austria.jpg",
+  "license": "Public domain",
+  "author": "Government of Austria"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "النرويج",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Norwegian_Passport%2C_New_Design.jpg",
+   "https://en.wikipedia.org/wiki/Norwegian_passport"
+  ],
+  "fact": "Norwegian passport new design by Neue Design Studio, issued since October 2020 (en.wiki infobox front cover): salmon-red cover with the coat of arms (crowned lion with axe) in the top corner.",
+  "vis": "img/passports/norway.jpg",
+  "license": "Public domain",
+  "author": "Government of Norway, Neue Design Studio"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "التشيك",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passport_of_the_Czech_Republic.jpg",
+   "https://en.wikipedia.org/wiki/Czech_passport"
+  ],
+  "fact": "Contemporary Czech biometric passport (biometric since 1 Sept 2006, en.wiki infobox; photo 2026): burgundy cover with the greater coat of arms (lions and Moravian/Silesian eagles).",
+  "vis": "img/passports/czech_republic.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Martin Cvrgy"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "المجر",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Hungarian_Passport_Cover.jpg",
+   "https://en.wikipedia.org/wiki/Hungarian_passport"
+  ],
+  "fact": "Contemporary Hungarian biometric passport (current version since 1 March 2012, en.wiki infobox): burgundy cover with the coat of arms (Holy Crown, double cross and stripes).",
+  "vis": "img/passports/hungary.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Drakoolea"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "رومانيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Romania_Passport_%282024%29.svg",
+   "https://en.wikipedia.org/wiki/Romanian_passport"
+  ],
+  "fact": "Romanian passport, current version since 4 September 2024 (en.wiki infobox; Commons: new generation passport): brown-red cover with the coat of arms (eagle with cross, sword and sceptre).",
+  "vis": "img/passports/romania.jpg",
+  "license": "CC0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "كرواتيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Croatian_biometric_passport.jpg",
+   "https://en.wikipedia.org/wiki/Croatian_passport"
+  ],
+  "fact": "Croatian biometric passport, current version since 3 August 2015 (en.wiki infobox): dark blue cover with the coat of arms (red-white chequerboard under a crown of five shields).",
+  "vis": "img/passports/croatia.jpg",
+  "license": "Public domain",
+  "author": "Government of Croatia"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "البوسنة والهرسك",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_Passport.svg",
+   "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_passport"
+  ],
+  "fact": "Bosnia and Herzegovina biometric passport, current version since 1 October 2014 (en.wiki infobox): dark blue cover with the diagonal line of stars from the national flag; names and small shield cropped out.",
+  "vis": "img/passports/bosnia_and_herzegovina.jpg",
+  "license": "CC0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ألبانيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Albanian_biometric_passport_%28crop%29.jpg",
+   "https://en.wikipedia.org/wiki/Albanian_passport"
+  ],
+  "fact": "Contemporary Albanian biometric passport (since 24 March 2009, en.wiki infobox): burgundy cover with the coat of arms (black double-headed eagle with Skanderbeg's helmet).",
+  "vis": "img/passports/albania.jpg",
+  "license": "Public domain",
+  "author": "Government of Albania"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "كازاخستان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Kazakhstan_Passport.svg",
+   "https://en.wikipedia.org/wiki/Kazakhstani_passport"
+  ],
+  "fact": "Contemporary Kazakhstan biometric passport cover (en.wiki infobox): light blue with the state emblem (shanyrak with winged horses); banner with the country name cropped out.",
+  "vis": "img/passports/kazakhstan.jpg",
+  "license": "Public domain",
+  "author": "Murat Karibay"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أوزبكستان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Uzbekistan_passport.svg",
+   "https://en.wikipedia.org/wiki/Uzbekistani_passport"
+  ],
+  "fact": "Red international biometric passport of Uzbekistan issued since 1 January 2019 (en.wiki infobox): coat of arms with the Humo bird, rising sun and cotton/wheat wreath; ribbon with the country name cropped out.",
+  "vis": "img/passports/uzbekistan.jpg",
+  "license": "Public domain",
+  "author": "Government of Uzbekistan"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "قيرغيزستان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Kyrgyz_Passport.svg",
+   "https://en.wikipedia.org/wiki/Kyrgyz_passport"
+  ],
+  "fact": "Biometric Kyrgyz passport (en.wiki infobox): navy cover with the state emblem (white falcon, sun over the Tian Shan mountains and Issyk-Kul); ring text cropped out.",
+  "vis": "img/passports/kyrgyzstan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "كولومبيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pasaporte_Ordinario_Colombiano_2026.jpg",
+   "https://en.wikipedia.org/wiki/Colombian_passport"
+  ],
+  "fact": "Ordinary Colombian passport, current version since 1 April 2026 (en.wiki infobox): burgundy cover with the coat of arms (pomegranate, Phrygian cap, isthmus with ships); motto and country name cropped out.",
+  "vis": "img/passports/colombia.jpg",
+  "license": "CC BY 4.0",
+  "author": "Rpou08"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بيرو",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:The_front_of_a_Peruvian_biometric_passport.png",
+   "https://en.wikipedia.org/wiki/Peruvian_passport"
+  ],
+  "fact": "Peruvian biometric passport issued since 8 July 2016 (en.wiki infobox; image from the Government of Peru): burgundy cover with the coat of arms (vicuña, cinchona tree, cornucopia).",
+  "vis": "img/passports/peru.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Government of Peru"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أذربيجان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Azerbaijan_Passport.svg",
+   "https://en.wikipedia.org/wiki/Azerbaijani_passport"
+  ],
+  "fact": "Contemporary Azerbaijani biometric passport from 2021 (en.wiki infobox): dark green cover with the emblem (eight-pointed star with a flame).",
+  "vis": "img/passports/azerbaijan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "كينيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Kenyan_E-passport.jpg",
+   "https://en.wikipedia.org/wiki/Kenyan_passport"
+  ],
+  "fact": "Kenyan East African e-passport, current version (en.wiki infobox): light blue cover with the coat of arms (two lions holding spears and a Maasai shield); 'Harambee' scroll cropped out.",
+  "vis": "img/passports/kenya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Travis andre"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "تنزانيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Tanzania_e_Passport.jpg",
+   "https://en.wikipedia.org/wiki/Tanzanian_passport"
+  ],
+  "fact": "Tanzanian ordinary e-passport, issued since December 2020 (en.wiki infobox): blue cover with the coat of arms (man and woman holding a shield with torch, spear and axes); motto cropped out.",
+  "vis": "img/passports/tanzania.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Zachariahct"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بروناي",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Brunei_biometric_passport.jpg",
+   "https://en.wikipedia.org/wiki/Bruneian_passport"
+  ],
+  "fact": "Current Brunei biometric passport issued since May 2008 (en.wiki infobox): red cover with the national crest (parasol, wings, raised hands, crescent); Jawi scroll cropped out.",
+  "vis": "img/passports/brunei.jpg",
+  "license": "Public domain",
+  "author": "Globalpasser"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أوغندا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Uganda_Passport_-_Ordinary_Passport_New_2019.jpg",
+   "https://en.wikipedia.org/wiki/Ugandan_passport"
+  ],
+  "fact": "Uganda ordinary biometric passport (new 2019 East African e-passport, en.wiki infobox): blue cover with the coat of arms (kob antelope and crested crane holding a shield); motto cropped out.",
+  "vis": "img/passports/uganda.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "AKibombo"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "سلوفاكيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Slovak_passport_biometric.jpg",
+   "https://en.wikipedia.org/wiki/Slovak_passport"
+  ],
+  "fact": "Slovak biometric passport, current version since 26 Nov 2014 (en.wiki infobox): burgundy cover with the coat of arms (double cross on three hills).",
+  "vis": "img/passports/slovakia.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Julianaldn1"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بيلاروسيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Belarus_Passport.svg",
+   "https://en.wikipedia.org/wiki/Belarusian_passport"
+  ],
+  "fact": "Contemporary Belarusian biometric passport, biometric since 2021 (en.wiki infobox): dark blue cover with the national emblem (map of Belarus over a sun and globe, wheat wreath); ribbon with the country name cropped out.",
+  "vis": "img/passports/belarus.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "لاوس",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Laos_Passport.svg",
+   "https://en.wikipedia.org/wiki/Laotian_passport"
+  ],
+  "fact": "Ordinary Laotian biometric passport, first issued 30 June 2016 (en.wiki infobox): dark blue cover with the emblem (Pha That Luang stupa, road, rice field, cogwheel, wreath); Lao ribbons cropped out.",
+  "vis": "img/passports/laos.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "كمبوديا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cambodia%27s_Biometric_Passport.png",
+   "https://en.wikipedia.org/wiki/Cambodian_passport"
+  ],
+  "fact": "Cambodian biometric passport issued since 17 July 2014 (en.wiki infobox): dark red cover with the royal arms (crown, parasols, lion and gajasingha); ribbon text cropped out.",
+  "vis": "img/passports/cambodia.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "GJX1123"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الجبل الأسود",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Montenegro_Passport.svg",
+   "https://en.wikipedia.org/wiki/Montenegrin_passport"
+  ],
+  "fact": "Montenegrin passport, current version since 5 May 2008 (en.wiki infobox): red cover with the coat of arms (golden double-headed eagle with a lion shield).",
+  "vis": "img/passports/montenegro.jpg",
+  "license": "CC0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "سلوفينيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Slovenia_Passport.svg",
+   "https://en.wikipedia.org/wiki/Slovenian_passport"
+  ],
+  "fact": "Slovenian passport, current version since 12 Dec 2016 (en.wiki infobox): burgundy cover with the coat of arms (Triglav mountain, wavy lines and three stars).",
+  "vis": "img/passports/slovenia.jpg",
+  "license": "CC0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ميانمار",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cover_of_Burmese_Passport.webp",
+   "https://en.wikipedia.org/wiki/Myanmar_passport"
+  ],
+  "fact": "Myanmar passport front cover (en.wiki infobox; Commons photo 2026): red cover with the state seal (map of Myanmar between two lions under a star); Burmese ribbon and country name cropped out.",
+  "vis": "img/passports/myanmar.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "KhantNaing527"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الإكوادور",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pasaporte_Ecuatoriano.png",
+   "https://en.wikipedia.org/wiki/Ecuadorian_passport"
+  ],
+  "fact": "Ecuadorian biometric passport, issued since 14 Sept 2020 (en.wiki infobox; Commons mock-up of the current version): burgundy cover with the coat of arms (condor, Chimborazo, river with steamship, sun).",
+  "vis": "img/passports/ecuador.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Fabrizzio Cedeño"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بنما",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pasaporte_paname%C3%B1o_2025.webp",
+   "https://en.wikipedia.org/wiki/Panamanian_passport"
+  ],
+  "fact": "New Panamanian biometric passport (en.wiki infobox, 2025 photo): navy cover with the coat of arms (eagle over a shield with sword and rifle, isthmus, cornucopia, winged wheel).",
+  "vis": "img/passports/panama.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jatniel100"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "جمهورية الدومينيكان",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Biometric_Dominican_Republic_passport.png",
+   "https://en.wikipedia.org/wiki/Dominican_Republic_passport"
+  ],
+  "fact": "Current Dominican Republic biometric passport with chip (en.wiki infobox): dark cover with the coat of arms (shield with a cross and an open Bible between flags); mottos and country name cropped out.",
+  "vis": "img/passports/dominican_republic.jpg",
+  "license": "Public domain",
+  "author": "Unknown author Unknown author"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "هايتي",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passeport_Ha%C3%AFti.webp",
+   "https://en.wikipedia.org/wiki/Haitian_passport"
+  ],
+  "fact": "Haitian biometric passport, biometric since 2015 (en.wiki infobox): navy cover with the coat of arms (royal palm with liberty cap, cannons and flags); motto cropped out.",
+  "vis": "img/passports/haiti.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Willy509"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "نيبال",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Nepal_Passport.jpg",
+   "https://en.wikipedia.org/wiki/Nepalese_passport"
+  ],
+  "fact": "Nepalese biometric passport (en.wiki infobox, 2024 photo): maroon cover with the embossed national emblem (Mount Everest, green hills, map of Nepal, rhododendron wreath); motto ribbon cropped out; contrast enhanced.",
+  "vis": "img/passports/nepal.jpg",
+  "license": "CC0",
+  "author": "Ram nam"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أيسلندا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Icelandic_Passport_%282019%29_-_Front_cover.jpg",
+   "https://en.wikipedia.org/wiki/Icelandic_passport"
+  ],
+  "fact": "Icelandic biometric passport, current version issued from 1 February 2019 (en.wiki infobox; image from Registers Iceland): dark blue cover with the coat of arms (four land guardians: bull, eagle/griffin, dragon and giant); brightened.",
+  "vis": "img/passports/iceland.jpg",
+  "license": "Public domain",
+  "author": "Icelandic Government - Þjóðskrá"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "جزر المالديف",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Maldives_passport.svg",
+   "https://en.wikipedia.org/wiki/Maldivian_passport"
+  ],
+  "fact": "Current Maldivian biometric passport (latest update 25 Jan 2016, en.wiki infobox; image from Maldives Immigration): red cover with the emblem (coconut palm, crescent and star, two flags); ribbon cropped out.",
+  "vis": "img/passports/maldives.jpg",
+  "license": "CC BY 4.0",
+  "author": "Maldives Immigration, Republic of Maldives"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "مدغشقر",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Malagasy_Passport_Cover_2013.svg",
+   "https://en.wikipedia.org/wiki/Malagasy_passport"
+  ],
+  "fact": "Malagasy passport front cover (en.wiki infobox; Commons 2013 cover design): maroon with the national seal (map of Madagascar over a zebu head with sun rays); ring text and motto cropped out.",
+  "vis": "img/passports/madagascar.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "CrabeXBug ; Aryanto Andriamanantena"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "رواندا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Rwandan_Passport.webp",
+   "https://en.wikipedia.org/wiki/Rwandan_passport"
+  ],
+  "fact": "Rwandan passport front cover (en.wiki infobox; East African e-passport): light blue with the national seal (sun, basket, cogwheel, sorghum and coffee, shields); ribbon with the country name cropped out.",
+  "vis": "img/passports/rwanda.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Moise Segikwiye"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الغابون",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cover_of_Gabonese_passport.jpg",
+   "https://en.wikipedia.org/wiki/Gabonese_passport"
+  ],
+  "fact": "Current Gabonese passport with chip (en.wiki infobox): green cover with the coat of arms (two black panthers holding a shield with three discs and a ship, okoume tree); mottos cropped out.",
+  "vis": "img/passports/gabon.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Wikola"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بوركينا فاسو",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passeport_Burkina_Faso_%28version_2025%29.png",
+   "https://en.wikipedia.org/wiki/Burkinab%C3%A9_passport"
+  ],
+  "fact": "Burkinabé passport, 2025 version (AES/Confederation of Sahel States cover, used in en.wiki infobox): green cover with the coat of arms (two horses, shield with a star, crossed spears, open book); name and motto ribbons cropped out.",
+  "vis": "img/passports/burkina_faso.jpg",
+  "license": "CC BY 4.0",
+  "author": "Yendifa"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "موزمبيق",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cover_of_Mozambican_Passport.jpg",
+   "https://en.wikipedia.org/wiki/Mozambican_passport"
+  ],
+  "fact": "Mozambican biometric passport cover (en.wiki infobox): dark blue with the national emblem (star, cogwheel, book, crossed rifle and hoe, sun rays, maize and sugarcane); ribbon cropped out.",
+  "vis": "img/passports/mozambique.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Noble"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بنين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Benin_Biometric_Passport.png",
+   "https://en.wikipedia.org/wiki/Beninese_passport"
+  ],
+  "fact": "Current Beninese passport with chip (en.wiki infobox): green cover with the coat of arms (two leopards, shield with castle, star, palm and ship; horns of plenty); motto ribbon cropped out.",
+  "vis": "img/passports/benin.jpg",
+  "license": "CC0",
+  "author": "Ajeannoel"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الكونغو الديمقراطية",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cover_of_Congolese_Passport.jpg",
+   "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo_passport"
+  ],
+  "fact": "Current DR Congo passport with chip, version first issued 5 June 2025 (en.wiki infobox): blue cover with the coat of arms (leopard head between an elephant tusk and a spear); motto and country name cropped out.",
+  "vis": "img/passports/dr_congo.jpg",
+  "license": "CC0",
+  "author": "Government of the Democratic Republic of the Congo"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "موناكو",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passeport_monegasque.jpg",
+   "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_passport"
+  ],
+  "fact": "Monégasque biometric passport front cover (en.wiki infobox): burgundy cover with the princely arms (red-and-white lozenge shield held by two monks with swords, under a crown and mantle); motto cropped out.",
+  "vis": "img/passports/monaco.jpg",
+  "license": "CC0",
+  "author": "InfattiVedeteCheViDice"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "سيشل",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Edisontd_2022_Passport_Cover_of_Seychelles.jpg",
+   "https://en.wikipedia.org/wiki/Seychellois_passport"
+  ],
+  "fact": "Seychellois biometric passport, first issued November 2022 (en.wiki infobox): burgundy cover with the coat of arms (giant tortoise and coco-de-mer palm on the shield, two sailfish, tropicbird crest); motto and name cropped out.",
+  "vis": "img/passports/seychelles.jpg",
+  "license": "CC BY 4.0",
+  "author": "The National Police of the Netherlands"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "أندورا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Passaport_andorr%C3%A0.jpg",
+   "https://en.wikipedia.org/wiki/Andorran_passport"
+  ],
+  "fact": "Andorran biometric passport, issued since 8 Feb 2007 (en.wiki infobox): dark cover with the coat of arms (mitre and crozier, Foix bars, Catalan bars, Béarn cows); motto ribbon cropped out.",
+  "vis": "img/passports/andorra.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Boigandorra"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "سنغافورة",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Singapore_Passport.svg",
+   "https://en.wikipedia.org/wiki/Singapore_passport"
+  ],
+  "fact": "Current Singapore biometric passport (2017 version; en.wiki infobox, CC0 SVG of the cover): red cover with the coat of arms (lion and tiger holding a red shield with a crescent and five stars); motto ribbon and name cropped out.",
+  "vis": "img/passports/singapore.jpg",
+  "license": "CC0",
+  "author": "มองโกเลีย๔๔"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "جنوب أفريقيا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:SA_Passport_Coat_of_Arms_2010_web.jpg",
+   "https://en.wikipedia.org/wiki/South_African_passport"
+  ],
+  "fact": "Current South African passport, version first issued 1 April 2009 (en.wiki infobox; Commons photo 2010): dark green cover with the coat of arms (secretary bird with rising sun, protea, shield with two Khoisan figures); motto cropped out.",
+  "vis": "img/passports/south_africa.jpg",
+  "license": "Public domain",
+  "author": "Mrllamax"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "فنلندا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Finland_passport_2023.jpg",
+   "https://en.wikipedia.org/wiki/Finnish_passport"
+  ],
+  "fact": "Finnish passport, current version issued since 13 March 2023 (en.wiki infobox; Commons photo of the 2023 passport): burgundy cover with the coat of arms (crowned lion with a sword standing on a sabre, roses).",
+  "vis": "img/passports/finland.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Santeri Viinamäki"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "فنزويلا",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Pasaporte_Venezolano_Mercosur.jpeg",
+   "https://en.wikipedia.org/wiki/Venezuelan_passport"
+  ],
+  "fact": "Venezuelan biometric passport, second biometric version issued since 17 April 2015 (en.wiki infobox): navy cover with the coat of arms (wheat sheaf, flags and swords, galloping white horse, cornucopias); ribbons with text cropped out.",
+  "vis": "img/passports/venezuela.jpg",
+  "license": "Public domain",
+  "author": "Osmar Rodríguez"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "قبرص",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Cyprus_current_passport_issued_in_2019.jpg",
+   "https://en.wikipedia.org/wiki/Cypriot_passport"
+  ],
+  "fact": "Cypriot biometric passport (en.wiki infobox shows the same cover; Commons photo of a passport issued 2019): burgundy cover with the national emblem (dove with an olive branch on a shield, olive wreath).",
+  "vis": "img/passports/cyprus.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Heytherekshetere"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "مقدونيا الشمالية",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:Macedonian_passport_types.svg",
+   "https://en.wikipedia.org/wiki/Macedonian_passport"
+  ],
+  "fact": "Current ordinary passport of North Macedonia (burgundy cover in the en.wiki infobox image of passport types): emblem with the sun rising over a mountain and lake, wheat, tobacco and poppy wreath.",
+  "vis": "img/passports/north_macedonia.jpg",
+  "license": "CC0",
+  "author": "Pta345MK"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ليختنشتاين",
+  "src": [
+   "https://commons.wikimedia.org/wiki/File:F%C3%BCrstentumLiechtensteinReisepassCover.png",
+   "https://en.wikipedia.org/wiki/Liechtenstein_passport"
+  ],
+  "fact": "Liechtenstein passport cover from the Government of Liechtenstein (en.wiki infobox): navy cover with the princely coat of arms (quartered shield under a princely crown and mantle).",
+  "vis": "img/passports/liechtenstein.jpg",
+  "license": "Public domain",
+  "author": "Government of Liechenstein"
+ }
+]

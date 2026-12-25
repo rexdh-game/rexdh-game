@@ -1,0 +1,100 @@
+[
+ {
+  "q": "ما الاسم السري الذي كشفت به Riot عن فالورانت عام 2019 قبل إعلان اسمها الحقيقي؟",
+  "a": "Project A",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Valorant was teased under the codename Project A in October 2019."
+ },
+ {
+  "q": "ما اسم العملة التي تجمعها باللعب والمهام اليومية وتفتح بها العملاء الجدد دون دفع مال حقيقي؟",
+  "a": "Kingdom Credits (كينغدوم كريدتس)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Agents are unlocked with Kingdom Credits, earned by playing games or completing daily and weekly tasks."
+ },
+ {
+  "q": "ما الفريق الذي فاز ببطولة VCT Champions عام 2025 في باريس بعد فوزه على Fnatic؟",
+  "a": "NRG",
+  "src": [
+   "https://esportsinsider.com/2025/10/nrg-lifts-valorant-champions-2025-trophy",
+   "https://www.strafe.com/news/read/nrg-prevail-over-fnatic-in-champions-paris-2025-grand-finals-to-lift-trophy/"
+  ],
+  "fact": "NRG beat Fnatic 3-2 in the grand final in Paris on 5 October 2025."
+ },
+ {
+  "q": "ماذا يحدث لجيت (Jett) أثناء قدرتها القصوى Blade Storm إذا قتلت خصماً برمية سكين واحدة؟",
+  "a": "تُعاد لها كل السكاكين",
+  "src": [
+   "https://playvalorant.com/en-us/agents/jett/"
+  ],
+  "fact": "Blade Storm: FIRE throws a single knife and recharges knives on a kill; ALT FIRE throws all but does not recharge."
+ },
+ {
+  "q": "من صاحبة القدرة القصوى Lockdown؟",
+  "a": "كيلجوي (Killjoy)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/killjoy/"
+  ],
+  "fact": "Killjoy: equip the Lockdown device; after a long windup it Detains all enemies caught in the radius."
+ },
+ {
+  "q": "من العميل الذي لا يستطيع استخدام قدرته القصوى إلا على جثة خصم، فيكشف بها مواقع بقية الأعداء؟",
+  "a": "سايفر (Cypher)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/cypher/"
+  ],
+  "fact": "Cypher ultimate: instantly use on a dead enemy player to reveal the location of all living enemy players."
+ },
+ {
+  "q": "من العميل الذي تطلق قدرته القصوى ثلاث موجات طاقة طويلة المدى تخترق الجدران؟",
+  "a": "سوفا (Sova)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/sova/"
+  ],
+  "fact": "Sova ultimate: a bow with three long-range wall-piercing energy blasts."
+ },
+ {
+  "q": "من العميل السنغالي الذي يعطّل قدرات خصومه، وتجعله قدرته القصوى محصّناً ضد كل التأثيرات السلبية؟",
+  "a": "فيتو (Veto)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/veto/"
+  ],
+  "fact": "Senegalese enforcer Veto nullifies opponents' powers; his ultimate makes him IMMUNE to all debuffs."
+ },
+ {
+  "q": "ما النمط الذي تسجّل فيه مع أصدقائك فريقاً من خمسة وتنافسون في دوري بأقسام، ويتضمّن اختيار الخرائط ومنعها؟",
+  "a": "Premier (بريمير)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Premier: players create a team of five to compete in divisions, with a pick-and-ban system for maps."
+ },
+ {
+  "q": "ما النمط الذي ينتقل فيه فريقك من سلاح إلى آخر عبر 12 مستوى كلما جمعتم عدداً من القتلات؟",
+  "a": "Escalation (إسكاليشن)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Escalation is a team-based gun game: teams get kills to advance through 12 levels of weapons."
+ },
+ {
+  "q": "ما النمط القديم الذي كان الفريق كله يلعب فيه بالعميل نفسه، قبل أن يُحذف عام 2023؟",
+  "a": "Replication (ريبليكيشن)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "In Replication the entire team plays the same voted agent; the mode was removed in patch 7.0 (June 2023)."
+ },
+ {
+  "q": "ما النمط الذي له خرائط صغيرة خاصة به مثل Piazza وKasbah، ويفوز فيه أول فريق يصل إلى 100 قتلة؟",
+  "a": "Team Deathmatch (تيم ديثماتش)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant",
+   "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/"
+  ],
+  "fact": "Team Deathmatch is played on its own maps (Piazza, District, Kasbah, Drift, Glitch); first team to 100 kills wins."
+ }
+]

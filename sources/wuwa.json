@@ -1,0 +1,570 @@
+[
+ {
+  "q": "من عضو فرقة رقص الأسد (Liondance Troupe) في جينجو، الشخصية 5 نجوم بعنصر Glacio الذي يقاتل بالقفازات؟",
+  "a": "لينغيانغ (Lingyang)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Lingyang"
+  ],
+  "fact": "Lingyang page: 5-star Glacio Gauntlets Resonator, member of the Liondance Troupe in Jinzhou."
+ },
+ {
+  "q": "في مقدمة القصة، عندما يستيقظ البطل فاقد الذاكرة، من الشخصية التي تقترح أن تناديه «Rover» (الرحّالة) إلى أن يتذكّر اسمه الحقيقي؟",
+  "a": "يانغيانغ (Yangyang)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Utterance_of_Marvels:_I",
+   "https://wutheringwaves.fandom.com/wiki/Yangyang"
+  ],
+  "fact": "Prologue quest Utterance of Marvels: I — Yangyang: 'Rover... can we call you that before you can remember your true name?' (Chixia is also present, so she is not used as a distractor)."
+ },
+ {
+  "q": "من الشخصية بعنصر Fusion التي تقاتل بمسدّسين وتعمل في دوريات الأمن بجينجو، وتحلم دائماً أن تصبح بطلة؟",
+  "a": "تشيشيا (Chixia)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Chixia",
+   "https://wutheringwaves.fandom.com/wiki/Chixia/Voicelines"
+  ],
+  "fact": "Chixia: 4-star Fusion Pistols, Public Security Bureau street patrol; voicelines: always wanted to become a hero."
+ },
+ {
+  "q": "ماذا يُسمّى نظام السحب (الغاتشا) في ويذرنق ويفز؟",
+  "a": "Convene",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Convene"
+  ],
+  "fact": "Convene page: Convene is the gacha system in Wuthering Waves."
+ },
+ {
+  "q": "في يونيو 2026 (إصدار 3.4) انضمت لوسي (Lucy) وريبيكا (Rebecca) إلى ويذرنق ويفز ضمن تعاون مع أي أنمي شهير؟",
+  "a": "Cyberpunk: Edgerunners",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Version/3.4",
+   "https://wutheringwaves.fandom.com/wiki/Lucy",
+   "https://wutheringwaves.fandom.com/wiki/Rebecca"
+  ],
+  "fact": "Fandom Version/3.4 \"The Dream Not Dreamed\" (June 8, 2026): Lucy and Rebecca, part of the Cyberpunk: Edgerunners collaboration."
+ },
+ {
+  "q": "ما وسيلة التنقل الجديدة التي أضافها إصدار 3.0 (ديسمبر 2025) لاستكشاف المنطقة الجديدة بسرعة أكبر؟",
+  "a": "دراجة نارية (Expedition Motorbike)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Expedition_Motorbike",
+   "https://wutheringwaves.fandom.com/wiki/Version/3.0"
+  ],
+  "fact": "Fandom: the Expedition Motorbike is a utility for travelling Lahai-Roi more efficiently (Change History 3.0; Version 3.0 released 2025-12-25)."
+ },
+ {
+  "q": "ما اسم الأبراج المنتشرة في خريطة ويذرنق ويفز التي تُستخدم للانتقال السريع (Fast Travel)؟",
+  "a": "Resonance Beacon",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Resonance_Beacon"
+  ],
+  "fact": "Resonance Beacons are structures across Solaris-3 used to fast travel and heal Resonators."
+ },
+ {
+  "q": "في مارس 2025 وصلت ويذرنق ويفز إلى أجهزة ماك (Mac). أي رئيس تنفيذي لشركة تقنية عملاقة ظهر بنفسه في حدث لـKuro Games ليقدّم نسخة الماك؟",
+  "a": "تيم كوك (Tim Cook)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kuro_Games",
+   "https://en.wikipedia.org/wiki/Wuthering_Waves"
+  ],
+  "fact": "Wikipedia Kuro Games: on March 25, 2025 Apple CEO Tim Cook appeared at a Kuro Games event to preview the macOS version; Mac version released March 27, 2025."
+ },
+ {
+  "q": "ما اسم الرفيق الصغير الظريف الذي يعيش داخل جسد الرحّالة (Rover) ويرافقه طوال القصة؟",
+  "a": "آبي (Abby)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Abby",
+   "https://wutheringwaves.fandom.com/wiki/A_New_Companion"
+  ],
+  "fact": "Fandom: Abby is the deuteragonist; shares a symbiotic relationship with Rover and resides within Rover's Tacet Mark."
+ },
+ {
+  "q": "ما اسم المنطقة الجديدة التي أضافها إصدار 3.0 «We Who See the Stars» في ديسمبر 2025؟",
+  "a": "Lahai-Roi",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Version/3.0",
+   "https://wutheringwaves.fandom.com/wiki/Lahai-Roi"
+  ],
+  "fact": "Fandom Version/3.0 \"We Who See the Stars\" (2025-12-25) adds Lahai-Roi."
+ },
+ {
+  "q": "أواخر 2024 أصبحت شركة صينية عملاقة المساهمَ المسيطر (51.4%) في Kuro Games مطوّرة ويذرنق ويفز. ما هي؟",
+  "a": "تينسنت (Tencent)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kuro_Games"
+  ],
+  "fact": "Wikipedia Kuro Games: in November 2024 Tencent raised its stake to 51.4%, becoming the sole external shareholder."
+ },
+ {
+  "q": "ما اسم المنظمة الشريرة التي ينتمي إليها سكار (Scar)، أحد أبرز أشرار الفصل الأول في جينجو؟",
+  "a": "Fractsidus",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Scar",
+   "https://wutheringwaves.fandom.com/wiki/Fractsidus"
+  ],
+  "fact": "Scar is an Overseer of the Fractsidus and the main antagonist of Chapter I: Act III 'Ominous Star'."
+ },
+ {
+  "q": "زاني (Zani) بعنصر Spectro، الموظفة الملتزمة التي لا تتأخّر عن دوامها، تعمل في أي نوع من المؤسسات في مدينة Ragunna؟",
+  "a": "بنك (Averardo Bank)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Zani"
+  ],
+  "fact": "Fandom: Zani is a staff member of the Montelli Family's Averardo Bank in Ragunna; clocks in on time without fail."
+ },
+ {
+  "q": "في Rinascita تتنقّل عبر القنوات المائية بقوارب الجندول (Gondola). ما هي هذه الجندولات في الحقيقة؟",
+  "a": "إيكو (Echoes) مائية تركبها",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Gondola"
+  ],
+  "fact": "Fandom Gondola: a transport Echo used instead of boats to travel across water in Rinascita (\"An Echo boat that glides through Ragunna's canals\")."
+ },
+ {
+  "q": "ما اسم المهرجان الكبير الذي يُقام في مدينة Ragunna تكريماً لحارس المنطقة، ويُتوَّج فيه أفضل مؤدٍّ بإكليل الغار (Laurel)؟",
+  "a": "الكرنفال (Carnevale)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Carnevale",
+   "https://wutheringwaves.fandom.com/wiki/Imperator"
+  ],
+  "fact": "The Carnevale in Ragunna honors the Sentinel Imperator, who crowns the finest performer with the Laurel."
+ },
+ {
+  "q": "ما اسم الكوكب الذي تجري عليه أحداث ويذرنق ويفز؟",
+  "a": "Solaris-3",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Solaris-3"
+  ],
+  "fact": "Solaris-3, the third planet from its sun, is the setting of Wuthering Waves."
+ },
+ {
+  "q": "ما اسم الطاقة التي إذا امتلأت ثم بدّلت الشخصية تنطلق مهارة الخروج (Outro) ومهارة الدخول (Intro)؟",
+  "a": "Concerto Energy",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Concerto_Energy",
+   "https://wutheringwaves.fandom.com/wiki/Outro_Skill"
+  ],
+  "fact": "Switching when Concerto Energy is full triggers the exiting Resonator's Outro Skill and the incoming one's Intro Skill."
+ },
+ {
+  "q": "ما اسم العلامة الموجودة على جسد كل رنّان (Resonator)، والتي تعمل كقناة لقوته (Forte)؟",
+  "a": "Tacet Mark",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Glossary"
+  ],
+  "fact": "Glossary: the Tacet Mark is the body symbol that serves as the conduit for a Resonator's Forte."
+ },
+ {
+  "q": "من الحارسة الشخصية لحاكمة جينجو جينشي (Jinhsi)، بعنصر Glacio وتقاتل بالسيف؟",
+  "a": "سانهوا (Sanhua)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Sanhua"
+  ],
+  "fact": "Sanhua: 4-star Glacio Sword, assigned to Jinhsi's household as the Magistrate's bodyguard."
+ },
+ {
+  "q": "من المعالِجة 4 نجوم بعنصر Glacio من أكاديمية Huaxu، يرافقها مخلوق صغير اسمه You'tan يساعدها في الشفاء؟",
+  "a": "بايجي (Baizhi)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Baizhi"
+  ],
+  "fact": "Baizhi: 4-star Glacio Rectifier healer, Huaxu Academy researcher; her Remnant Creature companion is You'tan."
+ },
+ {
+  "q": "ما اسم الأكاديمية التي يصل إليها الرحّالة في إصدار 3.0، حيث تدرس لايني (Lynae) وتعمل البروفيسورة مورني (Mornye)؟",
+  "a": "Startorch Academy",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Startorch_Academy",
+   "https://wutheringwaves.fandom.com/wiki/Lynae",
+   "https://wutheringwaves.fandom.com/wiki/Mornye"
+  ],
+  "fact": "Lynae is a Preparatory Program student at Startorch Academy; Mornye is a professor there."
+ },
+ {
+  "q": "ما اسم الزعيم الناري بعنصر Fusion الذي تُحوّلك الإيكو الخاصة به عند الضغط المطوّل إلى «وضع الركوب» (Riding Mode)؟",
+  "a": "Inferno Rider",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Inferno_Rider/Echo",
+   "https://wutheringwaves.fandom.com/wiki/Inferno_Rider"
+  ],
+  "fact": "Fandom Inferno Rider/Echo: long press the Echo Skill to transform into Inferno Rider and enter the Riding Mode; Overlord Class Fusion boss."
+ },
+ {
+  "q": "كارلوتا (Carlotta) هي الابنة الثانية لأي عائلة نافذة في Rinascita؟",
+  "a": "عائلة Montelli",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Carlotta"
+  ],
+  "fact": "Carlotta is the second daughter of the esteemed Montelli Family of Rinascita."
+ },
+ {
+  "q": "روتشيا (Roccia) كوميدية ارتجالية في فرقة «Troupe of Fools». ما اسم رفيقها الأقرب الذي يساعدها في القتال؟",
+  "a": "بيرو (Pero)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Roccia"
+  ],
+  "fact": "Roccia: improvisational comedian, First Mate of the Troupe of Fools; Pero is her closest companion (Intro: 'Pero, Help')."
+ },
+ {
+  "q": "ما اسم نظام «مستوى العالم» الذي يرتفع مع Union Level ويرفع مستوى الأعداء في الخريطة؟",
+  "a": "SOL3 Phase",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/SOL3_Phase_Ascension:_Phase_I",
+   "https://wutheringwaves.fandom.com/wiki/Union_Level"
+  ],
+  "fact": "Raising Union Level advances SOL3 Phase, which increases enemy levels; it can be lowered from the menu."
+ },
+ {
+  "q": "ما اسم الجائزة التي فازت بها ويذرنق ويفز في حفل The Game Awards 2025؟",
+  "a": "صوت اللاعبين (Players' Voice)",
+  "src": [
+   "https://en.wikipedia.org/wiki/The_Game_Awards_2025",
+   "https://en.wikipedia.org/wiki/Wuthering_Waves"
+  ],
+  "fact": "Wikipedia TGA 2025: Players' Voice is the 100% public-voted award; Clair Obscur lost the fan-voted Players' Voice to Wuthering Waves. WuWa was only nominated for Best Mobile Game."
+ },
+ {
+  "q": "منطقة Rinascita التي أُضيفت في إصدار 2.0 (يناير 2025) مستوحاة من أي مدينة إيطالية؟",
+  "a": "البندقية (Venice)",
+  "src": [
+   "https://store.epicgames.com/news/wuthering-waves-version-2-rinascita-guide-what-to-expect",
+   "https://wutheringwaves.fandom.com/wiki/Rinascita"
+  ],
+  "fact": "Epic Games Store guide (read via search extract): Rinascita is a Venice-inspired region (Venetian Carnevale, rivers, gondolas). Fandom: \"Rinascita\" is Italian for rebirth."
+ },
+ {
+  "q": "ما معنى اسم المصارعة لوبا (Lupa) باللغة اللاتينية؟",
+  "a": "أنثى الذئب",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Lupa",
+   "https://wutheringwaves.fandom.com/wiki/Lupa/Combat"
+  ],
+  "fact": "Fandom Lupa trivia: \"Lupa\" is Latin for she-wolf; her kit: Wolflame, Wolfaith, Resonance Skill \"Dance With the Wolf\", \"Pack Hunt\"."
+ },
+ {
+  "q": "مظلّة كانتاريلا (Cantarella) وأزياؤها مستوحاة من أي كائن بحري؟",
+  "a": "قنديل البحر",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Cantarella",
+   "https://wutheringwaves.fandom.com/wiki/Cantarella/Combat",
+   "https://www.pixivision.net/en/a/10927"
+  ],
+  "fact": "Fandom: Cantarella is the 36th matriarch of the Fisalia family; her trophy is \"Jellyfish Locker\". Pixivision: her outfit and parasol resemble jellyfish; in battle she projects visions of the deep sea and jellyfish."
+ },
+ {
+  "q": "ما اسم المادة الخاصة بكل شخصية التي تُستهلك لتفعيل عُقد سلسلة الرنين (Sequence Nodes)؟",
+  "a": "Waveband",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Wavebands"
+  ],
+  "fact": "Each Sequence Node activation consumes that Resonator's Waveband."
+ },
+ {
+  "q": "من الشخصية 5 نجوم بعنصر Havoc (إصدار 2.5، يوليو 2025) الملقّبة بـ«قائدة الأوركسترا» (The Conductor)، التي تضبط الترددات بعصا القيادة؟",
+  "a": "فرولوفا (Phrolova)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Phrolova"
+  ],
+  "fact": "Phrolova: 5-star Havoc Rectifier (v2.5), former Fractsidus Overseer titled 'The Conductor'; her baton tunes frequencies."
+ },
+ {
+  "q": "ما اسم الزعيم القرد العملاق بعنصر Aero الذي يحرس شجرة البانيان الضخمة في منطقة Dim Forest؟",
+  "a": "Feilian Beringal",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Feilian_Beringal"
+  ],
+  "fact": "Feilian Beringal: giant ape-like Aero Overlord boss residing at the towering banyan tree (Giant Banyan, Dim Forest)."
+ },
+ {
+  "q": "يلقّب سكان Ragunna عائلة Fisalia التي تتزعّمها كانتاريلا (Cantarella) بلقب مخيف: «... Ragunna». ما هو؟",
+  "a": "سُمّ Ragunna (Poison of Ragunna)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Fisalia_Family"
+  ],
+  "fact": "Fandom Fisalia Family: skilled in the art of poison; citizens call them the \"Poison of Ragunna\"."
+ },
+ {
+  "q": "من الشاعرة المتجوّلة (Bard) بعنصر Aero في Rinascita، التي تغني للناس بحثاً عن الإلهام؟",
+  "a": "تشاكونا (Ciaccona)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Ciaccona"
+  ],
+  "fact": "Ciaccona: 5-star Aero Pistols (v2.3), a free-spirited bard wandering Rinascita in search of inspiration."
+ },
+ {
+  "q": "من الباحث سريع الغضب في أكاديمية Huaxu الذي يهدّئ أعصابه بالعبث بولّاعة منقوش عليها تنين؟",
+  "a": "مورتيفي (Mortefi)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Mortefi/Backstory",
+   "https://wutheringwaves.fandom.com/wiki/Mortefi"
+  ],
+  "fact": "Mortefi: Fusion Pistols Tacetite Weapons Researcher at Huaxu; fidgets with a dragon-patterned lighter to quell his temper."
+ },
+ {
+  "q": "في إصدار 3.5 (يوليو 2026) عادت إحدى أوائل الشخصيات المجانية بنسخة 5 نجوم جديدة بعنصر Havoc تحمل لقب Xuanling. من هي؟",
+  "a": "يانغيانغ (Yangyang)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Yangyang:_Xuanling",
+   "https://wutheringwaves.fandom.com/wiki/Version/3.5"
+  ],
+  "fact": "Fandom Yangyang: Xuanling: 5-star Havoc Sword, release 2026-07-10 (Version 3.5); her original version is the free 4-star Aero Yangyang."
+ },
+ {
+  "q": "في إصدار 3.7 (سبتمبر 2026) أصبحت حارسة منطقة Mengzhou أول حارسة (Sentinel) قابلة للعب في ويذرنق ويفز. ما اسمها؟",
+  "a": "هسين (Hsin)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Hsin",
+   "https://wutheringwaves.fandom.com/wiki/Version/3.7"
+  ],
+  "fact": "Fandom Hsin: \"The Moon Fox\", one of Huanglong's seven Sentinels (Mengzhou); \"the first playable Sentinel\"; released 2026-09-30 in Version 3.7."
+ },
+ {
+  "q": "في Rinascita تُبجَّل كارتيثيا (Cartethyia) بوصفها «العذراء المباركة» (Blessed Maiden) تحت اسم آخر. ما هو؟",
+  "a": "Fleurdelys",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Cartethyia",
+   "https://wutheringwaves.fandom.com/wiki/Fleurdelys"
+  ],
+  "fact": "Fandom Cartethyia: throughout Rinascita she is revered as Fleurdelys, the \"Blessed Maiden\"."
+ },
+ {
+  "q": "ما اسما الخروفين الصوفيين (Woolies) اللذين يرافقان إنكور (Encore)؟",
+  "a": "كوزموس وكلاودي (Cosmos & Cloudy)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Encore",
+   "https://wutheringwaves.fandom.com/wiki/Cosmos"
+  ],
+  "fact": "Encore is always accompanied by two Woolies: Cosmos (black) and Cloudy (white)."
+ },
+ {
+  "q": "ما اسم الحارس (Sentinel) الذي كان يحمي منطقة Rinascita؟",
+  "a": "Imperator",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Imperator"
+  ],
+  "fact": "Imperator was Rinascita's Sentinel (originally a Pegasus form)."
+ },
+ {
+  "q": "ما اسم الـThrenodian، الخصم الرئيسي للفصل الثاني من القصة في Rinascita؟",
+  "a": "Leviathan",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Leviathan"
+  ],
+  "fact": "Leviathan is the Threnodian of Rinascita and the main antagonist of Chapter II."
+ },
+ {
+  "q": "حسب القصة، من الذي أسّس منظمة Black Shores في الماضي؟",
+  "a": "الرحّالة (Rover)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Black_Shores"
+  ],
+  "fact": "Black Shores wiki: founder Rover; Rover stepped down ~20 years earlier, Tethys System and Shorekeeper took over."
+ },
+ {
+  "q": "ماذا تُسمّى حالة فقدان الرنّان السيطرة على قدرته (Forte) بسبب الضغط النفسي أو الإفراط في استخدامها؟",
+  "a": "Overclocking",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Overclocking",
+   "https://wutheringwaves.fandom.com/wiki/Glossary"
+  ],
+  "fact": "Overclocking: a Resonator loses command of their Forte after psychological strain or overuse of their Resonance ability."
+ },
+ {
+  "q": "في قصة إصدار 3.0، ما السرّ الذي تخفيه الطالبة لايني (Lynae)؟",
+  "a": "انتحلت هوية طالبة حقيقية كانت جاسوسة لـFractsidus",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Lynae"
+  ],
+  "fact": "Lynae stole the identity of the real Lynae, a Fractsidus operative attending the academy as a spy, to escape the Lawless Zone."
+ },
+ {
+  "q": "في إصدار 3.5 (يوليو 2026) حصل الرحّالة (Rover) على عنصره الرابع بعد ثلاثة عناصر سابقة. ما هو هذا العنصر الجديد؟",
+  "a": "Electro",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Attribute/Rover",
+   "https://wutheringwaves.fandom.com/wiki/Version/3.5"
+  ],
+  "fact": "Fandom Attribute/Rover: Spectro & Havoc (1.0), Aero (2.2), Electro (3.5, during \"Xuanling Sings, Storm Quelled\")."
+ },
+ {
+  "q": "ما مهنة يوهو (Youhu) التي بُنيت عليها مهاراتها العشوائية في القتال؟",
+  "a": "مثمّنة تحف وأنتيكات",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Youhu"
+  ],
+  "fact": "Youhu's official description: a voluble and whimsical antique appraiser; her kit draws random Antiques."
+ },
+ {
+  "q": "قبل أن يصبح جيان (Jiyan) جنرال فرقة Midnight Rangers، في أي مجال كان يعمل مثل عائلته؟",
+  "a": "الطب",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Jiyan"
+  ],
+  "fact": "Born in a family devoted to medicine; relinquished his role in medicine and took up arms."
+ },
+ {
+  "q": "من الجنرال الذي قاد فرقة Midnight Rangers قبل جيان (Jiyan) واختفى في المعركة؟",
+  "a": "Geshu Lin",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Geshu_Lin"
+  ],
+  "fact": "Geshu Lin: former general of the Midnight Rangers and Jiyan's predecessor; vanished fighting Ovathrax."
+ },
+ {
+  "q": "ما اسم الـThrenodian الذي يمثّل «الحرب» ويهدّد مدينة جينجو في الفصل الأول؟",
+  "a": "Ovathrax",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Ovathrax"
+  ],
+  "fact": "Ovathrax, the Threnodian of War, main antagonist of Chapter I: Jinzhou Rising."
+ },
+ {
+  "q": "ما الاسم الحقيقي لـ«آبي» (Abby) رفيق الرحّالة، كما تكشفه القصة لاحقاً؟",
+  "a": "أبراكساس (Abraxas)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Abby"
+  ],
+  "fact": "Abby's real name, Abraxas, was hinted in 'A New Companion' and later confirmed by Leviathan in 'Dawn Breaks on Dark Tides'."
+ },
+ {
+  "q": "ما اسم عاصمة دولة Huanglong؟",
+  "a": "Mingting",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Huanglong",
+   "https://wutheringwaves.fandom.com/wiki/Mingting"
+  ],
+  "fact": "Mingting is the capital of Huanglong, the nation's political, economic and cultural hub."
+ },
+ {
+  "q": "لينغيانغ (Lingyang) هو آخر من بقي على قيد الحياة من أي كائنات أسطورية؟",
+  "a": "السوانّي (Suan'ni)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Lingyang"
+  ],
+  "fact": "Lingyang: member of the Liondance Troupe and the last living Suan'ni."
+ },
+ {
+  "q": "من الشخصية التي وُلدت عمياء، ثم منحتها كارثة Waveworn أصابت بلدتها بصراً مشوّهاً يرى العالم على غير حقيقته؟",
+  "a": "سانهوا (Sanhua)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Sanhua/Backstory"
+  ],
+  "fact": "Sanhua was born blind; the erosion of the Waveworn Phenomenon gave her anomalous vision. Sole survivor of her town."
+ },
+ {
+  "q": "كالكارو (Calcharo) قائد مرتزقة لا يعمل إلا بثمن. كم يطلب من الفقراء اليائسين الذين يستنجدون به؟",
+  "a": "عملة واحدة (1 Shell Credit)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Calcharo/Backstory"
+  ],
+  "fact": "Faced with desperate, impoverished people, Calcharo would charge a symbolic fee of one Shell Credit."
+ },
+ {
+  "q": "في أساطير مدينة Ragunna بطل غامض يحارب الجريمة ليلاً يُعرف باسم The Blazing Nightwalker. من الشخصية التي تخفي هذه الهوية؟",
+  "a": "زاني (Zani)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Zani",
+   "https://wutheringwaves.fandom.com/wiki/Zani/Backstory"
+  ],
+  "fact": "Zani, title \"The Blazing Nightwalker\": secret vigilante history."
+ },
+ {
+  "q": "ما الاسم الرمزي (Codename) لفرولوفا (Phrolova) داخل منظمة Fractsidus، وهو اسم إلهة السحر عند الإغريق؟",
+  "a": "Hecate",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Fractsidus"
+  ],
+  "fact": "Fractsidus table: Phrolova, codename \"Hecate\"; Hecate is the Greek goddess of witchcraft."
+ },
+ {
+  "q": "تعطّل كارثة الـLament قوانين الفيزياء كلها ما عدا قوة واحدة تبقى ثابتة. ما هي؟",
+  "a": "الجاذبية",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/The_Lament"
+  ],
+  "fact": "The Lament disrupts the fundamental laws of physics, with gravity remaining the only consistent force."
+ },
+ {
+  "q": "كان لدولة Huanglong في الأصل حارس (Sentinel) واحد ثم انقسم. إلى كم حارس انقسم؟",
+  "a": "سبعة",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Sentinel"
+  ],
+  "fact": "The Sentinels of Huanglong were originally one being before being split into seven, each guarding a province."
+ },
+ {
+  "q": "من الشخصية التي فقدت جسدها بسبب الـOverclocking، وصارت شبحاً رقمياً لا يراها إلا الرحّالة؟",
+  "a": "Aemeath",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Aemeath"
+  ],
+  "fact": "Aemeath lost her body after Overclocking to resonate with the Exostrider; roamed Lahai-Roi as a digital ghost visible only to Rover."
+ },
+ {
+  "q": "كارتيثيا (Cartethyia) لم تولد من أبوين حقيقيين، فمن الذي صنعها وزرع في ذاكرتها عائلة وهمية؟",
+  "a": "Leviathan",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Imperator",
+   "https://wutheringwaves.fandom.com/wiki/Cartethyia"
+  ],
+  "fact": "Leviathan hijacked Imperator's return pod, leading to the creation of Cartethyia, and implanted false family memories; her page lists Leviathan as creator."
+ },
+ {
+  "q": "من أين أخذت صائدة الوحوش غالبرينا (Galbrena) اسمها الحالي؟",
+  "a": "من وحش Tacet Discord التهمت قوته",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Galbrena"
+  ],
+  "fact": "Galbrena got her new name from a legendary Tacet Discord she consumed, the \"Flame Demon\" Galbrena; formerly known as \"Angel\"."
+ },
+ {
+  "q": "من كانت تحمل لقب «العذراء المباركة» (Blessed Maiden) في Rinascita ثم تخلّت عنه لكارتيثيا (Cartethyia)؟",
+  "a": "كانتاريلا (Cantarella)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Sentinel",
+   "https://wutheringwaves.fandom.com/wiki/Cantarella"
+  ],
+  "fact": "Cantarella: chosen Resonator of Imperator, relinquished powers and ceded the title to Cartethyia; former Blessed Maiden."
+ },
+ {
+  "q": "ما اللقب الذي يحمله كريستوفورو (Cristoforo)، أحد قادة Fractsidus الذي يرى المآسي عروضاً فنية؟",
+  "a": "الكاتب المسرحي (The Playwright)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Cristoforo"
+  ],
+  "fact": "Cristoforo, Overseer of the Fractsidus, title \"The Playwright\"."
+ },
+ {
+  "q": "ما اسم الزهرة التي يحملها كل عضو في منظمة Black Shores، ولا يستطيع أحد أن يطأ أرض الجزيرة بدونها؟",
+  "a": "Blake Bloom",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Black_Shores"
+  ],
+  "fact": "Their symbol is a Blake Bloom; each member wears it and only those who wear it can step on their soil."
+ },
+ {
+  "q": "ما الشكل الأصلي لحارس منطقة Rinascita قبل أن يندمج مع الـThrenodian ويتغيّر شكله؟",
+  "a": "حصان مجنّح (بيغاسوس)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Imperator"
+  ],
+  "fact": "Imperator's original form was a Pegasus; it only assumed the Sea-Horse form after merging with Leviathan."
+ },
+ {
+  "q": "تشيويوان (Qiuyuan) سيّاف أعمى هارب في كل أنحاء Huanglong. ما الجريمة التي لُفّقت له؟",
+  "a": "قتل المعلّم Liang Dongyuan",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Qiuyuan"
+  ],
+  "fact": "Framed by the Grand Architect for the murder of Grandmaster Liang Dongyuan; now a fugitive."
+ },
+ {
+  "q": "من ماذا يتكوّن جسد شوركيبر (Shorekeeper) التي ليست بشراً؟",
+  "a": "بلورات طاقة نقية (Remnant Energy)",
+  "src": [
+   "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory",
+   "https://wutheringwaves.fandom.com/wiki/Shorekeeper"
+  ],
+  "fact": "The Shorekeeper is composed entirely of high-purity Remnant Energy crystals."
+ }
+]

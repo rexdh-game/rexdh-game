@@ -1,0 +1,488 @@
+[
+ {
+  "q": "ماذا يفعل جيف القرش (Jeff the Land Shark) بالأبطال القريبين منه عندما يستخدم قدرته الخارقة It's Jeff!؟",
+  "a": "يبتلعهم ثم يبصقهم",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark",
+   "https://www.marvelrivals.com/heroes/0qmdlat6ntsoy/index.html"
+  ],
+  "fact": "Fandom: his Ultimate It's Jeff! swallows enemies and allies, then spits them out after a few seconds."
+ },
+ {
+  "q": "ما الذي يشحنه غامبيت (Gambit) بالطاقة ثم يرميه في المعركة، ليفجّر الأعداء أو ليعالج زملاءه؟",
+  "a": "أوراق اللعب",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Gambit",
+   "https://marvelrivals.fandom.com/wiki/Season_5:_Love_is_a_Battlefield"
+  ],
+  "fact": "Fandom/official description: his charged playing cards explode on foes or heal allies; added in Season 5.0 (Nov 14, 2025)."
+ },
+ {
+  "q": "كيف حصل الأربعة المذهلون (Fantastic Four) على قواهم في القصص المصورة؟",
+  "a": "تعرّضوا لأشعة كونية أثناء رحلة إلى الفضاء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fantastic_Four"
+  ],
+  "fact": "Wikipedia: the four gained superpowers after exposure to cosmic rays during a scientific mission to outer space."
+ },
+ {
+  "q": "ما العبارة الشهيرة التي يصرخ بها ذا ثينغ (The Thing) قبل القتال، والتي صارت أيضاً اسم قدرته الخارقة (Ultimate) في اللعبة؟",
+  "a": "It's Clobberin' Time!",
+  "src": [
+   "https://en.wikipedia.org/wiki/Thing_(Marvel_Comics)",
+   "https://marvelrivals.fandom.com/wiki/The_Thing"
+  ],
+  "fact": "Wikipedia: battle cry \"It's clobberin' time!\"; Fandom: his Ultimate is named Clobberin' Time."
+ },
+ {
+  "q": "عندما يفعّل هالك (Hero Hulk) قدرته الخارقة يتحوّل إلى شكل أضخم وأشرس، ما اسم هذا الشكل في اللعبة؟",
+  "a": "مونستر هالك (Monster Hulk)",
+  "src": [
+   "https://www.marvelrivals.com/20241123/41360_1195678.html"
+  ],
+  "fact": "Official Hulk page: he can become a wise and strong Hero Hulk or a fierce and destructive Monster Hulk."
+ },
+ {
+  "q": "ماذا يفعل لوكي عندما يستخدم قدرته الخارقة God of Mischief في اللعبة؟",
+  "a": "يتحوّل إلى بطل آخر (حليف أو عدو) ويستخدم قدراته",
+  "src": [
+   "https://www.marvelrivals.com/20241123/41360_1195662.html"
+  ],
+  "fact": "Official: God of Mischief shapeshifts Loki into a targeted ally or enemy hero and lets him use their abilities."
+ },
+ {
+  "q": "البطلة فينيكس (Phoenix) في اللعبة هي في الأصل أي عضوة من فريق إكس مين الأصلي؟",
+  "a": "جين غراي (Jean Grey)",
+  "src": [
+   "https://www.marvelrivals.com/20250710/41360_1246363.html",
+   "https://marvelrivals.fandom.com/wiki/Phoenix"
+  ],
+  "fact": "Official Phoenix page: Jean Grey, an original X-Man who became host of the Phoenix Force."
+ },
+ {
+  "q": "ما اللقب الذي يُعرف به بليد (Blade)، نصف الإنسان ونصف مصاص الدماء؟",
+  "a": "Daywalker (السائر في النهار)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Blade_(character)"
+  ],
+  "fact": "Wikipedia: unaffected by sunlight, earning him the title \"The Daywalker\"."
+ },
+ {
+  "q": "ما مهنة مات موردوك (ديرديفل) في حياته العادية؟",
+  "a": "محامٍ",
+  "src": [
+   "https://www.marvelrivals.com/heroes/0ecye05qgza4p/index.html"
+  ],
+  "fact": "Official Daredevil page: Matt Murdock fights for the innocent as a lawyer and as Daredevil, protector of Hell's Kitchen."
+ },
+ {
+  "q": "ما اسم الدولة الأوروبية الخيالية التي يحكمها دكتور دوم؟",
+  "a": "لاتفيريا (Latveria)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Doctor_Doom"
+  ],
+  "fact": "Wikipedia: Doctor Doom is the sovereign of the fictional Eastern European country of Latveria."
+ },
+ {
+  "q": "ما نقطتا الضعف الشهيرتان لكائن السيمبيوت فينوم (Venom)؟",
+  "a": "الصوت العالي والنار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Venom_(character)"
+  ],
+  "fact": "Wikipedia: DeFalco and Frenz established the symbiote was vulnerable to both fire and high sonic energy."
+ },
+ {
+  "q": "لماذا يرتدي ماغنيتو خوذته الشهيرة؟",
+  "a": "لتحميه من قوى التخاطر مثل قوى البروفيسور إكس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  ],
+  "fact": "Wikipedia: his helmet was specially built to prevent Charles Xavier or any other telepath from reading or controlling his thoughts."
+ },
+ {
+  "q": "قصة الموسم الخامس 'Love is a Battlefield' (نوفمبر 2025) تدور حول مغامرة كونية لأي ثنائي عاشق من أبطال مارفل؟",
+  "a": "غامبيت وروغ",
+  "src": [
+   "https://www.marvelrivals.com/20251114/41525_1270590.html",
+   "https://marvelrivals.fandom.com/wiki/Season_5:_Love_is_a_Battlefield"
+  ],
+  "fact": "Official S5 patch notes: Gambit and Rogue embark on a honeymoon in the Elders of the Universe's cosmic paradise; Fandom season text: they were ready to say \"I do\" on Krakoa but destiny intervened, so Gambit sets out on a cosmic heist for a ring."
+ },
+ {
+  "q": "البطلة جوبيلي (Jubilee) التي انضمت في الموسم التاسع (يوليو 2026)، ما قدرتها الشهيرة في إكس مين؟",
+  "a": "إطلاق انفجارات ضوئية تشبه الألعاب النارية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jubilee_(character)",
+   "https://marvelrivals.fandom.com/wiki/Jubilee"
+  ],
+  "fact": "Wikipedia: generates pyrotechnic energy plasmoids she calls \"fireworks\"; Fandom: added Season 9.0 (July 2026)."
+ },
+ {
+  "q": "ما اللقب المرعب للشرير غور (Gorr) الذي أُضيف إلى اللعبة في الموسم العاشر (سبتمبر 2026)؟",
+  "a": "جزّار الآلهة (God Butcher)",
+  "src": [
+   "https://www.marvelrivals.com/heroes/3srgsedhnqwpy/",
+   "https://marvelrivals.fandom.com/wiki/Season_10:_Butcher's_Blasphemy"
+  ],
+  "fact": "Season 10 (Sept 11, 2026) introduced Gorr the God Butcher; Marvel.com: a god-killing enemy of Thor."
+ },
+ {
+  "q": "حسب نظام الرتب المعمول به حتى 2026، ما اسم أعلى رتبة في الوضع التنافسي (Competitive)، والمخصصة لأفضل 500 لاعب؟",
+  "a": "One Above All",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Competitive",
+   "https://www.marvelrivals.com/devdiaries/20250210/40954_1210988.html"
+  ],
+  "fact": "Fandom Competitive: One Above All is the highest rank; once in Eternity, the top 500 players by points rank up to One Above All."
+ },
+ {
+  "q": "في القصص المصورة، تزوّجت ستورم (Storm) أي بطل موجود في مارفل رايفلز فأصبحت ملكة واكاندا؟",
+  "a": "بلاك بانثر (Black Panther)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  ],
+  "fact": "Wikipedia Storm: while married to Black Panther she was queen consort of Wakanda; the marriage was later annulled."
+ },
+ {
+  "q": "ما الحادث الذي دمّر يدي الجرّاح ستيفن سترينج وغيّر حياته قبل أن يصبح ساحراً؟",
+  "a": "حادث سيارة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Doctor_Strange"
+  ],
+  "fact": "Wikipedia: Strange was an arrogant neurosurgeon whose hands were damaged in a car accident."
+ },
+ {
+  "q": "ما اسم الفتاة الكونية التي تعلّق على المباريات في مارفل رايفلز؟",
+  "a": "غالاكتا (Galacta)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Galacta"
+  ],
+  "fact": "Galacta, daughter of Galactus, is the game's main announcer."
+ },
+ {
+  "q": "ما الذي ميّز ديدبول عن كل الأبطال قبله عندما انضم إلى مارفل رايفلز في الموسم السادس (يناير 2026)؟",
+  "a": "يمكن لعبه في الأدوار الثلاثة كلها",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Deadpool"
+  ],
+  "fact": "Deadpool is a Multi-Role hero (Season 6.0), the first hero to play all three roles."
+ },
+ {
+  "q": "ما اسم الحركة الشهيرة من قصص إكس مين، التي ظهرت في اللعبة كقدرة Team-Up بين هالك ووولفرين، ويُرمى فيها وولفرين كالقذيفة نحو الأعداء؟",
+  "a": "Fastball Special",
+  "src": [
+   "https://www.marvelrivals.com/heroes/teamup.html",
+   "https://en.wikipedia.org/wiki/Wolverine_(character)"
+  ],
+  "fact": "Official team-up page (Dec 2026): Gamma Fastball unlocks the Fastball Special, Hulk hurls Wolverine forward; Wikipedia: X-Men #100 introduced the fastball special (Colossus throws Wolverine)."
+ },
+ {
+  "q": "في قصة الموسم الأول (يناير 2025)، ماذا فعل دراكولا بمساعدة دكتور دوم ليُغرق نيويورك في ليل أبدي؟",
+  "a": "عطّل مدار القمر",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Season_1:_Eternal_Night_Falls",
+   "https://www.marvelrivals.com/announcements/20250108/40955_1205160.html"
+  ],
+  "fact": "Fandom Season 1 description: Dracula and Doctor Doom disrupt the moon's orbit, plunging New York into eternal night."
+ },
+ {
+  "q": "من الشرير، إله السيمبيوت، الذي استيقظ في قصة الموسم الثالث 'The Abyss Awakens' (يوليو 2025)؟",
+  "a": "نَل (Knull)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Season_3:_The_Abyss_Awakens",
+   "https://marvelrivals.fandom.com/wiki/Knull"
+  ],
+  "fact": "Fandom Season 3: Knull stirs within Klyntar's core; 'the dark symbiote god'."
+ },
+ {
+  "q": "في مارفل رايفلز، من هو الشخص الذي يحمل لقب آيرون فيست (Iron Fist)؟",
+  "a": "لين لي (Lin Lie)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Iron_Fist"
+  ],
+  "fact": "Official Iron Fist page: Lin Lie is the hero behind the title, fused with the Chi of Shou-Lao."
+ },
+ {
+  "q": "من المتحوّلة القادرة على تغيير شكلها، التي ربّت روغ (Rogue) كأمّ بالتبنّي وضمّتها إلى جماعة الأشرار قبل أن تنتقل روغ إلى إكس مين؟",
+  "a": "ميستيك (Mystique)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mystique_(character)"
+  ],
+  "fact": "Wikipedia Mystique: adoptive mother of Rogue, whom she recruited to the Brotherhood of Mutants; Rogue later defected to the X-Men. (Nightcrawler link dropped: current comics make Mystique his biological father, not mother.)"
+ },
+ {
+  "q": "في أول ظهور لهالك في القصص المصورة عام 1962، ما كان لون جلده؟",
+  "a": "رمادي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hulk"
+  ],
+  "fact": "Wikipedia Hulk: in the debut Lee chose gray because he thought it was a scary color; later changed to green."
+ },
+ {
+  "q": "في القصص المصورة، أعطى الـHigh Evolutionary البطلَ آدم وورلوك (Adam Warlock) أحد أحجار اللانهاية فصار رمزاً له. أي حجر هو؟",
+  "a": "حجر الروح (Soul Gem)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Adam_Warlock"
+  ],
+  "fact": "Wikipedia: the High Evolutionary gives Warlock the green Soul Gem (Soul Jewel), which captures souls."
+ },
+ {
+  "q": "ماجيك (Magik) هي الأخت الصغرى لأي بطل من إكس مين؟",
+  "a": "كولوسس (Colossus)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Magik",
+   "https://marvelrivals.fandom.com/wiki/Magik"
+  ],
+  "fact": "Wikipedia: Illyana Rasputina is the younger sister of X-Man Colossus."
+ },
+ {
+  "q": "عندما يستخدم بلاك بانثر قدرته الخارقة (Ultimate) في اللعبة، يستدعي روح الإله الذي يمنحه قوته، ما اسمه؟",
+  "a": "باست (Bast)",
+  "src": [
+   "https://www.marvelrivals.com/20241123/41360_1195677.html"
+  ],
+  "fact": "Official Black Panther page: ancestral power drawn from the Panther God Bast; Ultimate Bast's Descent summons Bast."
+ },
+ {
+  "q": "من أي مادة صُنعت عدسات نظارة سايكلوبس (Cyclops) التي تتحكّم في أشعة عينيه؟",
+  "a": "الكوارتز الياقوتي (Ruby Quartz)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Cyclops",
+   "https://marvelrivals.fandom.com/wiki/Season_8:_Sins_of_Alchemax"
+  ],
+  "fact": "Official description: specialized ruby quartz visor controls the force from his eyes."
+ },
+ {
+  "q": "ما الكلمة الشهيرة التي تعبّر عن صوت الانتقال الآني لنايتكرولر (Nightcrawler) في القصص المصورة؟",
+  "a": "BAMF",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Nightcrawler",
+   "https://marvelrivals.fandom.com/wiki/Season_11:_Doomsday"
+  ],
+  "fact": "Fandom Nightcrawler: \"BAMF\", a sound effect synonymous with Nightcrawler's signature ability."
+ },
+ {
+  "q": "في القصص المصورة، من البطل الذي كان يرأس برنامج الجينات في شركة ألكيماكس (Alchemax) قبل أن يكتسب قواه؟",
+  "a": "ميغيل أوهارا (سبايدر مان 2099)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Spider-Man_2099",
+   "https://marvelrivals.fandom.com/wiki/Alchemax_Headquarters"
+  ],
+  "fact": "Wikipedia: Miguel O'Hara becomes head of Alchemax's genetics program, then gains spider powers as Spider-Man 2099; Fandom: Alchemax Headquarters map released May 28, 2026 (Season 8)."
+ },
+ {
+  "q": "اسم روكيت راكون مستوحى من أغنية لأي فرقة موسيقية شهيرة؟",
+  "a": "البيتلز (The Beatles)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Rocket_Raccoon"
+  ],
+  "fact": "Rocket is named after and inspired by The Beatles' song \"Rocky Raccoon\" (White Album)."
+ },
+ {
+  "q": "في القصص المصورة، من الشخصية التي كانت مالكة جيف القرش (Jeff) بالتبنّي قبل أن تسلّمه إلى ديدبول؟",
+  "a": "غوينبول (Gwenpool)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark"
+  ],
+  "fact": "Gwenpool was formerly the adoptive owner of Jeff; she handed him over to Deadpool."
+ },
+ {
+  "q": "لوغان (Logan) ليس الاسم الذي وُلد به وولفرين. ما اسمه الحقيقي عند الولادة؟",
+  "a": "جيمس هاوليت (James Howlett)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wolverine_(character)",
+   "https://marvelrivals.fandom.com/wiki/Wolverine"
+  ],
+  "fact": "The Origin series provided Wolverine's birth name, James Howlett."
+ },
+ {
+  "q": "ما الجملة القصيرة التي نطقتها سكارلت ويتش في قصة House of M فجرّدت معظم إكس مين وأمثالهم حول العالم من قواهم؟",
+  "a": "لا مزيد من المتحوّلين (No More Mutants)",
+  "src": [
+   "https://en.wikipedia.org/wiki/House_of_M",
+   "https://marvelrivals.fandom.com/wiki/Scarlet_Witch"
+  ],
+  "fact": "She utters \"No more mutants\" and nearly all mutants worldwide are de-powered."
+ },
+ {
+  "q": "في القصص المصورة، وعلى عكس الأفلام، من العالِم الذي صنع الروبوت الشرير ألترون؟",
+  "a": "هانك بيم (Hank Pym)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Ultron"
+  ],
+  "fact": "Ultron's relatives: Hank Pym (father/creator)."
+ },
+ {
+  "q": "في خريطة K'un-Lun: Heart of Heaven (2025)، ما اسم التنين الخالد حامي المدينة الذي يستمد آيرون فيست قوته منه؟",
+  "a": "شو-لاو (Shou-Lao)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Season_4:_Heart_of_the_Dragon",
+   "https://marvelrivals.fandom.com/wiki/Iron_Fist"
+  ],
+  "fact": "Fandom Season 4: Doom seeks the Chronal Chi of the slumbering dragon Shou-Lao (K'un-Lun: Heart of Heaven); Iron Fist's chi comes from Shou-Lao."
+ },
+ {
+  "q": "في قصة الموسم السادس 'Night at the Museum' (2026)، لصالح أي شخصية كونية تعمل صائدة الوحوش إلسا بلودستون (Elsa Bloodstone) لجمع المخلوقات لمتحفه؟",
+  "a": "ذا كوليكتور (The Collector)",
+  "src": [
+   "https://www.marvelrivals.com/heroes/1a68bjjit9agr/",
+   "https://marvelrivals.fandom.com/wiki/Season_6:_Night_at_the_Museum"
+  ],
+  "fact": "Official Elsa Bloodstone lore: recruited by the Collector to capture creatures; Deadpool later released the museum's monsters."
+ },
+ {
+  "q": "في القصص المصورة، وجد أحد أبطال مارفل رايفلز شعب الإنويت يعبد رجلاً متجمّداً داخل كتلة جليد، فرماها في المحيط غاضباً، ليعثر المنتقمون بعدها على كابتن أمريكا. من هو؟",
+  "a": "نامور (Namor)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Namor",
+   "https://en.wikipedia.org/wiki/Captain_America"
+  ],
+  "fact": "Wikipedia Namor: before his first battle with the Avengers he finds Inuit worshiping a figure frozen in ice and hurls the monolith into the ocean (Avengers #4, \"Captain America Joins... The Avengers!\")."
+ },
+ {
+  "q": "في قصة الموسم التاسع «The Mystery of Thebes» (يوليو 2026) أصبحت جوبيلي (Jubilee) واحدة من فرسان أبوكاليبس (Apocalypse) الأربعة. أي فارس صارت؟",
+  "a": "فارس المجاعة (Famine)",
+  "src": [
+   "https://www.marvelrivals.com/20260707/41360_1306826.html",
+   "https://marvelrivals.fandom.com/wiki/Jubilee"
+  ],
+  "fact": "Official Jubilee lore: she went to Thebes seeking Apocalypse's help and became his Horseman of Famine."
+ },
+ {
+  "q": "وايت فوكس (White Fox) هي آخر أفراد أي سلالة من المخلوقات الأسطورية الكورية؟",
+  "a": "الكوميهو (Kumiho)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/White_Fox",
+   "https://en.wikipedia.org/wiki/White_Fox_(character)"
+  ],
+  "fact": "Ami Han, the last of the legendary Kumiho, Korean shapeshifting nine-tailed foxes."
+ },
+ {
+  "q": "لونا سنو (Luna Snow) لم تظهر أول مرة في قصة مصورة، بل في لعبة جوال. ما اسم اللعبة؟",
+  "a": "Marvel Future Fight",
+  "src": [
+   "https://en.wikipedia.org/wiki/Luna_Snow",
+   "https://marvelrivals.fandom.com/wiki/Luna_Snow"
+  ],
+  "fact": "Introduced in Netmarble's mobile game Marvel Future Fight in 2018; comics debut in 2019."
+ },
+ {
+  "q": "قبل أن تنتقل أنجيلا (Angela) إلى عالم مارفل، في قصص أي بطل من خارج مارفل ظهرت أول مرة؟",
+  "a": "سبون (Spawn)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Angela_(character)",
+   "https://marvelrivals.fandom.com/wiki/Angela"
+  ],
+  "fact": "Angela first appeared in Spawn #9 (1993, Image Comics); joined Marvel in Age of Ultron #10 (2013)."
+ },
+ {
+  "q": "نسخة كابتن أمريكا التي نلعب بها في مارفل رايفلز لم تستيقظ من الجليد في عصرنا، بل في أي سنة؟",
+  "a": "2099",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Captain_America"
+  ],
+  "fact": "This Captain America is from the 2099 Timeline, unfrozen in 2099."
+ },
+ {
+  "q": "آيرون فيست في مارفل رايفلز ليس داني راند. ما اللقب الذي كان يحمله بطلنا هذا قبل أن يصبح آيرون فيست؟",
+  "a": "سيد السيف (Sword Master)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lin_Lie",
+   "https://marvelrivals.fandom.com/wiki/Iron_Fist"
+  ],
+  "fact": "Lin Lie debuted as Sword Master (2018) before becoming Iron Fist."
+ },
+ {
+  "q": "على عكس أبيها غالاكتوس آكل الكواكب، ما المادة التي تتغذّى عليها غالاكتا (Galacta) في قصة مارفل رايفلز؟",
+  "a": "بلورات الكرونوفيوم (Chronovium)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Galacta"
+  ],
+  "fact": "After the Timestream Entanglement Galacta feeds on Chronovium crystals."
+ },
+ {
+  "q": "شارك مغنّي فرقة روك أمريكية شهيرة في ابتكار شخصية بيني باركر (Peni Parker). ما اسم فرقته؟",
+  "a": "ماي كيميكال رومانس (My Chemical Romance)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Peni_Parker",
+   "https://en.wikipedia.org/wiki/Peni_Parker"
+  ],
+  "fact": "Co-created by Gerard Way, lead vocalist and co-founder of My Chemical Romance."
+ },
+ {
+  "q": "أي شرير من مارفل صنع جيف القرش (Jeff) في تجربة لإنتاج أسلحة بيولوجية؟",
+  "a": "مودوك (M.O.D.O.K.)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark"
+  ],
+  "fact": "Jeff was the result of a bioengineering experiment by M.O.D.O.K. to create land sharks as biological weapons."
+ },
+ {
+  "q": "سايلوك في مارفل رايفلز ليست بيتسي برادوك ولا كوانون، بل محاربة من اليابان القديمة. ما اسمها؟",
+  "a": "ساي (Sai)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Psylocke"
+  ],
+  "fact": "Rivals' Psylocke is Sai, from Edo, Japan; created by Peach Momoko (Demon Days)."
+ },
+ {
+  "q": "ما اسم الكيان الشيطاني الذي استعاد ديرديفل قوّته في قصة الموسم الرابع (2025)، وكان قد تلبّسه سابقاً في قصة Shadowland؟",
+  "a": "الوحش (The Beast)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Daredevil"
+  ],
+  "fact": "His new powers derive from the Beast, a demonic entity that possessed him in Shadowland (2010)."
+ },
+ {
+  "q": "في سلسلة The Immortal Hulk، ما لون الباب الغامض الذي يعود منه هالك إلى الحياة كلما مات؟",
+  "a": "أخضر (The Green Door)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Hulk"
+  ],
+  "fact": "The Green Door is a portal back to life for deceased gamma mutates; popularized by The Immortal Hulk."
+ },
+ {
+  "q": "ماغنيتو معروف باسم إريك لينشر (Erik Lehnsherr)، لكن ما اسمه الحقيقي عند الولادة في القصص المصورة؟",
+  "a": "ماكس آيزنهارت (Max Eisenhardt)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)",
+   "https://marvelrivals.fandom.com/wiki/Magneto"
+  ],
+  "fact": "Born Max Eisenhardt (alias Erik Lehnsherr and Magnus)."
+ },
+ {
+  "q": "«بروس» هو في الحقيقة الاسم الأوسط للدكتور بانر (هالك). ما اسمه الأول؟",
+  "a": "روبرت (Robert)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Hulk"
+  ],
+  "fact": "Real name: Dr. Robert Bruce Banner."
+ },
+ {
+  "q": "أول من حمل اسم «الشعلة البشرية» (Human Torch) عام 1939 لم يكن جوني ستورم ولا إنساناً أصلاً. ماذا كان؟",
+  "a": "أندرويد (إنسان آلي)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Human_Torch_(android)",
+   "https://marvelrivals.fandom.com/wiki/Human_Torch"
+  ],
+  "fact": "The original Human Torch was an android (Jim Hammond) created by Phineas Horton; debuted in Marvel Comics #1 (1939)."
+ },
+ {
+  "q": "أي بطل قابل للعب في مارفل رايفلز ظهر في القصص المصورة عام 1939، قبل كابتن أمريكا نفسه؟",
+  "a": "نامور (Namor)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Namor"
+  ],
+  "fact": "Namor debuted in 1939; oldest Marvel character by debut in the game (Captain America: 1941)."
+ },
+ {
+  "q": "ما اسم النقابة الإجرامية التي ينتمي إليها كلٌّ من غامبيت وبلاك كات وروكيت راكون في مارفل رايفلز؟",
+  "a": "نقابة اللصوص (Thieves Guild)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Black_Cat",
+   "https://marvelrivals.fandom.com/wiki/Gambit",
+   "https://marvelrivals.fandom.com/wiki/Rocket_Raccoon"
+  ],
+  "fact": "Affiliation fields of all three pages list the Thieves Guild."
+ }
+]
