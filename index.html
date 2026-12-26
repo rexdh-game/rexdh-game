@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-j7/F1gLNGSbjwUP7yPJPaeNRzcw/xKz5ntnyRlqmjAU=' 'sha256-t1CqqKRHZGO6U/wJaqAjzhF0TC3PV4cPhxD1yL1x+jQ=' 'sha256-hYfigN28eHZSJAVkKEvYpDM+8FFWfjArFyL+0zEFttQ=' 'sha256-+XEHtnXpoWpxrhjkDPRkYrnW5hR+2y2ataBsSOuktag=' 'sha256-tCtZKSRkmzn2X25uFzk232IcOwIUOnZKi6u893qEzFY='; style-src 'self' 'sha256-eK4+rJ89FHRwqbfSJLoKgf5LyVVXV28/2iDRQ/WpUCY=' https://fonts.googleapis.com; img-src 'self' https://flagcdn.com https://cdn.simpleicons.org https://upload.wikimedia.org https://commons.wikimedia.org https://cdn.myanimelist.net https://static.tvmaze.com https://s4.anilist.co data:; font-src https://fonts.gstatic.com; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-j7/F1gLNGSbjwUP7yPJPaeNRzcw/xKz5ntnyRlqmjAU=' 'sha256-t1CqqKRHZGO6U/wJaqAjzhF0TC3PV4cPhxD1yL1x+jQ=' 'sha256-hYfigN28eHZSJAVkKEvYpDM+8FFWfjArFyL+0zEFttQ=' 'sha256-+XEHtnXpoWpxrhjkDPRkYrnW5hR+2y2ataBsSOuktag=' 'sha256-tCtZKSRkmzn2X25uFzk232IcOwIUOnZKi6u893qEzFY='; style-src 'self' 'sha256-+xkZyFSEEZsaopPpo993y6nptAx9hqdEujvoAngf2I4=' https://fonts.googleapis.com; img-src 'self' https://flagcdn.com https://cdn.simpleicons.org https://upload.wikimedia.org https://commons.wikimedia.org https://cdn.myanimelist.net https://static.tvmaze.com https://s4.anilist.co data:; font-src https://fonts.gstatic.com; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>REXDH GAME | ريكسد</title>
 <style>
@@ -636,6 +636,20 @@ html, body { overflow-x: hidden; }
 
 /* بطاقات الفئات الداكنة: إطار فاتح خفيف حول الأيقونات عشان الأيقونات الكحلية تبان */
 .cp-card .cp-img,.cp-card .cp-img.fit-contain,.cat-col .cat-img,.cat-col .cat-img.fit-contain,.cat-col:hover .cat-img,.cat-col:hover .cat-img.fit-contain{filter:drop-shadow(0 0 1.2px rgba(255,255,255,.95)) drop-shadow(0 0 1.2px rgba(255,255,255,.7)) drop-shadow(0 4px 10px rgba(0,0,0,.35))!important}
+
+/* بطاقات الفئات: رسم حاد بلا تكبير ثلاثي الأبعاد، وإطار واضح */
+.cat-picker { perspective:none }
+.cp-card { transform-style:flat;will-change:auto;background:#17171d;border-radius:18px;
+  box-shadow:0 0 0 1.5px #3a4356,0 10px 24px rgba(0,0,0,.5) }
+.cp-card { display:flex;flex-direction:column }
+.cp-card .cp-ico,.cp-card .cp-name { transform:none }
+.cp-card .cp-ico { flex:none }
+.cp-card .cp-name { flex:1;display:flex;align-items:center;justify-content:center }
+.cp-card .cp-ico { padding:.35rem;background:radial-gradient(circle at 50% 42%,#30323d 0%,#1f2028 55%,#17171d 100%) }
+.cp-card .cp-img,.cp-card .cp-img.fit-contain { animation:none!important;padding:6px;
+  filter:drop-shadow(0 0 .5px #fff) drop-shadow(0 0 .5px #fff)!important }
+.cp-card:hover { box-shadow:0 0 0 2px #2a8fe0,0 14px 30px rgba(0,0,0,.55) }
+.cp-card.sel { box-shadow:0 0 0 3px #e0b252,0 12px 28px rgba(0,0,0,.5) }
 </style>
 </head>
 <body>
