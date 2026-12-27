@@ -1,0 +1,642 @@
+[
+ {
+  "q": "ما الأداة التي تستخدمها صاحبة هذه الصورة لتطير بين المباني وتختفي؟",
+  "a": "مسدس الخطّاف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ada_Wong"
+  ],
+  "fact": "Ada uses a grapple gun"
+ },
+ {
+  "q": "ما الشيء الضخم الذي لكمه صاحب هذه الصورة حتى صار أشهر نكتة عند اللاعبين؟",
+  "a": "صخرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chris_Redfield"
+  ],
+  "fact": "Chris punches a boulder in Resident Evil 5"
+ },
+ {
+  "q": "أين انتهت حياة صاحب هذه الصورة، بعد صاروخين من كريس وشيفا؟",
+  "a": "داخل بركان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Albert_Wesker"
+  ],
+  "fact": "Killed by rockets inside a volcano in Resident Evil 5"
+ },
+ {
+  "q": "من أي مناسبة أخذ المطورون لقب صاحبة هذه الصورة؟",
+  "a": "عيد الحب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jill_Valentine"
+  ],
+  "fact": "Surname chosen after somebody mentioned Valentine's Day"
+ },
+ {
+  "q": "بنات صاحبة هذه الصورة لسن بشراً. من أي حشرة تتكوّن أجسادهن؟",
+  "a": "الذباب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lady_Dimitrescu"
+  ],
+  "fact": "Daughters' bodies are composed of flies"
+ },
+ {
+  "q": "ما الشيء الذي يحركه صاحب هذه الصورة عن بعد ليهاجمك به؟",
+  "a": "المعادن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "Heisenberg manipulates electromagnetic fields"
+ },
+ {
+  "q": "تأخر صاحب هذه الصورة عن أول يوم في عمله، فنجا من الكارثة. ما سبب تأخره؟",
+  "a": "خلاف مع حبيبته",
+  "src": [
+   "https://en.wikipedia.org/wiki/Leon_S._Kennedy"
+  ],
+  "fact": "Late on his first day because of a fight with his girlfriend"
+ },
+ {
+  "q": "طور سري في الجزء الثاني تلعب فيه بقطعة طعام تحمل سكيناً! ما هي؟",
+  "a": "توفو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_2_(2019_video_game)"
+  ],
+  "fact": "The Tofu Survivor: a block of tofu with only knives"
+ },
+ {
+  "q": "معطف طويل وخطوات ثقيلة تسمعها من بعيد... ماذا يلبس مستر إكس على رأسه في ريميك الجزء الثاني؟",
+  "a": "قبعة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mr._X_(Resident_Evil)"
+  ],
+  "fact": "Trench coat and, in the remake, a fedora hat"
+ },
+ {
+  "q": "ما الكلمة التي يصرخ بها نيميسيس وهو يطارد جيل؟",
+  "a": "ستارز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nemesis_(Resident_Evil)"
+  ],
+  "fact": "Programmed to target S.T.A.R.S. members and says its target's name out loud"
+ },
+ {
+  "q": "في الأجزاء القديمة ينفتح باب ببطء كلما غيّرت الغرفة. ماذا يحدث وقتها فعلاً؟",
+  "a": "اللعبة تحمّل الغرفة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "Door loading screen, an idea taken from Sweet Home"
+ },
+ {
+  "q": "اختفت الآلة الكاتبة من الجزء السابع. بأي جهاز تحفظ لعبتك فيه؟",
+  "a": "مسجل الكاسيت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_7:_Biohazard"
+  ],
+  "fact": "Tape recorders are used to save"
+ },
+ {
+  "q": "انقطعت يد إيثان في بيت عائلة بيكر. بماذا ثبتتها زوي من جديد؟",
+  "a": "دباسة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_7:_Biohazard"
+  ],
+  "fact": "Zoe staples his hand back on"
+ },
+ {
+  "q": "ماذا تصطاد في لعبة فيليدج ليطبخ لك الدوق أطباقاً تقويك؟",
+  "a": "حيوانات القرية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "Hunted animals are cooked into dishes by the Duke"
+ },
+ {
+  "q": "في ريميك الجزء الأول، ماذا تفعل بجثة الزومبي حتى لا تقوم أسرع وأشرس؟",
+  "a": "تحرقها",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(2002_video_game)"
+  ],
+  "fact": "Zombies must be burned or beheaded or they return as Crimson Heads"
+ },
+ {
+  "q": "استيقظت كلير ومويرا في جزيرة وفي يد كل واحدة سوار غريب. ماذا يقيس السوار؟",
+  "a": "الخوف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil:_Revelations_2"
+  ],
+  "fact": "The bracelets on their wrists record fear"
+ },
+ {
+  "q": "من بطلة الأفلام التي لم تكن موجودة في الألعاب أبداً، بل اختُرعت للسينما؟",
+  "a": "أليس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(film_series)"
+  ],
+  "fact": "Alice was created for the films"
+ },
+ {
+  "q": "اكتشف جيك مولر وهو أسير سراً عن والده الذي لم يعرفه. من والده؟",
+  "a": "ألبرت ويسكر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_6"
+  ],
+  "fact": "Jake learns that he is the son of Albert Wesker"
+ },
+ {
+  "q": "أي شركة سيارات صنعت لليون سيارة خاصة في لعبة Requiem؟",
+  "a": "بورش",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Requiem"
+  ],
+  "fact": "Capcom collaborated with Porsche on a custom Cayenne Turbo GT"
+ },
+ {
+  "q": "كلمة «لوس غانادوس» التي تُطلق على قرويي الجزء الرابع إسبانية. ما معناها؟",
+  "a": "الماشية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_4"
+  ],
+  "fact": "Los Ganados means The Cattle"
+ },
+ {
+  "q": "شعار شركة أمبريلا الرسمي نكتة سوداء: «نحافظ على ... الناس». ما الكلمة الناقصة؟",
+  "a": "صحة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Umbrella_Corporation"
+  ],
+  "fact": "Motto: Preserving the health of the people"
+ },
+ {
+  "q": "تلعب الجزء السابع وفيليدج كاملين بشخصية إيثان. ما الشيء الذي تخفيه عنك اللعبة فيه دائماً؟",
+  "a": "وجهه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ethan_Winters"
+  ],
+  "fact": "His face is never shown"
+ },
+ {
+  "q": "عجوز صامتة على كرسي متحرك تراقبك في بيت عائلة بيكر. من كانت في الحقيقة؟",
+  "a": "إيفلين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_7:_Biohazard"
+  ],
+  "fact": "Eveline is revealed to be the elderly woman in the wheelchair"
+ },
+ {
+  "q": "تخرجت صاحبة هذه الصورة من الجامعة وهي صغيرة جداً. كم كان عمرها حين انضمت إلى الفريق؟",
+  "a": "18",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rebecca_Chambers"
+  ],
+  "fact": "18-year-old rookie, a child prodigy who already graduated from college"
+ },
+ {
+  "q": "ظنّ الجميع أن صاحب هذه الصورة مات قبل الجزء الرابع. في أي حادث؟",
+  "a": "تحطم مروحية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jack_Krauser"
+  ],
+  "fact": "Believed killed in a helicopter crash"
+ },
+ {
+  "q": "ترفض صاحبة هذه الصورة أن تكلمك بنفسها. من يتكلم بدلاً منها؟",
+  "a": "دميتها",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "Donna Beneviento acts through her puppet Angie"
+ },
+ {
+  "q": "استوحى المصممون صاحب هذه الصورة من مخلوق خرافي يعيش في الماء. ما هو؟",
+  "a": "رجل السمكة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "Moreau is a grotesque merman who operates from a reservoir"
+ },
+ {
+  "q": "نسخة أولى من الجزء الرابع ابتعدت عن الرعب، فحوّلتها كابكوم إلى سلسلة أكشن مستقلة. ما هي؟",
+  "a": "ديفل ماي كراي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_4"
+  ],
+  "fact": "An early version of RE4 became Devil May Cry"
+ },
+ {
+  "q": "ما الكائنات اللزجة التي أعادت جيمس ماركوس إلى الحياة في ريزدنت إيفل زيرو؟",
+  "a": "العلق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+  ],
+  "fact": "Marcus came back through his leeches"
+ },
+ {
+  "q": "قبل الكاميرات الثابتة، كيف كان ميكامي يخطط لزاوية التصوير في أول لعبة؟",
+  "a": "من عين اللاعب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "Originally conceived as a first-person game"
+ },
+ {
+  "q": "أغنية الجزء السابع المرعبة كانت في الأصل أغنية أطفال عن موت حيوان. ما هو؟",
+  "a": "وزّة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Go_Tell_Aunt_Rhody"
+  ],
+  "fact": "The song is about the death of an old gray goose"
+ },
+ {
+  "q": "ماذا صوّر فريق الجزء السابع بكاميرات ثلاثية الأبعاد ليصنع أشكال بعض وحوشه؟",
+  "a": "لحماً حقيقياً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_7:_Biohazard"
+  ],
+  "fact": "Some creature models were made from actual meat, then scanned"
+ },
+ {
+  "q": "اختير شينجي ميكامي ليصنع أول لعبة رعب لأنه يكره شيئاً معيناً. ما هو؟",
+  "a": "أن يخاف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "Chosen because he hated being scared"
+ },
+ {
+  "q": "كيف وصلت كابكوم إلى اسم Resident Evil بعد أن تعذّر تسجيل الاسم الياباني؟",
+  "a": "مسابقة بين الموظفين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "The new name came from an internal company contest"
+ },
+ {
+  "q": "الجزء الثاني كان على قرصين كاملين. أي جهاز استطاع أن يشغّله من شريط صغير واحد؟",
+  "a": "نينتندو 64",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_2"
+  ],
+  "fact": "A two-disc game was fitted on a single 64MB Nintendo 64 cartridge"
+ },
+ {
+  "q": "أي مكان مزدحم يهاجمه الزومبي في بداية فيلم ديجنيريشن، بينما كانت كلير هناك بالصدفة؟",
+  "a": "مطار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil:_Degeneration"
+  ],
+  "fact": "Harvardville Airport falls victim to a T-virus attack"
+ },
+ {
+  "q": "ما سر ألفريد أشفورد الغريب في كود فيرونيكا؟",
+  "a": "يتقمص شخصية أخته",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_–_Code:_Veronica"
+  ],
+  "fact": "Alfred switches between his own and his twin sister's personality"
+ },
+ {
+  "q": "ما القدرة التي بقيت في جسم شيري بيركين بعد إصابتها بفيروس G وهي طفلة؟",
+  "a": "التئام جروحها بسرعة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sherry_Birkin"
+  ],
+  "fact": "Unusually rapid healing from childhood exposure to the G-virus"
+ },
+ {
+  "q": "ماذا يجب أن تفعل جيل في الجزء الثالث حتى تأتيها مروحية الإنقاذ؟",
+  "a": "تدق جرس البرج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_3:_Nemesis"
+  ],
+  "fact": "Ring the Clock Tower's bell to contact the helicopter"
+ },
+ {
+  "q": "لماذا كان بيلي كوين مقيّداً حين قابلته ريبيكا أول مرة؟",
+  "a": "حُكم عليه بقتل 23 شخصاً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+  ],
+  "fact": "Former marine sentenced for killing 23 people"
+ },
+ {
+  "q": "الممثل الذي أدى صوت التاجر في الجزء الرابع الأصلي أدى أيضاً صوت البطل... من هو البطل؟",
+  "a": "ليون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Merchant_(Resident_Evil)"
+  ],
+  "fact": "Paul Mercier voiced both the Merchant and Leon"
+ },
+ {
+  "q": "أي مدينة أمريكية مشهورة تظهر مدفونة تحت رمال الصحراء في فيلم Extinction؟",
+  "a": "لاس فيغاس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+  ],
+  "fact": "Set in the post-apocalyptic desert landscapes of Las Vegas"
+ },
+ {
+  "q": "في النسخة الملغاة من الجزء الثاني كانت مكان صاحبة هذه الصورة سائقة دراجات شقراء. ما اسمها؟",
+  "a": "إلزا ووكر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Claire_Redfield"
+  ],
+  "fact": "Elza Walker, a blonde motorcyclist, was replaced by Claire"
+ },
+ {
+  "q": "في نسخة ملغاة من الجزء الرابع كانت صاحبة هذه الصورة تهرب بمساعدة رفيق. ما هو؟",
+  "a": "كلب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ashley_Graham_(Resident_Evil)"
+  ],
+  "fact": "A B.O.W. dog taught to follow her orders helped her escape"
+ },
+ {
+  "q": "كل ما فعلته صاحبة هذه الصورة كان لتستعيد ابنتها. بأي مرض ماتت البنت؟",
+  "a": "الإنفلونزا الإسبانية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "Her daughter Eva died of the Spanish flu"
+ },
+ {
+  "q": "حمل العرض التجريبي للجزء السابع اسم KITCHEN. أي حرف من الاسم خبّأ رقم 7؟",
+  "a": "T",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_7:_Biohazard"
+  ],
+  "fact": "The Kitchen demo hid the 7 in the letter T"
+ },
+ {
+  "q": "لم يستخدم فريق الجزء الأول تقنية التقاط الحركة. أي كائن حقيقي راقبوه ليحركوا الوحوش؟",
+  "a": "العناكب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "Animators used books, videos of people and spiders instead of motion capture"
+ },
+ {
+  "q": "اسم Biohazard كان محجوزاً في أمريكا لفرقة موسيقية. من أي مدينة هذه الفرقة؟",
+  "a": "نيويورك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "The name was used by the New York band Biohazard"
+ },
+ {
+  "q": "مركز شرطة راكون سيتي مستوحى من مبنى حقيقي في اليابان. في أي مدينة؟",
+  "a": "أوساكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_2"
+  ],
+  "fact": "Based on the Osaka City Central Public Hall"
+ },
+ {
+  "q": "عندما رسم مصمم الجزء الثاني شخصية ليون، أخذ الإلهام من حيوان يملكه. ما هو؟",
+  "a": "كلبه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_2"
+  ],
+  "fact": "Leon was based on the artist's bloodhound"
+ },
+ {
+  "q": "أي شرير سينمائي لا يتوقف عن المطاردة ألهم فكرة نيميسيس؟",
+  "a": "T-1000 من ترمنيتور 2",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nemesis_(Resident_Evil)"
+  ],
+  "fact": "Inspired by the T-1000 of Terminator 2"
+ },
+ {
+  "q": "قلعة ليدي ديميتريسكو مستوحاة من قلعة بيليش (Peleș) الحقيقية. في أي بلد تقع؟",
+  "a": "رومانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lady_Dimitrescu"
+  ],
+  "fact": "Castle inspired by Peleș Castle in Romania"
+ },
+ {
+  "q": "مخرج يُسمى أبا أفلام الزومبي كتب سيناريو لأول فيلم من السلسلة، لكنهم رفضوه. من هو؟",
+  "a": "جورج روميرو",
+  "src": [
+   "https://en.wikipedia.org/wiki/George_A._Romero"
+  ],
+  "fact": "Romero's Resident Evil script was rejected"
+ },
+ {
+  "q": "ينجو الجندي «هانك» (HUNK) وحده من كل مهمة. ما اللقب المخيف الذي أُعطي له؟",
+  "a": "حاصد الأرواح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hunk_(Resident_Evil)"
+  ],
+  "fact": "Nicknamed Grim Reaper; often the sole survivor"
+ },
+ {
+  "q": "حقنت ألكسيا أشفورد نفسها بالفيروس، ثم اختفت 15 سنة. أين كانت؟",
+  "a": "مجمّدة في مختبر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_–_Code:_Veronica"
+  ],
+  "fact": "Fifteen years in cryogenic suspension inside the facility"
+ },
+ {
+  "q": "غريس بطلة Requiem ابنة شخصية قديمة من لعبة Outbreak. ما اسم أمها؟",
+  "a": "أليسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Requiem"
+  ],
+  "fact": "Grace is the daughter of Alyssa Ashcroft"
+ },
+ {
+  "q": "ما فيلم الرعب الذي ألهم فندقه المعزول تصميم قصر الجزء الأول؟",
+  "a": "ذا شاينينغ (The Shining)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "The mansion was inspired by the Overlook Hotel from The Shining"
+ },
+ {
+  "q": "ما الشيء الذي يميّز شيفا عن أغلب الأبطال حين تمسك مسدسها؟",
+  "a": "تستخدم يدها اليسرى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sheva_Alomar"
+  ],
+  "fact": "Sheva is left-handed"
+ },
+ {
+  "q": "رسم المصممون «أنيت بيركين» في الجزء الثاني على شكل ممثلة مشهورة. من هي؟",
+  "a": "جودي فوستر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_2"
+  ],
+  "fact": "Annette was modelled on Jodie Foster"
+ },
+ {
+  "q": "حلّ باري في الجزء الأول مكان عضو ملغى اسمه غيلزر. ماذا كان غيلزر؟",
+  "a": "نصف آلي (سايبورغ)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "Gelzer, a big cyborg character, was replaced by Barry"
+ },
+ {
+  "q": "فشل نقل الجزء الثاني إلى جهاز سيغا ساتورن، فولدت من الفشل لعبة جديدة. ما هي؟",
+  "a": "كود فيرونيكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_–_Code:_Veronica"
+  ],
+  "fact": "Born after the Saturn port of RE2 failed"
+ },
+ {
+  "q": "من العالمة التي تحوّلت إلى نسخة من آدا وونغ؟",
+  "a": "كارلا راداميس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ada_Wong"
+  ],
+  "fact": "Simmons transformed his assistant Carla Radames into her doppelgänger"
+ },
+ {
+  "q": "في فيلم «ديث آيلاند» (Death Island) ينتشر الزومبي في جزيرة سجن حقيقية مشهورة. ما هي؟",
+  "a": "ألكاتراز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil:_Death_Island"
+  ],
+  "fact": "Jill and the Redfields travel to Alcatraz Island, stricken by a zombie outbreak"
+ },
+ {
+  "q": "ما اسم الجهاز الذي تمسح به المكان في ريفيليشنز (Revelations) لتكشف الأغراض المخفية؟",
+  "a": "جينيسيس (Genesis)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil:_Revelations"
+  ],
+  "fact": "A device called Genesis can be used to scan and find hidden items"
+ },
+ {
+  "q": "ما الجملة الشهيرة التي يقولها التاجر في الجزء الرابع؟",
+  "a": "وات آر يا باينج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Merchant_(Resident_Evil)"
+  ],
+  "fact": "often-repeated line What're ya buyin'?"
+ },
+ {
+  "q": "ما الحاسّة التي يعتمد عليها الليكر بدل البصر؟",
+  "a": "السمع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Zombies_in_Resident_Evil"
+  ],
+  "fact": "blind but extremely sensitive to sound"
+ },
+ {
+  "q": "ما وسيلة الهروب في نهاية الجزء الرابع؟",
+  "a": "جت سكي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ashley_Graham_(Resident_Evil)"
+  ],
+  "fact": "Leon and Ashley escape the sinking island with a jet ski"
+ },
+ {
+  "q": "ما اسم الشخصية المشوّهة التي أُضيفت في ريميك الجزء الأول؟",
+  "a": "ليزا تريفور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(2002_video_game)"
+  ],
+  "fact": "subplot involving the character Lisa Trevor was added"
+ },
+ {
+  "q": "ما الميزة التي أزالها ريزدنت إيفل زيرو من نظام حفظ الأغراض؟",
+  "a": "صناديق التخزين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+  ],
+  "fact": "has no item boxes"
+ },
+ {
+  "q": "ما حقيقة إيثان وينترز التي تُكشف في لعبة فيليدج؟",
+  "a": "كان ميّتاً منذ الجزء السابع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "he had died in his first encounter with Jack Baker"
+ },
+ {
+  "q": "ما اسم الفريق الذي يقوده كريس في لعبة فيليدج؟",
+  "a": "هاوند وولف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+  ],
+  "fact": "Chris and his Hound Wolf Squad"
+ },
+ {
+  "q": "ما اسم منظمة كلير الإنسانية؟",
+  "a": "تيرا سيف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Claire_Redfield"
+  ],
+  "fact": "Claire works for TerraSave"
+ },
+ {
+  "q": "ما الاسم الشائع لنظام التحكّم في الأجزاء الكلاسيكية؟",
+  "a": "تانك كنترولز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil"
+  ],
+  "fact": "Early games use tank controls"
+ },
+ {
+  "q": "ما لعبة الرعب التي أخرجها ميكامي عام 2014 بعد مغادرته كابكوم؟",
+  "a": "ذا إيفل ويذن",
+  "src": [
+   "https://en.wikipedia.org/wiki/The_Evil_Within"
+  ],
+  "fact": "directed by Shinji Mikami"
+ },
+ {
+  "q": "ما اسم لعبة كابكوم (1989) التي ألهمت ميكامي في تصميم الجزء الأول؟",
+  "a": "سويت هوم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "inspired by Sweet Home (1989)"
+ },
+ {
+  "q": "من الممثل الذي أدّى دور ويسكر في مسلسل نتفليكس؟",
+  "a": "لانس ريديك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(TV_series)"
+  ],
+  "fact": "Lance Reddick was cast as Albert Wesker"
+ },
+ {
+  "q": "ما اسم الأفعى العملاقة في الجزء الأول؟",
+  "a": "ياون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+  ],
+  "fact": "Yawn, a giant mutated snake"
+ },
+ {
+  "q": "ما اسم القطار الذي تبدأ فيه أحداث ريزدنت إيفل زيرو؟",
+  "a": "إكليبتيك إكسبريس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+  ],
+  "fact": "the Ecliptic Express train"
+ },
+ {
+  "q": "من الممثل الذي أدّى دور كريس في فيلم أفترلايف؟",
+  "a": "وينتورث ميلر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil:_Afterlife"
+  ],
+  "fact": "Wentworth Miller as Chris Redfield"
+ },
+ {
+  "q": "كيف دُمّرت راكون سيتي في نهاية الجزء الثالث؟",
+  "a": "ضربة صاروخية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resident_Evil_3:_Nemesis"
+  ],
+  "fact": "the missile vaporizes Raccoon City at sunrise"
+ }
+]

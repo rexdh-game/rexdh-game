@@ -1,100 +1,714 @@
 [
  {
-  "q": "ما الاسم السري الذي كشفت به Riot عن فالورانت عام 2019 قبل إعلان اسمها الحقيقي؟",
-  "a": "Project A",
-  "src": [
-   "https://en.wikipedia.org/wiki/Valorant"
-  ],
-  "fact": "Valorant was teased under the codename Project A in October 2019."
- },
- {
-  "q": "ما اسم العملة التي تجمعها باللعب والمهام اليومية وتفتح بها العملاء الجدد دون دفع مال حقيقي؟",
-  "a": "Kingdom Credits (كينغدوم كريدتس)",
-  "src": [
-   "https://en.wikipedia.org/wiki/Valorant"
-  ],
-  "fact": "Agents are unlocked with Kingdom Credits, earned by playing games or completing daily and weekly tasks."
- },
- {
-  "q": "ما الفريق الذي فاز ببطولة VCT Champions عام 2025 في باريس بعد فوزه على Fnatic؟",
-  "a": "NRG",
-  "src": [
-   "https://esportsinsider.com/2025/10/nrg-lifts-valorant-champions-2025-trophy",
-   "https://www.strafe.com/news/read/nrg-prevail-over-fnatic-in-champions-paris-2025-grand-finals-to-lift-trophy/"
-  ],
-  "fact": "NRG beat Fnatic 3-2 in the grand final in Paris on 5 October 2025."
- },
- {
-  "q": "ماذا يحدث لجيت (Jett) أثناء قدرتها القصوى Blade Storm إذا قتلت خصماً برمية سكين واحدة؟",
-  "a": "تُعاد لها كل السكاكين",
+  "q": "بأي زر ترمي جيت (Jett) سكاكينها كلها دفعة واحدة، فلا ترجع لها حتى لو قتلت؟",
+  "a": "زر الفأرة الأيمن",
   "src": [
    "https://playvalorant.com/en-us/agents/jett/"
   ],
-  "fact": "Blade Storm: FIRE throws a single knife and recharges knives on a kill; ALT FIRE throws all but does not recharge."
+  "fact": "ALT FIRE throws all remaining daggers but does not recharge on a kill"
  },
  {
-  "q": "من صاحبة القدرة القصوى Lockdown؟",
-  "a": "كيلجوي (Killjoy)",
+  "q": "سكاي (Skye) تعالج فريقها كله، إلا شخصاً واحداً لا تقدر أن تعالجه أبداً. من هو؟",
+  "a": "نفسها",
   "src": [
-   "https://playvalorant.com/en-us/agents/killjoy/"
+   "https://playvalorant.com/en-us/agents/skye/"
   ],
-  "fact": "Killjoy: equip the Lockdown device; after a long windup it Detains all enemies caught in the radius."
+  "fact": "Skye cannot heal herself"
  },
  {
-  "q": "من العميل الذي لا يستطيع استخدام قدرته القصوى إلا على جثة خصم، فيكشف بها مواقع بقية الأعداء؟",
-  "a": "سايفر (Cypher)",
+  "q": "ماذا يحتاج سايفر (Cypher) أن يجد على الأرض حتى يستعمل قدرته القصوى؟",
+  "a": "جثة خصم",
   "src": [
    "https://playvalorant.com/en-us/agents/cypher/"
   ],
-  "fact": "Cypher ultimate: instantly use on a dead enemy player to reveal the location of all living enemy players."
+  "fact": "Used on a dead enemy player to reveal living enemies"
  },
  {
-  "q": "من العميل الذي تطلق قدرته القصوى ثلاث موجات طاقة طويلة المدى تخترق الجدران؟",
-  "a": "سوفا (Sova)",
+  "q": "أي مخلوق من أصحاب غيكو (Gekko) يقدر أن يزرع السبايك ويفككها بدلاً منه؟",
+  "a": "وينغمان (Wingman)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/gekko/"
+  ],
+  "fact": "Wingman can plant or defuse the Spike"
+ },
+ {
+  "q": "بأي قدرة تطير ريز (Raze) في الهواء، مع أنها في الأصل متفجرات؟",
+  "a": "حقيبة التفجير (Blast Pack)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/raze/"
+  ],
+  "fact": "Blast Pack moves anything hit; Raze is not damaged by it"
+ },
+ {
+  "q": "ماذا تمتص رينا (Reyna) بعد كل قتلة لتعالج نفسها أو تختفي؟",
+  "a": "كرة روح الخصم",
+  "src": [
+   "https://playvalorant.com/en-us/agents/reyna/"
+  ],
+  "fact": "Consumes Soul Orbs left by enemies"
+ },
+ {
+  "q": "مات فينيكس (Phoenix) وقدرته القصوى شغّالة. ماذا يحدث له؟",
+  "a": "يرجع حياً إلى علامته",
+  "src": [
+   "https://playvalorant.com/en-us/agents/phoenix/"
+  ],
+  "fact": "Dying brings Phoenix back to the marker with full health"
+ },
+ {
+  "q": "ماتت شخصية كلوف (Clove)، لكنها ما زالت تساعد الفريق بشيء ترميه من عالم الأموات. ما هو؟",
+  "a": "الدخان (السموك)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/clove/"
+  ],
+  "fact": "Clove can use Ruse (smokes) after death"
+ },
+ {
+  "q": "شغّلت كيلجوي (Killjoy) قدرتها Lockdown وفريقك كله داخل الدائرة. ما أسرع طريقة لإيقافها؟",
+  "a": "تكسير الجهاز",
+  "src": [
+   "https://playvalorant.com/en-us/agents/killjoy/"
+  ],
+  "fact": "The Lockdown device can be destroyed by enemies"
+ },
+ {
+  "q": "ما الشيء الذي إذا نفد من فايبر (Viper) سقط جدارها ودخانها؟",
+  "a": "الوقود",
+  "src": [
+   "https://playvalorant.com/en-us/agents/viper/"
+  ],
+  "fact": "Toxic Screen and Poison Cloud cost fuel"
+ },
+ {
+  "q": "أصابتك قدرة آيزو (Iso) القصوى، فاختفى الجميع من حولك. إلى أين نقلك؟",
+  "a": "ساحة نزال واحد ضد واحد",
+  "src": [
+   "https://playvalorant.com/en-us/agents/iso/"
+  ],
+  "fact": "Pulls Iso and the first enemy hit into an arena duel to the death"
+ },
+ {
+  "q": "أحيتك سيج (Sage) بقدرتها القصوى. بأي حالة صحية ترجع إلى الجولة؟",
+  "a": "صحة كاملة",
+  "src": [
+   "https://playvalorant.com/en-us/agents/sage/"
+  ],
+  "fact": "The ally is brought back with full health"
+ },
+ {
+  "q": "أي خريطة يقتلك فيها السقوط من الحافة، لأنها أول خريطة بلا حدود؟",
+  "a": "أبيس (Abyss)",
+  "src": [
+   "https://liquipedia.net/valorant/Patch_8.11"
+  ],
+  "fact": "Abyss is the first map that has no boundaries"
+ },
+ {
+  "q": "في أي خريطة يبدأ المدافعون في الوسط، ويقدر المهاجمون أن يأتوهم من الجهتين؟",
+  "a": "فراكتشر (Fracture)",
+  "src": [
+   "https://liquipedia.net/valorant/Fracture"
+  ],
+  "fact": "Defenders spawn in the centre; attackers reach the other side by cross-map ziplines"
+ },
+ {
+  "q": "في أي خريطة تدفع باباً ضخماً فيدور حول نفسه؟",
+  "a": "لوتس (Lotus)",
+  "src": [
+   "https://liquipedia.net/valorant/Lotus"
+  ],
+  "fact": "Rotating doorways are unique to Lotus"
+ },
+ {
+  "q": "أغلق الخصم باب الموقع في خريطة أسنت (Ascent) من الداخل. كيف تفتحه بالقوة؟",
+  "a": "تكسره بالرصاص",
+  "src": [
+   "https://liquipedia.net/valorant/Ascent"
+  ],
+  "fact": "The doors have 500 HP and can be destroyed"
+ },
+ {
+  "q": "سلاح واحد لا تقدر أن ترميه على الأرض لزميلك مهما حاولت. ما هو؟",
+  "a": "السكين",
+  "src": [
+   "https://liquipedia.net/valorant/Tactical_Knife"
+  ],
+  "fact": "The knife is provided to every player and cannot be dropped"
+ },
+ {
+  "q": "أي سلاح فيه 100 طلقة في المخزن، ويحبه من يطلق على الجدران بلا توقف؟",
+  "a": "أودين (Odin)",
+  "src": [
+   "https://liquipedia.net/valorant/Odin"
+  ],
+  "fact": "Odin has the largest magazine: 100 rounds"
+ },
+ {
+  "q": "ما أغلى مسدس في اللعبة، ومخزنه ست طلقات فقط؟",
+  "a": "شيريف (Sheriff)",
+  "src": [
+   "https://liquipedia.net/valorant/Sheriff"
+  ],
+  "fact": "The most expensive sidearm; 6-round magazine"
+ },
+ {
+  "q": "سلاح يطلق رشّ خرطوش كالشوتغن، لكنه صغير ويوضع مكان المسدس. ما هو؟",
+  "a": "شورتي (Shorty)",
+  "src": [
+   "https://liquipedia.net/valorant/Shorty"
+  ],
+  "fact": "The Shorty is a sidearm shotgun and the cheapest purchasable weapon"
+ },
+ {
+  "q": "اسم سوفا (Sova) يعني طائراً بالروسية، والدرون الذي يطيّره على شكل هذا الطائر. ما هو؟",
+  "a": "البومة",
   "src": [
    "https://playvalorant.com/en-us/agents/sova/"
   ],
-  "fact": "Sova ultimate: a bow with three long-range wall-piercing energy blasts."
+  "fact": "Owl Drone is Sova's scouting drone"
  },
  {
-  "q": "من العميل السنغالي الذي يعطّل قدرات خصومه، وتجعله قدرته القصوى محصّناً ضد كل التأثيرات السلبية؟",
+  "q": "ما الشيء الذي يلتقطه حساس ديدلوك (Deadlock) فيرسل موجة تدوّخك إذا ركضت قربه؟",
+  "a": "الصوت",
+  "src": [
+   "https://playvalorant.com/en-us/agents/deadlock/"
+  ],
+  "fact": "Sonic Sensor concusses the area if footsteps or weapons fire are detected"
+ },
+ {
+  "q": "في أي نمط يتغير سلاح فريقك كلما قتلتم أكثر، حتى تمروا على 12 سلاحاً؟",
+  "a": "إسكاليشن (Escalation)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Escalation picks 12 weapons to move through"
+ },
+ {
+  "q": "في أي نمط يحمل كل لاعب في الفريق المهاجم سبايك خاصة به؟",
+  "a": "سبايك رش (Spike Rush)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "In Spike Rush all attackers carry a spike"
+ },
+ {
+  "q": "رتبة راديانت ليست لكل من يصل، بل محجوزة لأفضل كم لاعب في كل منطقة؟",
+  "a": "500 لاعب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Radiant is reserved for the top 500 players of a region"
+ },
+ {
+  "q": "فيها أسلحة بشكل تنانين تتحرك وتزأر. ما اسم هذه المجموعة الشهيرة من السكنات؟",
+  "a": "إلدرفليم (Elderflame)",
+  "src": [
+   "https://liquipedia.net/valorant/Vandal/Skins"
+  ],
+  "fact": "Elderflame skin line for Vandal, Frenzy, Operator and Judge"
+ },
+ {
+  "q": "محترف كندي من أصل فيتنامي، شهر جيت بتصويبه السريع مع فريق Sentinels. ما لقبه؟",
+  "a": "تينز (TenZ)",
+  "src": [
+   "https://en.wikipedia.org/wiki/TenZ"
+  ],
+  "fact": "Tyson Ngo, Canadian of Vietnamese and French descent, played for Sentinels 2021-2024"
+ },
+ {
+  "q": "يورو (Yoru) يرسل نسخة طبق الأصل منه نحوك. ماذا يحدث لو أطلقت عليها؟",
+  "a": "تنفجر وتعميك",
+  "src": [
+   "https://playvalorant.com/en-us/agents/yoru/"
+  ],
+  "fact": "Mirror images explode in a blinding flash when destroyed by enemies"
+ },
+ {
+  "q": "ما الحركة التي تفعلها نيون (Neon) وهي تجري بسرعتها، فتصعب إصابتها؟",
+  "a": "تنزلق على الأرض",
+  "src": [
+   "https://playvalorant.com/en-us/agents/neon/"
+  ],
+  "fact": "High Gear: ALT FIRE triggers an electric slide"
+ },
+ {
+  "q": "ما الذي تتركه قدرات فيد (Fade) خلفك، فيلحقك وحشها أينما ذهبت؟",
+  "a": "أثر يتبعه الوحش",
+  "src": [
+   "https://playvalorant.com/en-us/agents/fade/"
+  ],
+  "fact": "Nightfall creates a trail; the Prowler locks onto trails"
+ },
+ {
+  "q": "أومن (Omen) يتنقل إلى آخر الخريطة بقدرته القصوى. كيف تلغي رحلته قبل أن يصل؟",
+  "a": "تطلق على ظله",
+  "src": [
+   "https://playvalorant.com/en-us/agents/omen/"
+  ],
+  "fact": "Omen appears as a Shade that can be destroyed to cancel his teleport"
+ },
+ {
+  "q": "فلاش بريتش (Breach) مزعج لأنك لا ترى من رماه. من أين يخرج؟",
+  "a": "من داخل الجدار",
+  "src": [
+   "https://playvalorant.com/en-us/agents/breach/"
+  ],
+  "fact": "Flashpoint sets a burst through the wall"
+ },
+ {
+  "q": "الروبوت كاي/أو (KAY/O) آلة حرب صُنعت لهدف واحد. ضد من؟",
+  "a": "الراديانت (أصحاب القوى)",
+  "src": [
+   "https://playvalorant.com/en-us/agents/kay-o/"
+  ],
+  "fact": "A machine of war built for neutralizing radiants"
+ },
+ {
+  "q": "جسمه متحوّر جينياً، وإذا فعّل قدرته القصوى لا يؤثر فيه فلاش ولا إبطاء. من هذا العميل السنغالي؟",
   "a": "فيتو (Veto)",
   "src": [
    "https://playvalorant.com/en-us/agents/veto/"
   ],
-  "fact": "Senegalese enforcer Veto nullifies opponents' powers; his ultimate makes him IMMUNE to all debuffs."
+  "fact": "Senegalese Veto fully mutates and becomes immune to all debuffs"
  },
  {
-  "q": "ما النمط الذي تسجّل فيه مع أصدقائك فريقاً من خمسة وتنافسون في دوري بأقسام، ويتضمّن اختيار الخرائط ومنعها؟",
-  "a": "Premier (بريمير)",
+  "q": "ترجع وايلاي (Waylay) إلى علامتها فلا يصيبها الرصاص في الطريق. إلى ماذا يتحول جسمها؟",
+  "a": "ضوء",
+  "src": [
+   "https://playvalorant.com/en-us/agents/waylay/"
+  ],
+  "fact": "She speeds back as a mote of pure light, invulnerable"
+ },
+ {
+  "q": "قدرة فايس (Vyse) القصوى لا تقتلك، لكنها تجبرك على القتال بالمسدس. ماذا تعطّل؟",
+  "a": "سلاحك الأساسي",
+  "src": [
+   "https://playvalorant.com/en-us/agents/vyse/"
+  ],
+  "fact": "Steel Garden jams enemy primary weapons"
+ },
+ {
+  "q": "قنبلة الدخان عند هاربور (Harbor) تقدر أن تصد الرصاص. من أي مادة هي؟",
+  "a": "الماء",
+  "src": [
+   "https://playvalorant.com/en-us/agents/harbor/"
+  ],
+  "fact": "Cove forms a water smoke that can be shielded against bullets"
+ },
+ {
+  "q": "يفتح بريمستون (Brimstone) جهازه على ذراعه ويختار مكاناً، فتنزل عليه أشعة ليزر. من أين تأتي؟",
+  "a": "من الفضاء",
+  "src": [
+   "https://playvalorant.com/en-us/agents/brimstone/"
+  ],
+  "fact": "Orbital Strike: lingering orbital strike laser from his orbital arsenal"
+ },
+ {
+  "q": "بأي قوة يقاتل العميل الكرواتي ميكس (Miks)، فيهز الأرض أو يعالج أصحابه؟",
+  "a": "الصوت والموسيقى",
+  "src": [
+   "https://playvalorant.com/en-us/agents/miks/"
+  ],
+  "fact": "Miks channels pure sound energy"
+ },
+ {
+  "q": "أغلب الخرائط لها منطقة وسط (Mid)، إلا خريطة تعوضها ببوابات تنقلك في لحظة. ما هي؟",
+  "a": "بايند (Bind)",
+  "src": [
+   "https://liquipedia.net/valorant/Bind"
+  ],
+  "fact": "Bind has no mid section, instead two one-way teleporters"
+ },
+ {
+  "q": "ثلاثة مواقع للسبايك تحت دير قديم منسي. في أي خريطة أنت؟",
+  "a": "هيفن (Haven)",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "Beneath a forgotten monastery, three sites"
+ },
+ {
+  "q": "مدينة خريطة بيرل (Pearl) البرتغالية ليست على الساحل، بل في مكان أغرب. أين تقع؟",
+  "a": "تحت الماء",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "Pearl is set in a vibrant underwater city"
+ },
+ {
+  "q": "أول خريطة قدّمت حبال الانزلاق الأفقية (zipline)، وتغطيها الثلوج. ما هي؟",
+  "a": "آيسبوكس (Icebox)",
+  "src": [
+   "https://liquipedia.net/valorant/Icebox"
+  ],
+  "fact": "Icebox is the first map to introduce horizontal ziplines"
+ },
+ {
+  "q": "أي خريطة تدور في حي بلوس أنجلوس، وتنصحك فيها رايوت بالتوقف عند عربة الطعام المفضلة لك؟",
+  "a": "صن ست (Sunset)",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "Stop at your favorite food truck then fight across the city"
+ },
+ {
+  "q": "بلدة قلعة فرنسية تحولت إلى منجم ملح. أي خريطة هذه؟",
+  "a": "كورود (Corrode)",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "A French castle town turned radianite salt mining facility"
+ },
+ {
+  "q": "القناص الذي يطلق طلقتين متتاليتين قبل أن يخرج من المنظار. ما اسمه؟",
+  "a": "أوتلو (Outlaw)",
+  "src": [
+   "https://liquipedia.net/valorant/Outlaw"
+  ],
+  "fact": "Can fire two shots before scoping out"
+ },
+ {
+  "q": "أي مسدس يطلق رشاً متواصلاً إذا ضغطت باستمرار؟",
+  "a": "فرينزي (Frenzy)",
+  "src": [
+   "https://liquipedia.net/valorant/Frenzy"
+  ],
+  "fact": "The Frenzy is a fully automatic pistol"
+ },
+ {
+  "q": "بندقية لا تطلق رشاً أبداً، بل طلقة مع كل ضغطة. ما اسمها؟",
+  "a": "غارديان (Guardian)",
+  "src": [
+   "https://liquipedia.net/valorant/Guardian"
+  ],
+  "fact": "The Guardian is the only semi-automatic rifle"
+ },
+ {
+  "q": "سلاح ذهبي يقتل بطلقة واحدة أينما أصابت، وتجده فقط في نمط سبايك رش. ما هو؟",
+  "a": "المسدس الذهبي (Golden Gun)",
+  "src": [
+   "https://liquipedia.net/valorant/Golden_Gun"
+  ],
+  "fact": "One-shot sidearm only found in Spike Rush"
+ },
+ {
+  "q": "سكنات لها ألحان ومؤثرات صوتية خاصة، صنعتها رايوت مع منتج موسيقى عالمي عام 2021. من هو؟",
+  "a": "زيد (Zedd)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Zedd"
+  ],
+  "fact": "September 2021 cosmetic weapons collaboration with Zedd"
+ },
+ {
+  "q": "في مجموعة سكنات Valorant GO! الثانية، سكين يورو ليست سكيناً أصلاً. ما هي؟",
+  "a": "مشط شعر",
+  "src": [
+   "https://liquipedia.net/valorant/Tactical_Knife/Skins"
+  ],
+  "fact": "The melee is Yoru's Stylish Butterfly Comb"
+ },
+ {
+  "q": "نمط يلعب فيه الفريق كله بالعميل نفسه: خمس سيج أو خمس ريز! ما اسمه؟",
+  "a": "ريبليكيشن (Replication)",
   "src": [
    "https://en.wikipedia.org/wiki/Valorant"
   ],
-  "fact": "Premier: players create a team of five to compete in divisions, with a pick-and-ban system for maps."
+  "fact": "Replication: the team votes on one agent to play as"
  },
  {
-  "q": "ما النمط الذي ينتقل فيه فريقك من سلاح إلى آخر عبر 12 مستوى كلما جمعتم عدداً من القتلات؟",
-  "a": "Escalation (إسكاليشن)",
+  "q": "في أي نمط تلعب على خرائط صغيرة مثل Kasbah وPiazza؟",
+  "a": "تيم ديث ماتش",
   "src": [
    "https://en.wikipedia.org/wiki/Valorant"
   ],
-  "fact": "Escalation is a team-based gun game: teams get kills to advance through 12 levels of weapons."
+  "fact": "Team Deathmatch maps include Piazza, District, Kasbah, Drift and Glitch"
  },
  {
-  "q": "ما النمط القديم الذي كان الفريق كله يلعب فيه بالعميل نفسه، قبل أن يُحذف عام 2023؟",
-  "a": "Replication (ريبليكيشن)",
+  "q": "كيف كان اللاعبون يحصلون على مفتاح النسخة التجريبية المغلقة عام 2020؟",
+  "a": "مشاهدة بثوث تويتش",
   "src": [
    "https://en.wikipedia.org/wiki/Valorant"
   ],
-  "fact": "In Replication the entire team plays the same voted agent; the mode was removed in patch 7.0 (June 2023)."
+  "fact": "Players had to watch related streams on Twitch for a chance at a key"
  },
  {
-  "q": "ما النمط الذي له خرائط صغيرة خاصة به مثل Piazza وKasbah، ويفوز فيه أول فريق يصل إلى 100 قتلة؟",
-  "a": "Team Deathmatch (تيم ديثماتش)",
+  "q": "غضب كثيرون من فانغارد (Vanguard) لأن له صلاحيات عميقة جداً داخل جهازك. ما وظيفته؟",
+  "a": "كشف الغشاشين",
   "src": [
-   "https://en.wikipedia.org/wiki/Valorant",
-   "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/"
+   "https://en.wikipedia.org/wiki/Riot_Vanguard"
   ],
-  "fact": "Team Deathmatch is played on its own maps (Piazza, District, Kasbah, Drift, Glitch); first team to 100 kills wins."
+  "fact": "Kernel-level anti-cheat criticised as intrusive"
+ },
+ {
+  "q": "بلجيكي من أصل مغربي لُقّب بـ«آلة الهيدشوت» من أيام كاونتر سترايك. من هو؟",
+  "a": "سكريم (ScreaM)",
+  "src": [
+   "https://liquipedia.net/valorant/ScreaM"
+  ],
+  "fact": "Adil Benrlitom, Belgium/Morocco, nickname Headshot Machine"
+ },
+ {
+  "q": "أول بطولة عالمية حضورية (Masters) في تاريخ فالورانت أقيمت عام 2021 في بلد بارد قليل السكان. ما هو؟",
+  "a": "آيسلندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant_Champions_Tour"
+  ],
+  "fact": "Stage 2 Masters 2021 in Reykjavik"
+ },
+ {
+  "q": "أغنية بطولة تشامبيونز 2021 غنّاها غرابتز (Grabbitz)، وبقيت الأقرب لقلوب اللاعبين. ما اسمها؟",
+  "a": "Die For You",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant_Champions_Tour"
+  ],
+  "fact": "Champions 2021 theme song by Grabbitz"
+ },
+ {
+  "q": "أول فريق صيني يفوز ببطولة تشامبيونز، وكان ذلك في سيول عام 2024. ما هو؟",
+  "a": "إدوارد غيمنغ (EDG)",
+  "src": [
+   "https://liquipedia.net/valorant/EDward_Gaming"
+  ],
+  "fact": "Champions 2024 winner, Chinese organization"
+ },
+ {
+  "q": "نجمة من نجوم آسترا (Astra) تسحبك إلى مركزها ثم تنفجر. على أي قوة طبيعية سُميت هذه القدرة؟",
+  "a": "الجاذبية",
+  "src": [
+   "https://playvalorant.com/en-us/agents/astra/"
+  ],
+  "fact": "Gravity Well pulls players toward the center before exploding"
+ },
+ {
+  "q": "قتل تشامبر (Chamber) خصماً بقناصه الخاص. ماذا يظهر مكان القتلة؟",
+  "a": "منطقة تبطئ من يدخلها",
+  "src": [
+   "https://playvalorant.com/en-us/agents/chamber/"
+  ],
+  "fact": "Killing an enemy creates a lingering field that slows players"
+ },
+ {
+  "q": "اسم العميل تيخو (Tejo) هو أيضاً اسم لعبة شعبية في بلده كولومبيا، يرمون فيها قرصاً. ماذا يحدث إذا أصاب الهدف؟",
+  "a": "ينفجر البارود",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tejo_(sport)"
+  ],
+  "fact": "Traditional Colombian throwing sport with gunpowder targets that explode"
+ },
+ {
+  "q": "العميلة الصينية هَش (Hush) تلتقط السبايك والأسلحة من بعيد دون أن تلمسها. بأي قوة خارقة؟",
+  "a": "التحريك بالعقل",
+  "src": [
+   "https://playvalorant.com/en-us/agents/hush/"
+  ],
+  "fact": "Telekinesis: picks up weapons and the Spike from increased range"
+ },
+ {
+  "q": "من العميل الذي اسمه الحقيقي «أمير»؟",
+  "a": "سايفر (Cypher)",
+  "src": [
+   "https://liquipedia.net/valorant/Cypher"
+  ],
+  "fact": "Real name Amir El Amari"
+ },
+ {
+  "q": "خريطة هيفن (Haven) تقع في مملكة صغيرة بين جبال الهيمالايا. ما هي؟",
+  "a": "بوتان",
+  "src": [
+   "https://liquipedia.net/valorant/Haven"
+  ],
+  "fact": "Haven is located in Bhutan"
+ },
+ {
+  "q": "بيرل كانت أول خريطة لا تقع على أرضنا، بل على أرض موازية. ما اسم تلك الأرض؟",
+  "a": "أوميغا (Omega)",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "Pearl is the first map set in Omega Earth"
+ },
+ {
+  "q": "قاذف كرات الثلج في نمط الشتاء هو في الحقيقة سلاح معدّل من عميل قديم. من هو؟",
+  "a": "بريمستون (Brimstone)",
+  "src": [
+   "https://liquipedia.net/valorant/Snowball_Launcher"
+  ],
+  "fact": "Modified version of Brimstone's Incendiary launcher"
+ },
+ {
+  "q": "درع لونه مختلف، يصد 25 ضرراً ثم يعيد شحن نفسه وحده. ما اسمه بالإنجليزية؟",
+  "a": "Regen Shield",
+  "src": [
+   "https://liquipedia.net/valorant/Regen_Shields"
+  ],
+  "fact": "Absorbs 25 damage at a time and recharges from a pool"
+ },
+ {
+  "q": "بندقية زرها الأيمن يحوّلها إلى رشقات من ثلاث طلقات. ما هي؟",
+  "a": "بولدوغ (Bulldog)",
+  "src": [
+   "https://liquipedia.net/valorant/Bulldog"
+  ],
+  "fact": "Alternate fire of 3-round bursts"
+ },
+ {
+  "q": "أرخص قناص في اللعبة، وتقتل طلقته من لا يلبس درعاً حتى لو أصابت جسمه. ما هو؟",
+  "a": "مارشال (Marshal)",
+  "src": [
+   "https://liquipedia.net/valorant/Marshal"
+  ],
+  "fact": "Cheapest sniper; one shots unshielded enemies in the body"
+ },
+ {
+  "q": "سلاح السكين في مجموعة سكنات «نبتون» ليس نصلاً، بل شيء من السفن. ما هو؟",
+  "a": "مرساة",
+  "src": [
+   "https://liquipedia.net/valorant/Tactical_Knife/Skins"
+  ],
+  "fact": "Neptune melee is an Anchor"
+ },
+ {
+  "q": "مصمم فني اشتغل على شخصيات Team Fortress 2 وHalf-Life 2، ثم صار المدير الفني لفالورانت. من أي شركة جاء؟",
+  "a": "فالف (Valve)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Art director Moby Francke is a former Valve developer"
+ },
+ {
+  "q": "فاز فريق Evil Geniuses ببطولة تشامبيونز 2023 بقيادة أول مدربة تفوز بلقب عالمي في الرياضات الإلكترونية. من هي؟",
+  "a": "بوتر (potter)",
+  "src": [
+   "https://liquipedia.net/valorant/Potter_(Christine_Chi)"
+  ],
+  "fact": "First female coach to win an esports world championship"
+ },
+ {
+  "q": "من أول لاعب يفوز ببطولة تشامبيونز مرتين، في 2023 ثم 2025، وكل مرة مع فريق مختلف؟",
+  "a": "إيثان (Ethan)",
+  "src": [
+   "https://liquipedia.net/valorant/Ethan"
+  ],
+  "fact": "Champions 2023 with EG and 2025 with NRG"
+ },
+ {
+  "q": "تركي أدهش العالم بجيت وقاد فريقه Acend إلى أول لقب تشامبيونز عام 2021. ما لقبه؟",
+  "a": "سي نيد (cNed)",
+  "src": [
+   "https://liquipedia.net/valorant/CNed"
+  ],
+  "fact": "Champions 2021 winner with Acend, from Turkey"
+ },
+ {
+  "q": "لاعب أمريكي لقبه «إل ديابلو» (الشيطان)، أرعب خصومه بتشامبر وجيت مع فريق OpTic. من هو؟",
+  "a": "ياي (yay)",
+  "src": [
+   "https://liquipedia.net/valorant/Yay"
+  ],
+  "fact": "Jaccob Whiteaker, nickname El Diablo"
+ },
+ {
+  "q": "قائد مغربي قاد فريق Sentinels للفوز ببطولة ماسترز مدريد 2024. ما لقبه؟",
+  "a": "johnqt",
+  "src": [
+   "https://liquipedia.net/valorant/Johnqt"
+  ],
+  "fact": "Mohamed Amine Ouarid, Morocco, in-game leader of Sentinels"
+ },
+ {
+  "q": "وصل باير ريكس (Paper Rex) إلى ماسترز طوكيو 2023 من دون نجمه الروسي something. ما الذي منعه؟",
+  "a": "التأشيرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Paper_Rex"
+  ],
+  "fact": "Unable to secure a visa for Masters Tokyo 2023"
+ },
+ {
+  "q": "شكل كأس ماسترز طوكيو 2023 كان مستوحى من غرض يلبسه عميل ياباني. ما هو؟",
+  "a": "قناع يورو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant_Champions_Tour"
+  ],
+  "fact": "The Masters Tokyo trophy featured Yoru's Oni mask"
+ },
+ {
+  "q": "كم خريطة خسر فريق Sentinels في طريقه للفوز بماسترز ريكيافيك 2021؟",
+  "a": "ولا خريطة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sentinels_(esports)"
+  ],
+  "fact": "Won Masters Reykjavik without losing any map"
+ },
+ {
+  "q": "فريق فايكنغز (Team Vikings) البرازيلي يملكه لاعبا كرة قدم. أحدهما مهاجم لعب لبرايتون. من هو؟",
+  "a": "جواو بيدرو",
+  "src": [
+   "https://liquipedia.net/valorant/Team_Vikings"
+  ],
+  "fact": "Owned by footballers Joao Pedro and Kaique Rocha"
+ },
+ {
+  "q": "أغنية بطولة تشامبيونز 2024 «Superpower» شاركت فيها نجمتان من فرقة كورية. ما الفرقة؟",
+  "a": "كيس أوف لايف (KISS OF LIFE)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant_Champions_Tour"
+  ],
+  "fact": "Julie and Natty of Kiss of Life with Mark Tuan"
+ },
+ {
+  "q": "بطولة فالورانت العالمية المخصصة للاعبات، ماذا تسمى؟",
+  "a": "غيم تشينجرز (Game Changers)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant_Champions_Tour"
+  ],
+  "fact": "Valorant Game Changers Championship"
+ },
+ {
+  "q": "خريطة سمت (Summit) أكاديمية للراديانت في الصين. ما الذي تقدر أن تسقطه فيها، فيتغير شكل المعركة بقية الجولة؟",
+  "a": "جدران ضخمة",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "Massive droppable walls change the layout for an entire round"
+ },
+ {
+  "q": "باعت رايوت مجموعة سكنات خاصة ببطولة تشامبيونز 2022، ولم تحتفظ بنصف أرباحها. لمن ذهب؟",
+  "a": "الفرق المشاركة",
+  "src": [
+   "https://liquipedia.net/valorant/Phantom/Skins"
+  ],
+  "fact": "50% of net proceeds of the Champions 2022 bundle went to participating teams"
+ },
+ {
+  "q": "ما اسم المنظمة السرية التي جمعت العملاء من كل العالم؟",
+  "a": "بروتوكول فالورانت",
+  "src": [
+   "https://liquipedia.net/valorant/Portal:Agents"
+  ],
+  "fact": "Agents of the VALORANT Protocol"
+ },
+ {
+  "q": "طاقة ثمينة تُحفر من المناجم وتتقاتل عليها الأرضان في قصة فالورانت. ما اسمها؟",
+  "a": "راديانايت (Radianite)",
+  "src": [
+   "https://playvalorant.com/en-us/maps/"
+  ],
+  "fact": "Corrode is a radianite salt mining facility"
+ },
+ {
+  "q": "تقدر أن تطلب الاستسلام في المباراة العادية، لكن بعد كم جولة على الأقل؟",
+  "a": "أربع جولات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Surrender vote can be requested after 4 rounds"
+ },
+ {
+  "q": "قبل أن تعلن رايوت اسم «فالورانت»، شوّقت الناس للعبة عام 2019 باسم غامض مؤقت. ما هو؟",
+  "a": "Project A",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Teased under the tentative title Project A in October 2019"
  }
 ]

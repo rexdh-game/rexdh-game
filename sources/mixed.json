@@ -1,0 +1,645 @@
+[
+ {
+  "q": "ارمِ مكعب نرد عادياً، ثم اجمع الرقم الظاهر فوق مع الرقم المخفي تحته. كم الناتج دائماً؟",
+  "a": "7",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dice"
+  ],
+  "fact": "Opposite sides of a modern die traditionally add up to seven"
+ },
+ {
+  "q": "ماذا يسمي الغرب الأرقام التي يكتبونها 1 و2 و3، مع أن أصلها من الهند؟",
+  "a": "الأرقام العربية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Arabic_numerals"
+  ],
+  "fact": "The digits 0-9 are called Arabic numerals; the notation originated in India"
+ },
+ {
+  "q": "كلمة إنجليزية تعني الأطباق الخزفية الفاخرة، وهي نفسها اسم دولة! ما الدولة؟",
+  "a": "الصين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Porcelain"
+  ],
+  "fact": "Porcelain is also called china, as it was first seen in imports from China"
+ },
+ {
+  "q": "رحلة «السفاري» بين الأسود اسمها مأخوذ أصلاً من كلمة عربية. ما هي؟",
+  "a": "سَفَر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Safari"
+  ],
+  "fact": "From Swahili safari, originally from the Arabic safar"
+ },
+ {
+  "q": "كلمة Checkmate في الشطرنج أصلها «شاه مات». من هو «الشاه» هنا؟",
+  "a": "الملك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Checkmate"
+  ],
+  "fact": "Shah is the Persian word for the monarch"
+ },
+ {
+  "q": "مكسرات يسميها المصريون «عين الجمل». بأي اسم نعرفها؟",
+  "a": "الجوز",
+  "src": [
+   "https://ar.wikipedia.org/wiki/جوز_شائع"
+  ],
+  "fact": "الجوز الشائع ويسمى أيضاً عين الجمل"
+ },
+ {
+  "q": "في الأسطورة غُطّس البطل أخيل في نهر سحري وهو رضيع فلم يعد السلاح يؤذيه، إلا في موضع واحد. ما هو؟",
+  "a": "كعبه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Achilles"
+  ],
+  "fact": "Invulnerable in all of his body except for one heel"
+ },
+ {
+  "q": "تمنى الملك ميداس أن يتحول كل ما يلمسه إلى شيء ثمين، فندم لما أراد أن يأكل! إلى ماذا؟",
+  "a": "ذهب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Midas"
+  ],
+  "fact": "Remembered for his ability to turn everything he touched into gold"
+ },
+ {
+  "q": "الإصبع الذي بين الوسطى والخنصر، يخطئ كثيرون في اسمه. ما هو؟",
+  "a": "البنصر",
+  "src": [
+   "https://ar.wikipedia.org/wiki/بنصر"
+  ],
+  "fact": "البنصر رابعة أصابع اليد بين الوسطى والخنصر"
+ },
+ {
+  "q": "«المطبّق» الذي نأكله في الحجاز اسمه يصف طريقة عمله. ماذا تعني الكلمة؟",
+  "a": "المطوي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/مطبق_(طعام)"
+  ],
+  "fact": "يعني اسم مطبق بالعربية الشيء المطوي"
+ },
+ {
+  "q": "كلمة Tamarind الإنجليزية أخذت اسمها من العرب، ونشرب عصيره في رمضان. ما هو؟",
+  "a": "تمر هندي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tamarind"
+  ],
+  "fact": "The name derives from Arabic tamr hindi, Indian date"
+ },
+ {
+  "q": "اسم «تتريس» خليط من كلمة يونانية تعني أربعة ورياضة يحبها المخترع. ما الرياضة؟",
+  "a": "التنس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tetris"
+  ],
+  "fact": "A combination of \"tetra\" and Pajitnov's favorite sport, tennis"
+ },
+ {
+  "q": "يُقال إن خبراً صحياً شغل العالم عام 2009 هو سبب اختيار الخنازير أعداءً في «أنغري بيردز». ما هو؟",
+  "a": "إنفلونزا الخنازير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Angry_Birds_(video_game)"
+  ],
+  "fact": "The 2009 swine flu pandemic is believed to have inspired the pigs"
+ },
+ {
+  "q": "البلوت لعبة السهرات عند السعوديين، لكنها تشبه جداً لعبة «بيلوت» من بلد أوروبي. ما هو؟",
+  "a": "فرنسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Baloot",
+   "https://ar.wikipedia.org/wiki/بلوت"
+  ],
+  "fact": "Similar to the French game Belote"
+ },
+ {
+  "q": "لعبة «السلم والثعبان» وُلدت لتعلّم الناس الخير والشر. في أي بلد؟",
+  "a": "الهند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Snakes_and_ladders"
+  ],
+  "fact": "Originated in ancient India as Moksha Patam"
+ },
+ {
+  "q": "سُمّي شهر «جمادى» بهذا الاسم قديماً لأن شيئاً كان يحدث في الشتاء. ما هو؟",
+  "a": "تجمّد الماء",
+  "src": [
+   "https://ar.wikipedia.org/wiki/جمادى_الأولى"
+  ],
+  "fact": "لأن المياه كانت تتجمد فيه بسبب البرد الشديد"
+ },
+ {
+  "q": "يُضرب المثل بأشعب في صفة طريفة، حتى إنه كان يكنس بيته كلما سمع بعرس لعل العروس تُهدى إليه! ما الصفة؟",
+  "a": "الطمع",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أشعب"
+  ],
+  "fact": "ذكره الميداني فقال: أطمع من أشعب"
+ },
+ {
+  "q": "تدخل مكاناً أول مرة وتحس أنك عشت هذه اللحظة من قبل! بأي كلمة فرنسية نسمي هذا الإحساس؟",
+  "a": "ديجافو",
+  "src": [
+   "https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_vu"
+  ],
+  "fact": "Already seen: feeling one has lived through the present situation before"
+ },
+ {
+  "q": "نراها اليوم في اليوم الوطني والأعراس، لكن متى كان الرجال يؤدون العرضة في الأصل؟",
+  "a": "قبل الحرب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ardah"
+  ],
+  "fact": "Originally performed before going to war"
+ },
+ {
+  "q": "كتب الرومان أرقامهم بالحروف I وV وX، لكن رقماً مهماً نستخدمه كل يوم لم يكن له رمز عندهم! ما هو؟",
+  "a": "الصفر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Roman_numerals"
+  ],
+  "fact": "The system lacked a numeral for zero"
+ },
+ {
+  "q": "أكلة المندي أخذت اسمها من شيء تراه على أوراق الشجر في الصباح الباكر. ما هو؟",
+  "a": "الندى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mandi_(food)"
+  ],
+  "fact": "Mandi comes from the Arabic word nada, meaning dew"
+ },
+ {
+  "q": "ديسمبر هو الشهر 12، لكن اسمه اللاتيني يعني رقماً آخر، لأن سنة الرومان كانت تبدأ في مارس! ما الرقم؟",
+  "a": "عشرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/December"
+  ],
+  "fact": "Derives from Latin decem meaning ten"
+ },
+ {
+  "q": "نرجس شاب وسيم في الأسطورة اليونانية، وقع في حب شخص رآه في الماء. من كان؟",
+  "a": "نفسه (انعكاسه)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Narcissus_(mythology)"
+  ],
+  "fact": "Enamoured with his own reflection in a pool of water"
+ },
+ {
+  "q": "اختُرعت قبل عود الكبريت الحديث بنحو ثلاث سنوات، مع أنها تبدو أحدث منه! ما هي؟",
+  "a": "الولاعة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lighter",
+   "https://en.wikipedia.org/wiki/Match"
+  ],
+  "fact": "One of the first lighters was invented in 1823; John Walker's friction match came in 1826"
+ },
+ {
+  "q": "قبل اختراع التلفون بقرون، كانت كلمة «هاتف» معروفة عند العرب. ماذا كانت تعني؟",
+  "a": "صوتاً لا ترى صاحبه",
+  "src": [
+   "https://ar.wikipedia.org/wiki/هاتف"
+  ],
+  "fact": "سمعت هاتفاً يهتف إذا كنت تسمع الصوت ولا تبصر أحداً"
+ },
+ {
+  "q": "كلمة «قطار» أقدم من السكك الحديدية بكثير. ماذا كان العرب يسمون قطاراً؟",
+  "a": "إبلاً تمشي خلف بعضها",
+  "src": [
+   "https://ar.wikipedia.org/wiki/تطور_دلالي"
+  ],
+  "fact": "أصل معناها الإبل يسير الواحد منها وراء الآخر"
+ },
+ {
+  "q": "كان العرب يقولون إنهم عاشوا على «الأسودين» إذا لم يجدوا طعاماً غيرهما. ما الأسودان؟",
+  "a": "التمر والماء",
+  "src": [
+   "https://ar.wikipedia.org/wiki/قائمة_المثنيات_في_اللغة_العربية"
+  ],
+  "fact": "قال الأصمعي: الأسودان التمر والماء"
+ },
+ {
+  "q": "«جزاء سنمار»: بنى للملك النعمان قصراً لا مثيل له، فكيف كافأه الملك؟",
+  "a": "رماه من أعلى القصر",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سنمار"
+  ],
+  "fact": "أمر رجاله بإلقاء سنمار من أعلى القصر"
+ },
+ {
+  "q": "«على نفسها جنت براقش»: دلّت الأعداء على مخبأ قومها بصوتها. من كانت براقش؟",
+  "a": "كلبة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/جنت_على_أهلها_براقش"
+  ],
+  "fact": "يقال أن براقش كانت كلبة نبحت فانتبه لها اللصوص"
+ },
+ {
+  "q": "كلمة «شاورما» وصلتنا من التركية، ومعناها يصف حركة تراها أمامك في المطعم. ما معناها؟",
+  "a": "الدوران",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shawarma"
+  ],
+  "fact": "From Turkish çevirme, meaning turning or rotating"
+ },
+ {
+  "q": "يُروى أن «قرقيعان» الأطفال في رمضان أخذ اسمه من صوت. صوت ماذا؟",
+  "a": "تصادم الأواني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gargee%27an"
+  ],
+  "fact": "From qarqa'ah, the sound of iron pots carrying the sweets hitting each other"
+ },
+ {
+  "q": "كلمة Quarantine (الحجر الصحي) تخفي في أصلها رقماً، هو عدد الأيام التي كانت السفن تنتظرها. كم يوماً؟",
+  "a": "40",
+  "src": [
+   "https://en.wikipedia.org/wiki/Quarantine"
+  ],
+  "fact": "From quarantena, meaning forty days"
+ },
+ {
+  "q": "جاءت زبونات والطباخ غائب، فارتجل موظف المطعم طبقاً من التورتيا والجبن سُمّي على دلع اسمه. ما الطبق؟",
+  "a": "الناتشوز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nachos"
+  ],
+  "fact": "Named after Ignacio Nacho Anaya, who created it in 1943"
+ },
+ {
+  "q": "في فيلم إيطالي عام 1960 مصوّر صحفي مزعج، صار اسمه يُطلق على كل من يلاحق المشاهير بالكاميرا. ما الكلمة؟",
+  "a": "باباراتزي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Paparazzi"
+  ],
+  "fact": "From Paparazzo, a photographer in Fellini's La Dolce Vita"
+ },
+ {
+  "q": "كلمة «كاريوكي» يابانية من جزأين، والثاني مختصر «أوركسترا». فما معنى الجزء الأول؟",
+  "a": "فارغة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Karaoke"
+  ],
+  "fact": "Kara means empty; glossed as empty orchestra"
+ },
+ {
+  "q": "عام 2005 تنافست دارا مزاد على بيع لوحات بنحو 20 مليون دولار، فطلب المالك أن يحسما الأمر بلعبة أطفال! ما هي؟",
+  "a": "حجر ورقة مقص",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rock_paper_scissors"
+  ],
+  "fact": "Christie's beat Sotheby's and sold the $20 million collection"
+ },
+ {
+  "q": "فتحت باندورا في الأسطورة الصندوق فخرجت كل الشرور إلى العالم، ثم أغلقته بسرعة. ما الذي بقي في داخله؟",
+  "a": "الأمل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pandora%27s_box"
+  ],
+  "fact": "Only one thing was left behind, usually translated as Hope"
+ },
+ {
+  "q": "كوكب، ومعدن سائل، ومغني فرقة «كوين» فريدي... يجمعهم اسم إنجليزي واحد. ما هو؟",
+  "a": "ميركوري (Mercury)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mercury",
+   "https://en.wikipedia.org/wiki/Freddie_Mercury"
+  ],
+  "fact": "Mercury is a planet, a chemical element, and Freddie Mercury's surname"
+ },
+ {
+  "q": "الدرزن 12، لكن «درزن الخبّاز» في الإنجليزية رقم مختلف، لأن الخباز يزيد حبة خوفاً من الغش. كم هو؟",
+  "a": "13",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dozen"
+  ],
+  "fact": "A baker's dozen is 13, one more than a standard dozen"
+ },
+ {
+  "q": "5 آلات تصنع 5 قطع في 5 دقائق. كم دقيقة تحتاج 100 آلة لصنع 100 قطعة؟",
+  "a": "5 دقائق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+  ],
+  "fact": "Classic item of the test; each machine makes one item in 5 minutes"
+ },
+ {
+  "q": "يحتفل عشاق الرياضيات يوم 14 مارس بعدد مشهور، لأن التاريخ يشبه أول أرقامه. ما العدد؟",
+  "a": "باي (ط)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pi_Day"
+  ],
+  "fact": "Observed on March 14 since 3, 1 and 4 are the first three significant figures of pi"
+ },
+ {
+  "q": "كلمة Admiral (قائد الأسطول) في الإنجليزية أصلها لقب عربي. أي لقب؟",
+  "a": "أمير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Admiral"
+  ],
+  "fact": "Evolved from the Arabic amir al-"
+ },
+ {
+  "q": "المجلة بالإنجليزية Magazine، وأصلها كلمة عربية عن مكان. ما الكلمة؟",
+  "a": "مخازن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Magazine"
+  ],
+  "fact": "Derivation from the Arabic makhazin, plural of makhzan"
+ },
+ {
+  "q": "«الكابتشينو» أخذ اسمه من لون ملابس أشخاص في إيطاليا. من هم؟",
+  "a": "رهبان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cappuccino"
+  ],
+  "fact": "From the Capuchin friars, referring to the color of their habits"
+ },
+ {
+  "q": "تقول القصة المشهورة إن إيرل ساندويتش طلب اللحم بين قطعتي خبز حتى لا يترك شيئاً يحبه. ما هو؟",
+  "a": "لعب الورق",
+  "src": [
+   "https://en.wikipedia.org/wiki/John_Montagu,_4th_Earl_of_Sandwich"
+  ],
+  "fact": "He did not take time for a meal during long hours at the card table"
+ },
+ {
+  "q": "خسر ويل رايت بيته في كارثة، وأثناء إعادة بناء حياته خطرت له فكرة لعبة «ذا سيمز». ما الكارثة؟",
+  "a": "حريق",
+  "src": [
+   "https://en.wikipedia.org/wiki/The_Sims"
+  ],
+  "fact": "Wright was inspired after losing his home in the Oakland firestorm of 1991"
+ },
+ {
+  "q": "سُميت شخصية «كيربي» الوردية جزئياً تكريماً لرجل أنقذ نينتندو في قضية كبيرة. ما مهنته؟",
+  "a": "محامٍ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kirby_(character)"
+  ],
+  "fact": "Chosen partly in honor of lawyer John Kirby, who defended Nintendo"
+ },
+ {
+  "q": "الصدى بالإنجليزية Echo، وهو في الأسطورة اسم حورية عوقبت. ما الذي لم تعد تستطيع أن تقول غيره؟",
+  "a": "آخر كلام تسمعه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Echo_(mythology)"
+  ],
+  "fact": "She could only repeat the last words spoken to her"
+ },
+ {
+  "q": "عوقب سيزيف في الأسطورة بعمل لا ينتهي: يدفع شيئاً إلى قمة الجبل فيتدحرج كل مرة. ما هو؟",
+  "a": "صخرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sisyphus"
+  ],
+  "fact": "Condemned to push an immense boulder up a hill for eternity"
+ },
+ {
+  "q": "في سطو على بنك عام 1973 تعاطف الرهائن مع خاطفهم، فسُمّيت الحالة على مدينة. ما هي؟",
+  "a": "ستوكهولم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Stockholm_syndrome"
+  ],
+  "fact": "Named after an attempted bank robbery in 1973 in Stockholm"
+ },
+ {
+  "q": "كم شخصاً يكفي في غرفة ليصبح احتمال أن يتشارك اثنان منهم يوم الميلاد أكثر من النصف؟",
+  "a": "23",
+  "src": [
+   "https://en.wikipedia.org/wiki/Birthday_problem"
+  ],
+  "fact": "Only 23 people are needed for that probability to exceed 50%"
+ },
+ {
+  "q": "كرة ومضرب سعرهما معاً 110 ريالات، والمضرب أغلى من الكرة بـ100 ريال. كم سعر الكرة؟",
+  "a": "5 ريالات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+  ],
+  "fact": "Bat and ball problem: x + (x+100) = 110, so x = 5"
+ },
+ {
+  "q": "في رقعة الشطرنج 64 مربعاً صغيراً. كم مربعاً فيها إذا حسبت كل المربعات من كل الأحجام؟",
+  "a": "204",
+  "src": [
+   "https://en.wikipedia.org/wiki/Square_pyramidal_number"
+  ],
+  "fact": "Counting squares in an n by n grid; 1+4+9+...+64 = 204"
+ },
+ {
+  "q": "الساعة 3:15 تماماً. كم درجة بين عقرب الساعات وعقرب الدقائق؟ (ليست صفراً!)",
+  "a": "7.5 درجات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Clock_angle_problem"
+  ],
+  "fact": "Hour hand moves 0.5 degree a minute, so at 3:15 it is 7.5 degrees past the 3"
+ },
+ {
+  "q": "أراد معلم أن يشغل الطلاب بجمع الأعداد من 1 إلى 100، فأجاب الطفل غاوس في لحظات. كم الناتج؟",
+  "a": "5050",
+  "src": [
+   "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+  ],
+  "fact": "Asked to sum 1 to 100, Gauss replied with 5050"
+ },
+ {
+  "q": "درجة حرارة واحدة يتساوى فيها المقياسان المئوي والفهرنهايت. ما هي؟",
+  "a": "40 تحت الصفر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fahrenheit"
+  ],
+  "fact": "The scales intersect at -40"
+ },
+ {
+  "q": "خذ شريط ورق، لُفّه نصف لفة ثم ألصق طرفيه، فيصير له وجه واحد فقط! على اسم من سُمّي؟",
+  "a": "موبيوس (Möbius)",
+  "src": [
+   "https://en.wikipedia.org/wiki/M%C3%B6bius_strip"
+  ],
+  "fact": "The Möbius strip has only one side"
+ },
+ {
+  "q": "قال هاردي لرامانوجان إن رقم التاكسي ممل، فرد: بل هو أصغر عدد يُكتب كمجموع مكعبين بطريقتين! ما الرقم؟",
+  "a": "1729",
+  "src": [
+   "https://en.wikipedia.org/wiki/1729_(number)"
+  ],
+  "fact": "Known as the Ramanujan number or Hardy-Ramanujan number"
+ },
+ {
+  "q": "في «حساب الجُمّل» لكل حرف عربي قيمة، تبدأ بالألف = 1. ما الحرف الذي قيمته 1000؟",
+  "a": "الغين",
+  "src": [
+   "https://ar.wikipedia.org/wiki/حساب_الجمل"
+  ],
+  "fact": "تبدأ القيم بالرقم 1 وتنتهي عند 1000 للحرف غ"
+ },
+ {
+  "q": "كان العرب في الجاهلية يسمون أحد أيام الأسبوع «العَروبة». أي يوم هو؟",
+  "a": "الجمعة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عروبة_(يوم)"
+  ],
+  "fact": "الاسم الذي كان يطلق على يوم الجمعة في الجاهلية"
+ },
+ {
+  "q": "هبنّقة أشهر حمقى العرب، كان يلبس قلادة من ودع وعظام لا تفارق عنقه. لماذا؟",
+  "a": "حتى لا يضيّع نفسه",
+  "src": [
+   "https://ar.wikipedia.org/wiki/هبنقة"
+  ],
+  "fact": "قال: أخشى أن أضل نفسي ففعلت ذلك لأعرفها به"
+ },
+ {
+  "q": "«مواعيد عرقوب» مثل لمن يُخلف وعده. ظل عرقوب يؤجل أخاه من شهر إلى شهر، فبماذا وعده؟",
+  "a": "ثمر نخلة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عرقوب_(عماليق)"
+  ],
+  "fact": "قال: إذا أطلعت هذه النخلة فلك حملها"
+ },
+ {
+  "q": "خطبة طويلة تُنسب إلى علي بن أبي طالب رضي الله عنه، تخلو تماماً من أكثر الحروف تكراراً في العربية. ما الحرف؟",
+  "a": "الألف",
+  "src": [
+   "https://ar.wikipedia.org/wiki/الخطبة_الخالية_من_الألف"
+  ],
+  "fact": "خطبة منسوبة لعلي بن أبي طالب خالية من حرف الألف تماماً"
+ },
+ {
+  "q": "كلمة Average (المعدّل) يُرجَّح أن أصلها كلمة عربية عن البضاعة التالفة في السفن. ما هي؟",
+  "a": "عَوار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Average"
+  ],
+  "fact": "The root is found in Arabic as awar, a defect or anything damaged"
+ },
+ {
+  "q": "المرتبة التي تنام عليها بالإنجليزية Mattress، وأصلها كلمة عربية ما زلنا نقولها. ما هي؟",
+  "a": "مَطرح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mattress"
+  ],
+  "fact": "Derives from the Arabic matrah, place where something is thrown down"
+ },
+ {
+  "q": "يوزن الألماس بالقيراط، لأن التجار كانوا يستخدمون بذور ثمرة معينة كأوزان. ما الثمرة؟",
+  "a": "الخروب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Carat_(mass)"
+  ],
+  "fact": "From Greek keration, carob seed; carob seeds were used to measure jewelry"
+ },
+ {
+  "q": "كلمة «شامبو» هندية الأصل، ولم يكن لها علاقة بالصابون. ماذا كانت تعني؟",
+  "a": "التدليك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shampoo"
+  ],
+  "fact": "From Hindi, meaning to press, knead or soothe; a type of head massage"
+ },
+ {
+  "q": "جنرال في الحرب الأهلية الأمريكية اسمه بيرنسايد (Burnside)، انقلب اسمه فصار كلمة لجزء من الشعر. ما هو؟",
+  "a": "السوالف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sideburns"
+  ],
+  "fact": "Sideburns is a corruption of burnsides, after General Ambrose Burnside"
+ },
+ {
+  "q": "كلمة OK نشأت في بوسطن كنكتة عن خطأ إملائي متعمد لعبارة إنجليزية. ما العبارة؟",
+  "a": "All correct",
+  "src": [
+   "https://en.wikipedia.org/wiki/OK"
+  ],
+  "fact": "An initialism of oll korrect as a misspelling of all correct"
+ },
+ {
+  "q": "كلمة Muscle (عضلة) أصلها لاتيني، لأن حركة العضلة تحت الجلد ذكّرتهم بحيوان صغير. ما هو؟",
+  "a": "الفأر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Muscle"
+  ],
+  "fact": "From musculus, diminutive of mus meaning mouse"
+ },
+ {
+  "q": "كلمة «ملاريا» إيطالية الأصل، من زمن لم يعرف الناس فيه سبب المرض. ما معناها الحرفي؟",
+  "a": "هواء فاسد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Malaria"
+  ],
+  "fact": "From Medieval Italian mala aria, bad air"
+ },
+ {
+  "q": "جلس داموقليس على عرش الملك، ثم رفع رأسه فرأى سيفاً معلقاً فوقه بشيء واحد فقط! ما هو؟",
+  "a": "شعرة حصان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sword_of_Damocles"
+  ],
+  "fact": "The sword was held only by a single hair of a horse's tail"
+ },
+ {
+  "q": "عجز الجميع عن فك «العقدة الغوردية»، فحلّها الإسكندر الأكبر بطريقته. كيف؟",
+  "a": "قطعها بسيفه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gordian_Knot"
+  ],
+  "fact": "He sliced through it with his sword"
+ },
+ {
+  "q": "المقطع الأول من اسم «كابكوم» مأخوذ من كلمة إنجليزية لشيء تبلعه أحياناً. ما الكلمة؟",
+  "a": "كبسولة (Capsule)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Capcom"
+  ],
+  "fact": "\"Capsule\" from Capsule Computers alludes to games packed with fun"
+ },
+ {
+  "q": "خطف رجل غامض باسم «كوبر» طائرة أمريكية عام 1971، وأخذ 200 ألف دولار ثم اختفى للأبد. كيف هرب؟",
+  "a": "قفز بمظلة",
+  "src": [
+   "https://en.wikipedia.org/wiki/D._B._Cooper"
+  ],
+  "fact": "Parachuted from the plane mid flight before disappearing"
+ },
+ {
+  "q": "بعض الناس عندهم صفة وراثية: يعطسون فجأة إذا خرجوا من مكان مظلم. ما الذي يثير عطاسهم؟",
+  "a": "الضوء القوي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Photic_sneeze_reflex"
+  ],
+  "fact": "Inherited reflex causing sneezing in response to bright light"
+ },
+ {
+  "q": "تذكّر كثيرون أن هذا الزعيم مات في السجن في الثمانينات، وهو حي! فسُمّيت الذاكرة الجماعية الخاطئة باسمه. من هو؟",
+  "a": "نيلسون مانديلا",
+  "src": [
+   "https://en.wikipedia.org/wiki/False_memory"
+  ],
+  "fact": "Mandela effect: people remembered Mandela dying in prison in the 1980s"
+ },
+ {
+  "q": "حلوى «بافلوفا» البيضاء الخفيفة سُمّيت تكريماً لامرأة روسية. ماذا كانت مهنتها؟",
+  "a": "راقصة باليه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pavlova_(dessert)"
+  ],
+  "fact": "Named after the Russian prima ballerina Anna Pavlova"
+ },
+ {
+  "q": "«باربي» و«كين» حبيبان في عالم الدمى، لكنهما سُمّيا على شخصين حقيقيين. ما صلة القرابة بينهما؟",
+  "a": "أخ وأخت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ken_(doll)"
+  ],
+  "fact": "Named after the creator's son Kenneth, just as Barbie was named after her daughter"
+ },
+ {
+  "q": "حتى مخترع مكعب روبيك لم يعرف كيف يحله في البداية! كم احتاج تقريباً ليرتبه أول مرة؟",
+  "a": "شهراً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
+  ],
+  "fact": "It took him about a month to solve his own creation"
+ }
+]

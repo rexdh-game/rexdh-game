@@ -8,31 +8,6 @@
   "fact": "Whitebeard asked what enemy took his left arm; Shanks said he bet it on the 'New Era'."
  },
  {
-  "q": "لماذا توجد ندبة تحت عين لوفي اليسرى؟",
-  "a": "طعن نفسه بسكين وهو صغير ليثبت لطاقم شانكس أنه قوي",
-  "src": [
-   "https://onepiece.fandom.com/wiki/Chapter_1",
-   "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
-  ],
-  "fact": "In Chapter 1, 7-year-old Luffy stabs himself under his left eye to prove he is tough enough to be a pirate; the X chest scar is a different scar from Akainu."
- },
- {
-  "q": "ماذا يحدث للشخص العادي إذا أكل فاكهة شيطان ثانية؟",
-  "a": "يموت فوراً بانفجار جسده",
-  "src": [
-   "https://onepiece.fandom.com/wiki/Devil_Fruit"
-  ],
-  "fact": "A second Devil Fruit causes instant death, reportedly by a full-body explosion; Blackbeard is the odd exception."
- },
- {
-  "q": "ما اللقب الساخر الذي يطلقه سانجي على زورو بسبب شعره الأخضر؟",
-  "a": "ماريمو (Marimo)، أي رأس الطحلب",
-  "src": [
-   "https://onepiece.fandom.com/wiki/Roronoa_Zoro/Personality_and_Relationships"
-  ],
-  "fact": "Sanji often calls Zoro 'marimo' (mosshead)."
- },
- {
   "q": "ما المشروب الذي يعمل كوقود لجسم فرانكي وهجماته؟",
   "a": "الكولا",
   "src": [
@@ -41,114 +16,716 @@
   "fact": "A fridge in his stomach holds three bottles of cola that fuel him and his attacks."
  },
  {
-  "q": "لماذا يقاتل سانجي بقدميه فقط ويتجنب استخدام يديه؟",
-  "a": "لأن يدي الطباخ للطبخ ولا يجوز أن تتأذيا في القتال",
+  "q": "كيف حصل لوفي على الندبة التي تحت عينه؟",
+  "a": "طعن نفسه بسكين",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Chapter_1",
+   "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
+  ],
+  "fact": "as a child he stabbed his face to show Shanks he was tough enough"
+ },
+ {
+  "q": "جبان ومحظوظ، صار «يونكو» بالغلط لأن الناس ظنوه زعيماً قوياً! من هو؟",
+  "a": "باغي",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Buggy"
+  ],
+  "fact": "figurehead leader with inflated reputation who gained recognition as an Emperor"
+ },
+ {
+  "q": "بأي كلمة يسخر سانجي من شعر زورو الأخضر؟",
+  "a": "ماريمو (كرة الطحلب)",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Roronoa_Zoro/Personality_and_Relationships"
+  ],
+  "fact": "Sanji teases him by calling him marimo (moss-ball)"
+ },
+ {
+  "q": "لماذا يقاتل سانجي بقدميه ولا يستخدم يديه أبداً؟",
+  "a": "ليحمي يديه للطبخ",
   "src": [
    "https://onepiece.fandom.com/wiki/Black_Leg_Style"
   ],
-  "fact": "The style uses kicks only, as a chef must never tarnish his hands to fight."
+  "fact": "a chef must never tarnish his hands to fight"
  },
  {
-  "q": "في ثريلر بارك تحمّل زورو كل آلام لوفي بدلاً منه. ماذا قال عندما وجده سانجي غارقاً في دمائه وسأله عمّا حدث؟",
-  "a": "لم يحدث شيء (Nothing happened)",
+  "q": "نزل أول ملصق مكافأة لسانجي برسمة قبيحة بدل صورته. ما الغلطة التي سببت ذلك؟",
+  "a": "غطاء عدسة الكاميرا",
   "src": [
-   "https://onepiece.fandom.com/wiki/Chapter_485",
-   "https://onepiece.fandom.com/wiki/Episode_377"
+   "https://onepiece.fandom.com/wiki/Sanji/History"
   ],
-  "fact": "Kuma transferred Luffy's pain to Zoro; when Sanji found him covered in blood and asked what happened, Zoro replied that nothing happened at all."
+  "fact": "lens cap left on, so his first poster used a horrendous sketch"
  },
  {
-  "q": "في إنيس لوبي، ما الجملة الشهيرة التي صرخت بها نيكو روبن بعد أن طلب منها لوفي أن تقول ما تريده؟",
+  "q": "كيف ودّع طاقم قبعة القش سفينتهم الأولى «غوينغ ميري» لما تحطمت؟",
+  "a": "أحرقوها في البحر",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Going_Merry",
+   "https://onepiece.fandom.com/wiki/Chapter_430"
+  ],
+  "fact": "Viking funeral: the broken Merry was set on fire"
+ },
+ {
+  "q": "في إنيس لوبي، قال لوفي لروبن: قولي ما تريدينه حقاً. فبماذا صرخت؟",
   "a": "أريد أن أعيش!",
   "src": [
    "https://onepiece.fandom.com/wiki/Chapter_398",
    "https://onepiece.fandom.com/wiki/Nico_Robin/History"
   ],
-  "fact": "After the flag was burned, Luffy pushed Robin to say what she wants and she cried out that she wants to live and go to sea with them."
+  "fact": "I want to live! Take me out to the sea with you!"
  },
  {
-  "q": "في إنيس لوبي، ما الذي أمر لوفي القناص «سوغيكينغ» بأن يحرقه أمام أعين CP9 ليُظهر استعداده لفعل أي شيء من أجل روبن؟",
-  "a": "علم الحكومة العالمية",
+  "q": "كيف أعلن لوفي الحرب على الحكومة العالمية في إنيس لوبي؟",
+  "a": "أحرق علمها",
   "src": [
    "https://onepiece.fandom.com/wiki/Enies_Lobby_Arc",
    "https://onepiece.fandom.com/wiki/Chapter_398"
   ],
-  "fact": "Luffy directs Sogeking (Usopp) to shoot the World Government flag; it burns, a declaration of war on the World Government."
+  "fact": "Luffy ordered the sniper to shoot down the World Government flag"
  },
  {
-  "q": "كيف ودّع طاقم قبعة القش سفينتهم الأولى غوينغ ميري بعد أن تحطّمت؟",
-  "a": "أحرقوها في البحر في جنازة فايكنغ",
+  "q": "في كوكوياشي، طلبت نامي المساعدة وهي تبكي. ماذا فعل لوفي قبل أن يذهب للقتال؟",
+  "a": "ألبسها قبعته",
   "src": [
-   "https://onepiece.fandom.com/wiki/Going_Merry",
-   "https://onepiece.fandom.com/wiki/Chapter_430"
+   "https://onepiece.fandom.com/wiki/Nami/History",
+   "https://onepiece.fandom.com/wiki/Chapter_81"
   ],
-  "fact": "Luffy set the broken Merry on fire with a torch, giving her a Viking funeral while the crew watched; they heard Merry's spirit thank them."
+  "fact": "he silently put his straw hat on her head"
  },
  {
-  "q": "ما اسم العائلة الملكية التي وُلد فيها سانجي قبل أن يصبح طباخاً في الباراتي؟",
-  "a": "فينسموك (Vinsmoke)",
+  "q": "ما الحقيقة التي صرخ بها اللحية البيضاء قبل موته فسمعها العالم كله؟",
+  "a": "الون بيس موجود",
   "src": [
-   "https://onepiece.fandom.com/wiki/Vinsmoke_Family"
+   "https://onepiece.fandom.com/wiki/Edward_Newgate/History",
+   "https://onepiece.fandom.com/wiki/Chapter_576"
   ],
-  "fact": "Sanji is the third son of the Vinsmoke family, rulers of the Germa Kingdom."
+  "fact": "with his last breath he shouted that the One Piece is real"
  },
  {
-  "q": "مَن من طاقم قبعة القش ظهر على أول ملصق مكافأة له رسم سيئ بدلاً من صورته؟",
-  "a": "سانجي",
+  "q": "في بداية استخدامه للغير الثالث، ماذا كان يحدث لجسم لوفي بعد انتهاء الضربة؟",
+  "a": "يصغر كالأطفال",
   "src": [
-   "https://onepiece.fandom.com/wiki/Sanji/History"
+   "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_3_Techniques"
   ],
-  "fact": "The Marines had no photo of Sanji (lens cap left on), so his first poster used a horrendous sketch."
+  "fact": "deactivating Gear 3 shrank Luffy for a while"
  },
  {
-  "q": "من كان زميل شانكس في التدريب على سفينة روجر وهما صغيران؟",
-  "a": "باغي المهرّج",
+  "q": "في عالم ون بيس، ماذا يحدث لمن يأكل فاكهة شيطان ثانية؟",
+  "a": "ينفجر جسمه",
   "src": [
-   "https://onepiece.fandom.com/wiki/Buggy/History"
+   "https://onepiece.fandom.com/wiki/Devil_Fruit"
   ],
-  "fact": "Buggy was an apprentice on the Roger Pirates alongside Shanks."
+  "fact": "instant death, reportedly by a full-body explosion"
  },
  {
-  "q": "في قرية كوكوياشي، عندما طلبت نامي المساعدة من لوفي وهي تبكي، ماذا فعل لوفي؟",
-  "a": "وضع قبعته القش على رأسها",
+  "q": "كم كانت أول مكافأة وضعتها الحكومة على رأس تشوبر، لأنهم ظنوه حيوان الطاقم الأليف؟",
+  "a": "50 بيلي",
   "src": [
-   "https://onepiece.fandom.com/wiki/Chapter_81",
-   "https://onepiece.fandom.com/wiki/Nami/History"
+   "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper"
   ],
-  "fact": "After Nami stabs her Arlong tattoo and asks Luffy for help, he stops her arm and silently puts his straw hat on her head, then goes to Arlong Park."
+  "fact": "first bounty of 50 after Enies Lobby, mistaken for the pet"
  },
  {
-  "q": "حين انهزم زورو أمام ميهوك في الباراتي، استدار وفتح ذراعيه ليتلقى الضربة الأخيرة من الأمام. ما السبب الذي قاله؟",
-  "a": "أن الجرح في الظهر عار على السياف",
+  "q": "عادة مضحكة تحدث لإيس وهو يأكل فيظن الناس أنه مات. ما هي؟",
+  "a": "ينام فجأة",
   "src": [
-   "https://onepiece.fandom.com/wiki/Roronoa_Zoro/History",
-   "https://onepiece.fandom.com/wiki/Chapter_51"
+   "https://onepiece.fandom.com/wiki/Portgas_D._Ace"
   ],
-  "fact": "Zoro turned to face Mihawk, saying a scar on the back of a swordsman is shameful."
+  "fact": "narcolepsy: randomly falls asleep while eating"
  },
  {
-  "q": "ماذا أحضر تشوبر الصغير للدكتور هيرولوك وهو يظنه دواءً، لأن رمز الجمجمة كان مرسوماً بجانبه في الكتاب؟",
+  "q": "جمالها سلاح! إلى ماذا يتحول من يُعجب ببوا هانكوك؟",
+  "a": "حجر",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Boa_Hancock"
+  ],
+  "fact": "Mero Mero no Mi turns people into stone"
+ },
+ {
+  "q": "ميهوك أعظم سياف في العالم، لكنه هزم زورو أول مرة بسلاح مضحك. ما هو؟",
+  "a": "سكين صغيرة",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Dracule_Mihawk"
+  ],
+  "fact": "used only his cross-shaped knife that he wears as a pendant"
+ },
+ {
+  "q": "هزم كروكودايل لوفي مرتين، حتى اكتشف لوفي نقطة ضعفه البسيطة. ما هي؟",
+  "a": "الماء",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Crocodile"
+  ],
+  "fact": "if moisture contacts his body it reverts to solid form"
+ },
+ {
+  "q": "ما الذي يخفيه كاتاكوري عن الجميع خلف وشاحه؟",
+  "a": "فمه المخيف",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Charlotte_Katakuri"
+  ],
+  "fact": "scarf covers his mouth with pelican eel-like teeth"
+ },
+ {
+  "q": "لا يحتاج غارب إلى مدفع! ماذا يرمي بيده المجردة أسرع من المدافع؟",
+  "a": "قذائف المدافع",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Monkey_D._Garp"
+  ],
+  "fact": "throws cannonballs with bare hands faster than a cannon"
+ },
+ {
+  "q": "مغنية يعشقها العالم كله، واكتشف الجمهور أن من ربّاها قرصان مشهور جداً. من هو؟",
+  "a": "شانكس",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Uta"
+  ],
+  "fact": "adopted daughter of Red-Haired Shanks"
+ },
+ {
+  "q": "ماذا يسرق جيكو موريا من الناس ليصنع به جيشاً من الزومبي؟",
+  "a": "ظلالهم",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Gecko_Moria"
+  ],
+  "fact": "steals their shadows to animate zombies"
+ },
+ {
+  "q": "ما الوسيلة الغريبة التي يعبر بها أوكيجي البحر؟",
+  "a": "دراجة هوائية",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Kuzan"
+  ],
+  "fact": "traverses the Grand Line on a bicycle over ice"
+ },
+ {
+  "q": "مقاتل مخيف من CP9، أكل فاكهة شيطان فضحك عليه أصحابه من شكل الحيوان الذي صاره. أي حيوان؟",
+  "a": "زرافة",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Kaku"
+  ],
+  "fact": "Ox-Ox Fruit Giraffe model; Jabra laughed at him"
+ },
+ {
+  "q": "ملّاح قراصنة القلب، إذا استغرب أحد أنه دب يتكلم حزن واعتذر! ما اسمه؟",
+  "a": "بيبو",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Bepo"
+  ],
+  "fact": "gets depressed and apologizes whenever people point out he is a talking bear"
+ },
+ {
+  "q": "الهواتف في عالم ون بيس ليست أجهزة، بل حيوانات حية! أي حيوان؟",
+  "a": "حلزون",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Den_Den_Mushi"
+  ],
+  "fact": "telepathic snails used for communication"
+ },
+ {
+  "q": "رأس سفينة «ثاوزند ساني» ظنه كثيرون زهرة شمس، لكنه في الحقيقة رأس حيوان. ما هو؟",
+  "a": "أسد",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Thousand_Sunny"
+  ],
+  "fact": "the figurehead is a lion, mistaken for a sunflower"
+ },
+ {
+  "q": "حوت ضخم انتظر عودة طاقم صديقه بروك نحو 50 سنة عند مدخل الغراند لاين. ما اسمه؟",
+  "a": "لابون",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Laboon"
+  ],
+  "fact": "Laboon met the Rumbar Pirates 50 years ago"
+ },
+ {
+  "q": "لبس أوسوب قناعاً وعباءة وادّعى أنه بطل آخر جاء للمساعدة. ما الاسم الذي أعطاه لنفسه؟",
+  "a": "سوغيكينغ",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Usopp"
+  ],
+  "fact": "called this superhero persona Sogeking"
+ },
+ {
+  "q": "تحمّل زورو كل آلام لوفي في ثريلر بارك، ولما وجده سانجي غارقاً في دمه سأله: ماذا حدث؟ بماذا رد؟",
+  "a": "لم يحدث شيء",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Chapter_485",
+   "https://onepiece.fandom.com/wiki/Thriller_Bark_Arc"
+  ],
+  "fact": "Zoro states that nothing happened"
+ },
+ {
+  "q": "تشوبر الصغير رأى رمز الجمجمة في كتاب الطب فظنه رمز القراصنة الشجعان! ماذا أطعم الدكتور هيرولوك؟",
   "a": "فطراً ساماً",
   "src": [
    "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper/History"
   ],
-  "fact": "Chopper brought the Amiudake mushroom, marked with skull and crossbones, not knowing it was poisonous; Hiriluk ate it anyway."
+  "fact": "brought Amiudake mushroom marked with skull and crossbones"
  },
  {
-  "q": "ما آخر جملة صرخ بها اللحية البيضاء قبل موته في حرب مارينفورد وسمعها العالم كله؟",
-  "a": "الون بيس موجود حقاً! (The One Piece is real)",
+  "q": "بروك هيكل عظمي بلا جلد، فلماذا بقي شعره الكثيف في رأسه؟",
+  "a": "جذوره قوية",
   "src": [
-   "https://onepiece.fandom.com/wiki/Episode_485",
-   "https://onepiece.fandom.com/wiki/Chapter_576"
+   "https://onepiece.fandom.com/wiki/Brook"
   ],
-  "fact": "With his last breath Whitebeard shouted that the One Piece is real; it was broadcast worldwide via Visual Den Den Mushi."
+  "fact": "he says it is because his hair has very strong roots"
  },
  {
-  "q": "قبل فراق السنتين، ماذا كان يحدث لجسم لوفي بعد أن ينتهي من استخدام الغير الثالث (Gear Third)؟",
-  "a": "ينكمش ويصبح صغيراً كالطفل",
+  "q": "ترافلغار لو لا يخاف من اليونكو، لكنه يكره طعاماً عادياً جداً يأكله الناس كل يوم. ما هو؟",
+  "a": "الخبز",
   "src": [
-   "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_3_Techniques"
+   "https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law/Misc."
   ],
-  "fact": "Before the timeskip, deactivating Gear 3 shrank Luffy to a chibi form for a while."
+  "fact": "least favourite foods are bread and umeboshi"
+ },
+ {
+  "q": "عائلة بيغ مام أكبر من بعض القرى! كم ولداً وبنتاً أنجبت؟",
+  "a": "85",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Charlotte_Linlin/Personality_and_Relationships"
+  ],
+  "fact": "46 sons and 39 daughters: 85 children"
+ },
+ {
+  "q": "ابن كايدو الذي أنكر أباه، وسمّى نفسه على اسم بطل من وانو. ما الاسم الذي اختاره لنفسه؟",
+  "a": "كوزكي أودن",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Yamato"
+  ],
+  "fact": "alias Kouzuki Oden"
+ },
+ {
+  "q": "لقّبته الحكومة «أسوأ مجرم في العالم»، ولم يعرف ابنه من هو حتى أخبره جده! من هو؟",
+  "a": "دراغون",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Monkey_D._Dragon"
+  ],
+  "fact": "labeled the World's Worst Criminal"
+ },
+ {
+  "q": "كان نائب ملك القراصنة، ثم عمل بهدوء في سابودي في مهنة عادية. ماذا كان يعمل؟",
+  "a": "يغلّف السفن",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Silvers_Rayleigh"
+  ],
+  "fact": "coating mechanic at the Sabaody Archipelago"
+ },
+ {
+  "q": "قبل أن نعرف أنها أميرة، ظهرت كصائدة جوائز باسم سري هو يوم من أيام الأسبوع. ما هو؟",
+  "a": "ميس ونزداي (الأربعاء)",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Nefertari_Vivi"
+  ],
+  "fact": "Baroque Works codename Miss Wednesday"
+ },
+ {
+  "q": "بعد أن هزمه لوفي في سكاي بيا، ركب إينيل سفينته الطائرة وسافر إلى مكان بعيد جداً. أين؟",
+  "a": "القمر",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Enel"
+  ],
+  "fact": "left the planet to become the moon's new ruler"
+ },
+ {
+  "q": "لا تحرقه نيرانه الزرقاء، بل تشفيه! إلى أي مخلوق أسطوري يتحول؟",
+  "a": "العنقاء",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Polo_Marco",
+   "https://onepiece.fandom.com/wiki/Tori_Tori_no_Mi,_Model:_Phoenix"
+  ],
+  "fact": "eats the Phoenix model fruit"
+ },
+ {
+  "q": "قبل أن يصير بطلاً في البحرية، كان يمسح سطح سفينة قرصانة تصرخ في وجهه. من هي؟",
+  "a": "ألفيدا",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Koby"
+  ],
+  "fact": "chore boy of the Alvida Pirates"
+ },
+ {
+  "q": "«متى يموت الإنسان؟» ليس عندما تصيبه رصاصة ولا مرض. فمتى يموت حسب هذا الطبيب؟",
+  "a": "عندما يُنسى",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Hiriluk"
+  ],
+  "fact": "his famous speech: a person dies when they are forgotten"
+ },
+ {
+  "q": "جندية سابقة في البحرية ربّت نامي ونوجيكو، وأرعبت آرلونغ بوضع البندقية في فمه. من هي؟",
+  "a": "بيلمير",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Bell-mère"
+  ],
+  "fact": "adoptive mother; former Marine; put the gun barrel in Arlong's mouth"
+ },
+ {
+  "q": "ماجلان أخطر رجل في سجن إمبل داون، لكنه يقضي نحو عشر ساعات يومياً في مكان مضحك. أين؟",
+  "a": "الحمام",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Magellan"
+  ],
+  "fact": "ten hours each day in the bathroom"
+ },
+ {
+  "q": "يضع على رأسك ورقة شجر أو حجراً فتتحول إلى شيء تلبسه! ماذا تصنع فاكهته؟",
+  "a": "ملابس",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Kin'emon"
+  ],
+  "fact": "Fuku Fuku no Mi transforms small objects on the head into clothes"
+ },
+ {
+  "q": "فيغابانك مشغول جداً، فصنع نسخاً من نفسه لتعمل بدلاً منه. كم نسخة صنع؟",
+  "a": "ست",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Vegapunk"
+  ],
+  "fact": "created six satellites, each embodying an aspect of his personality"
+ },
+ {
+  "q": "عمرها فوق 130 سنة، وتسألك دائماً: «هل تريد أن تعرف سر شبابي؟» من هي؟",
+  "a": "الدكتورة كوريها",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Kureha"
+  ],
+  "fact": "begins conversations by asking if they want the secret of her youth; aged 139"
+ },
+ {
+  "q": "قبل أن يصير قرصاناً، كان دوفلامينغو طفلاً مدللاً في طبقة يكرهها الناس. ما هي؟",
+  "a": "التنانين السماوية",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Donquixote_Doflamingo"
+  ],
+  "fact": "former World Noble (Celestial Dragon)"
+ },
+ {
+  "q": "قبل أن يطيّر خصمه إلى جزيرة بعيدة، يسأله كوما سؤالاً هادئاً. عن أي شيء يسأله؟",
+  "a": "أين تريد السفر؟",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Bartholomew_Kuma"
+  ],
+  "fact": "If you were to go on a vacation, where would you like to go?"
+ },
+ {
+  "q": "عاش كوراسون سنوات مع قراصنة دوفلامينغو وهو يمثّل عليهم. ماذا ادّعى أنه لا يستطيع؟",
+  "a": "الكلام",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Donquixote_Rosinante"
+  ],
+  "fact": "feigned muteness while undercover"
+ },
+ {
+  "q": "قرصانة لا تتوقف عن أكل البيتزا، وبلمسة منها يصير الرجل طفلاً أو عجوزاً. من هي؟",
+  "a": "جولري بوني",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Jewelry_Bonney"
+  ],
+  "fact": "Toshi Toshi no Mi manipulates age; usually eating pizza"
+ },
+ {
+  "q": "في ووتر سفن لم يكن لوتشي يتكلم بنفسه. من كان «يتكلم» بدلاً منه؟",
+  "a": "حمامته",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Hattori"
+  ],
+  "fact": "the pigeon Hattori was his ventriloquist dummy"
+ },
+ {
+  "q": "أشباح بيرونا تجعل أي شخص متشائماً ومحطماً، إلا واحداً لأنه متشائم أصلاً! من هو؟",
+  "a": "أوسوب",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Perona"
+  ],
+  "fact": "her Negative Hollows proved useless on Usopp due to his negativity"
+ },
+ {
+  "q": "عالم غازات مجنون يغار من فيغابانك، ودمّر جزيرة بانك هازارد بانفجاره. من هو؟",
+  "a": "سيزر كلاون",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Caesar_Clown"
+  ],
+  "fact": "grudge against Vegapunk; devastated Punk Hazard with a toxic gas explosion"
+ },
+ {
+  "q": "انصدم زورو أول مرة رأى تاشيغي، لأنها تشبه صديقة طفولته الراحلة. ما اسم الصديقة؟",
+  "a": "كوينا",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Tashigi"
+  ],
+  "fact": "looks remarkably similar to the late Kuina"
+ },
+ {
+  "q": "ما الذي تخفيه بودينغ تحت غرتها؟",
+  "a": "عيناً ثالثة",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Charlotte_Pudding"
+  ],
+  "fact": "third eye on her forehead covered by her bangs"
+ },
+ {
+  "q": "منوّم مغناطيسي خطير، لكنه يرتكب غلطة محرجة كل مرة. ماذا يحدث له؟",
+  "a": "ينوّم نفسه",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Jango"
+  ],
+  "fact": "frequent episodes of self-hypnosis"
+ },
+ {
+  "q": "شائعة مرعبة عن تيتش منذ شبابه: شيء يفعله كل إنسان يومياً ولم يفعله هو قط. ما هو؟",
+  "a": "النوم",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Marshall_D._Teach"
+  ],
+  "fact": "Buggy said he heard Teach has never slept once in his life"
+ },
+ {
+  "q": "يخفي كينغ شكله لأنه من عرق شبه منقرض كان يعيش فوق الريد لاين ويصنع النار. ما اسم عرقه؟",
+  "a": "اللوناريون",
+  "src": [
+   "https://onepiece.fandom.com/wiki/King"
+  ],
+  "fact": "member of the near-extinct lunarian race"
+ },
+ {
+  "q": "إلى أي ديناصور طويل الرقبة يتحول كوين؟",
+  "a": "براكيوصور",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Queen"
+  ],
+  "fact": "Dragon-Dragon Fruit, Model: Brachiosaurus"
+ },
+ {
+  "q": "حيوان غريب يمشي مع سينغوكو دائماً، حتى وهو في مكتبه الرسمي. ما هو؟",
+  "a": "ماعز",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Sengoku"
+  ],
+  "fact": "usually seen alongside his pet goat"
+ },
+ {
+  "q": "من الذي أفقد الأدميرال فوجيتورا بصره؟",
+  "a": "هو نفسه",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Issho"
+  ],
+  "fact": "self-inflicted due to his decision to blind himself"
+ },
+ {
+  "q": "بارتولوميو يعشق لوفي لدرجة الجنون. ماذا سمّى سفينته؟",
+  "a": "غوينغ لوفي سينباي",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Going_Luffy-senpai"
+  ],
+  "fact": "the Barto Club's ship"
+ },
+ {
+  "q": "بأي وجه تنكّر بون كلاي ليفتح بوابة العدالة ويهرب لوفي من السجن؟",
+  "a": "وجه ماجلان",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Bentham"
+  ],
+  "fact": "disguised as Magellan when he let his fellow prisoners escape"
+ },
+ {
+  "q": "امرأة هادئة الابتسامة، نصفها طائر، وكانت جاسوسة لدوفلامينغو في بانك هازارد. من هي؟",
+  "a": "مونيه",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Monet"
+  ],
+  "fact": "harpy; Yuki Yuki no Mi; Donquixote officer"
+ },
+ {
+  "q": "حرّرها فيشر تايغر من العبودية وهي طفلة، ثم صارت تعلّم كاراتيه البرمائيين. من هي؟",
+  "a": "كوالا",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Koala"
+  ],
+  "fact": "freed during Fisher Tiger's rampage; Fish-Man Karate assistant instructor"
+ },
+ {
+  "q": "الابنة الوحيدة في عائلة فينسموك، ولقبها «السم الوردي». من هي؟",
+  "a": "ريجو",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Vinsmoke_Reiju"
+  ],
+  "fact": "eldest child and only daughter; Poison Pink"
+ },
+ {
+  "q": "قرصان ضخم يلبس ملابس الرضّع ويتحمل ضحك الناس عليه. لماذا يلبسها؟",
+  "a": "لتبتسم زوجته",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Senor_Pink"
+  ],
+  "fact": "dressed as an infant because it made his comatose wife smile"
+ },
+ {
+  "q": "تنطح خصومها برأسها، وتغضب بجنون إذا لمس أحد أخاها الصغير «بيج ون». من هي؟",
+  "a": "أولتي",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Ulti"
+  ],
+  "fact": "Pachycephalosaurus; elder sister of Page One"
+ },
+ {
+  "q": "اليد اليمنى لشانكس، وهو الذي أخذ ذراع يوستاس كيد. من هو؟",
+  "a": "بين بيكمان",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Benn_Beckman"
+  ],
+  "fact": "took the arm clean off Eustass Kid"
+ },
+ {
+  "q": "أمير وسيم مغرور، تخرج منه شخصية ثانية مرعبة تقطع كل من حولها إذا نام. ما اسم تلك الشخصية؟",
+  "a": "هاكوبا",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Cavendish"
+  ],
+  "fact": "alias Hakuba"
+ },
+ {
+  "q": "بطل لم يُهزم في الكولوسيوم، ثم نسيه كل الناس حتى ابنته. إلى ماذا تحوّل؟",
+  "a": "لعبة",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Kyros"
+  ],
+  "fact": "turned into a toy, causing everyone to forget his existence"
+ },
+ {
+  "q": "لُقّب «إله السيف» لأنه قتل تنيناً، وأخذ زورو سيفه «شوسوي» من جثته. من هو؟",
+  "a": "ريوما",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Shimotsuki_Ryuma"
+  ],
+  "fact": "Sword God; feat of slaying a dragon; ancestor of Zoro"
+ },
+ {
+  "q": "يحكى أن فيشر تايغر تسلّق جداراً هائلاً بيديه العاريتين ليصل إلى أسياد العبيد. ما هو؟",
+  "a": "الريد لاين",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Fisher_Tiger"
+  ],
+  "fact": "climbed the Red Line with his bare hands to Mary Geoise"
+ },
+ {
+  "q": "مصارعة في دريس روزا لقبها «المرأة التي لا تُهزم»، وهي في الحقيقة أميرة. من هي؟",
+  "a": "ريبيكا",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Rebecca"
+  ],
+  "fact": "The Undefeated Woman; daughter of Kyros"
+ },
+ {
+  "q": "حمل القنبلة وطار بها إلى السماء لينقذ مدينته، فظن الجميع أنه مات. من هو؟",
+  "a": "بيل",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Pell"
+  ],
+  "fact": "Pell the Falcon saved Alubarna from the time bomb"
+ },
+ {
+  "q": "دفع 50 سنة من عمره لبيغ مام، ثم ضحى بما بقي ليهرب أصحابه. من هو؟",
+  "a": "بيدرو",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Pedro"
+  ],
+  "fact": "50 years of his lifespan were taken; sacrificed himself at Whole Cake Island"
+ },
+ {
+  "q": "أدميرال قديم درّب أشهر أبطال البحرية، ولقبه «الذراع السوداء»، ثم انقلب عليهم. من هو؟",
+  "a": "زيفير (زد)",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Z"
+  ],
+  "fact": "Black Arm Zephyr, former Marine Admiral, leader of the Neo Marines"
+ },
+ {
+  "q": "قط ضخم يخالف كل القطط: يحب الاستحمام، ويعشق أكلة إيطالية. ما هي؟",
+  "a": "لازانيا",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Nekomamushi"
+  ],
+  "fact": "loves taking baths and eating lasagna"
+ },
+ {
+  "q": "مستكشف قال إنه وجد مدينة من ذهب، فلم يصدقه أحد وأُعدم، وصار اسمه مثلاً للكذب عند الأطفال. من هو؟",
+  "a": "نولاند",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Mont_Blanc_Noland"
+  ],
+  "fact": "Liar Noland, found the City of Gold on Jaya, executed"
+ },
+ {
+  "q": "رئيس أكبر جريدة في العالم، وهو أصلاً طائر يحب الأخبار الكبيرة! من هو؟",
+  "a": "مورغانس",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Morgans"
+  ],
+  "fact": "World Economy News Paper President"
+ },
+ {
+  "q": "خادمة ومقاتلة، لا تقدر أن ترفض أي طلب لأنها تفرح إذا شعرت أن أحداً يحتاجها. من هي؟",
+  "a": "بيبي 5",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Baby_5"
+  ],
+  "fact": "unable to turn down any favors; delighted at being needed"
+ },
+ {
+  "q": "يعدّل كابتن كورو نظارته براحة يده بدل أصابعه. لماذا؟",
+  "a": "حتى لا تجرحه مخالبه",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Kuro"
+  ],
+  "fact": "pushes them up with his palms so he does not scratch his face with his claws"
+ },
+ {
+  "q": "كان أودا سيسمّي أحد أفراد طاقم لوفي «ناروتو»، لكنه غيّره بسبب المانجا الشهيرة! من هو؟",
+  "a": "سانجي",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Sanji/Misc."
+  ],
+  "fact": "Green Databook: Sanji's original name was going to be Naruto"
+ },
+ {
+  "q": "شخصية غريبة يخبئها أودا في خلفيات الفصول ليبحث عنها القراء، ورأسها رأس حيوان. ما اسمها؟",
+  "a": "باندامان",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Pandaman"
+  ],
+  "fact": "cameo appearances in many manga chapters"
+ },
+ {
+  "q": "سفينة ملك القراصنة وسفينة ساني مصنوعتان من خشب الشجرة النادرة نفسها. ما اسم الشجرة؟",
+  "a": "شجرة آدم",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Treasure_Tree_Adam"
+  ],
+  "fact": "Sunny and the Oro Jackson use Adam wood"
+ },
+ {
+  "q": "من الطبيب الذي أبقى روجر حياً رغم مرضه حتى أكمل رحلته الأخيرة؟",
+  "a": "كروكوس",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Crocus",
+   "https://onepiece.fandom.com/wiki/Gol_D._Roger"
+  ],
+  "fact": "Roger recruited Crocus as his doctor to keep him alive until the final journey"
+ },
+ {
+  "q": "جزيرة «زو» لا تثبت في مكان لأنها فوق ظهر حيوان يمشي منذ مئات السنين. أي حيوان؟",
+  "a": "فيل",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Zunesha"
+  ],
+  "fact": "gigantic elephant that carries Zou on its back"
+ },
+ {
+  "q": "وصل روجر إلى آخر جزيرة في العالم ووجد الكنز الأسطوري. ماذا كانت ردة فعله؟",
+  "a": "انفجر ضاحكاً",
+  "src": [
+   "https://onepiece.fandom.com/wiki/Chapter_967"
+  ],
+  "fact": "the treasure caused him to laugh, so he named the island Laugh Tale"
  }
 ]

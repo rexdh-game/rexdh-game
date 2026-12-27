@@ -1,31 +1,5 @@
 [
  {
-  "q": "ماذا يفعل جيف القرش (Jeff the Land Shark) بالأبطال القريبين منه عندما يستخدم قدرته الخارقة It's Jeff!؟",
-  "a": "يبتلعهم ثم يبصقهم",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark",
-   "https://www.marvelrivals.com/heroes/0qmdlat6ntsoy/index.html"
-  ],
-  "fact": "Fandom: his Ultimate It's Jeff! swallows enemies and allies, then spits them out after a few seconds."
- },
- {
-  "q": "ما الذي يشحنه غامبيت (Gambit) بالطاقة ثم يرميه في المعركة، ليفجّر الأعداء أو ليعالج زملاءه؟",
-  "a": "أوراق اللعب",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Gambit",
-   "https://marvelrivals.fandom.com/wiki/Season_5:_Love_is_a_Battlefield"
-  ],
-  "fact": "Fandom/official description: his charged playing cards explode on foes or heal allies; added in Season 5.0 (Nov 14, 2025)."
- },
- {
-  "q": "كيف حصل الأربعة المذهلون (Fantastic Four) على قواهم في القصص المصورة؟",
-  "a": "تعرّضوا لأشعة كونية أثناء رحلة إلى الفضاء",
-  "src": [
-   "https://en.wikipedia.org/wiki/Fantastic_Four"
-  ],
-  "fact": "Wikipedia: the four gained superpowers after exposure to cosmic rays during a scientific mission to outer space."
- },
- {
   "q": "ما العبارة الشهيرة التي يصرخ بها ذا ثينغ (The Thing) قبل القتال، والتي صارت أيضاً اسم قدرته الخارقة (Ultimate) في اللعبة؟",
   "a": "It's Clobberin' Time!",
   "src": [
@@ -35,45 +9,12 @@
   "fact": "Wikipedia: battle cry \"It's clobberin' time!\"; Fandom: his Ultimate is named Clobberin' Time."
  },
  {
-  "q": "عندما يفعّل هالك (Hero Hulk) قدرته الخارقة يتحوّل إلى شكل أضخم وأشرس، ما اسم هذا الشكل في اللعبة؟",
-  "a": "مونستر هالك (Monster Hulk)",
-  "src": [
-   "https://www.marvelrivals.com/20241123/41360_1195678.html"
-  ],
-  "fact": "Official Hulk page: he can become a wise and strong Hero Hulk or a fierce and destructive Monster Hulk."
- },
- {
-  "q": "ماذا يفعل لوكي عندما يستخدم قدرته الخارقة God of Mischief في اللعبة؟",
-  "a": "يتحوّل إلى بطل آخر (حليف أو عدو) ويستخدم قدراته",
-  "src": [
-   "https://www.marvelrivals.com/20241123/41360_1195662.html"
-  ],
-  "fact": "Official: God of Mischief shapeshifts Loki into a targeted ally or enemy hero and lets him use their abilities."
- },
- {
-  "q": "البطلة فينيكس (Phoenix) في اللعبة هي في الأصل أي عضوة من فريق إكس مين الأصلي؟",
-  "a": "جين غراي (Jean Grey)",
-  "src": [
-   "https://www.marvelrivals.com/20250710/41360_1246363.html",
-   "https://marvelrivals.fandom.com/wiki/Phoenix"
-  ],
-  "fact": "Official Phoenix page: Jean Grey, an original X-Man who became host of the Phoenix Force."
- },
- {
   "q": "ما اللقب الذي يُعرف به بليد (Blade)، نصف الإنسان ونصف مصاص الدماء؟",
   "a": "Daywalker (السائر في النهار)",
   "src": [
    "https://en.wikipedia.org/wiki/Blade_(character)"
   ],
   "fact": "Wikipedia: unaffected by sunlight, earning him the title \"The Daywalker\"."
- },
- {
-  "q": "ما مهنة مات موردوك (ديرديفل) في حياته العادية؟",
-  "a": "محامٍ",
-  "src": [
-   "https://www.marvelrivals.com/heroes/0ecye05qgza4p/index.html"
-  ],
-  "fact": "Official Daredevil page: Matt Murdock fights for the innocent as a lawyer and as Daredevil, protector of Hell's Kitchen."
  },
  {
   "q": "ما اسم الدولة الأوروبية الخيالية التي يحكمها دكتور دوم؟",
@@ -90,23 +31,6 @@
    "https://en.wikipedia.org/wiki/Venom_(character)"
   ],
   "fact": "Wikipedia: DeFalco and Frenz established the symbiote was vulnerable to both fire and high sonic energy."
- },
- {
-  "q": "لماذا يرتدي ماغنيتو خوذته الشهيرة؟",
-  "a": "لتحميه من قوى التخاطر مثل قوى البروفيسور إكس",
-  "src": [
-   "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
-  ],
-  "fact": "Wikipedia: his helmet was specially built to prevent Charles Xavier or any other telepath from reading or controlling his thoughts."
- },
- {
-  "q": "قصة الموسم الخامس 'Love is a Battlefield' (نوفمبر 2025) تدور حول مغامرة كونية لأي ثنائي عاشق من أبطال مارفل؟",
-  "a": "غامبيت وروغ",
-  "src": [
-   "https://www.marvelrivals.com/20251114/41525_1270590.html",
-   "https://marvelrivals.fandom.com/wiki/Season_5:_Love_is_a_Battlefield"
-  ],
-  "fact": "Official S5 patch notes: Gambit and Rogue embark on a honeymoon in the Elders of the Universe's cosmic paradise; Fandom season text: they were ready to say \"I do\" on Krakoa but destiny intervened, so Gambit sets out on a cosmic heist for a ring."
  },
  {
   "q": "البطلة جوبيلي (Jubilee) التي انضمت في الموسم التاسع (يوليو 2026)، ما قدرتها الشهيرة في إكس مين؟",
@@ -127,15 +51,6 @@
   "fact": "Season 10 (Sept 11, 2026) introduced Gorr the God Butcher; Marvel.com: a god-killing enemy of Thor."
  },
  {
-  "q": "حسب نظام الرتب المعمول به حتى 2026، ما اسم أعلى رتبة في الوضع التنافسي (Competitive)، والمخصصة لأفضل 500 لاعب؟",
-  "a": "One Above All",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Competitive",
-   "https://www.marvelrivals.com/devdiaries/20250210/40954_1210988.html"
-  ],
-  "fact": "Fandom Competitive: One Above All is the highest rank; once in Eternity, the top 500 players by points rank up to One Above All."
- },
- {
   "q": "في القصص المصورة، تزوّجت ستورم (Storm) أي بطل موجود في مارفل رايفلز فأصبحت ملكة واكاندا؟",
   "a": "بلاك بانثر (Black Panther)",
   "src": [
@@ -150,14 +65,6 @@
    "https://en.wikipedia.org/wiki/Doctor_Strange"
   ],
   "fact": "Wikipedia: Strange was an arrogant neurosurgeon whose hands were damaged in a car accident."
- },
- {
-  "q": "ما اسم الفتاة الكونية التي تعلّق على المباريات في مارفل رايفلز؟",
-  "a": "غالاكتا (Galacta)",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Galacta"
-  ],
-  "fact": "Galacta, daughter of Galactus, is the game's main announcer."
  },
  {
   "q": "ما الذي ميّز ديدبول عن كل الأبطال قبله عندما انضم إلى مارفل رايفلز في الموسم السادس (يناير 2026)؟",
@@ -193,14 +100,6 @@
    "https://marvelrivals.fandom.com/wiki/Knull"
   ],
   "fact": "Fandom Season 3: Knull stirs within Klyntar's core; 'the dark symbiote god'."
- },
- {
-  "q": "في مارفل رايفلز، من هو الشخص الذي يحمل لقب آيرون فيست (Iron Fist)؟",
-  "a": "لين لي (Lin Lie)",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Iron_Fist"
-  ],
-  "fact": "Official Iron Fist page: Lin Lie is the hero behind the title, fused with the Chi of Shou-Lao."
  },
  {
   "q": "من المتحوّلة القادرة على تغيير شكلها، التي ربّت روغ (Rogue) كأمّ بالتبنّي وضمّتها إلى جماعة الأشرار قبل أن تنتقل روغ إلى إكس مين؟",
@@ -279,14 +178,6 @@
   "fact": "Rocket is named after and inspired by The Beatles' song \"Rocky Raccoon\" (White Album)."
  },
  {
-  "q": "في القصص المصورة، من الشخصية التي كانت مالكة جيف القرش (Jeff) بالتبنّي قبل أن تسلّمه إلى ديدبول؟",
-  "a": "غوينبول (Gwenpool)",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark"
-  ],
-  "fact": "Gwenpool was formerly the adoptive owner of Jeff; she handed him over to Deadpool."
- },
- {
   "q": "لوغان (Logan) ليس الاسم الذي وُلد به وولفرين. ما اسمه الحقيقي عند الولادة؟",
   "a": "جيمس هاوليت (James Howlett)",
   "src": [
@@ -338,15 +229,6 @@
    "https://en.wikipedia.org/wiki/Captain_America"
   ],
   "fact": "Wikipedia Namor: before his first battle with the Avengers he finds Inuit worshiping a figure frozen in ice and hurls the monolith into the ocean (Avengers #4, \"Captain America Joins... The Avengers!\")."
- },
- {
-  "q": "في قصة الموسم التاسع «The Mystery of Thebes» (يوليو 2026) أصبحت جوبيلي (Jubilee) واحدة من فرسان أبوكاليبس (Apocalypse) الأربعة. أي فارس صارت؟",
-  "a": "فارس المجاعة (Famine)",
-  "src": [
-   "https://www.marvelrivals.com/20260707/41360_1306826.html",
-   "https://marvelrivals.fandom.com/wiki/Jubilee"
-  ],
-  "fact": "Official Jubilee lore: she went to Thebes seeking Apocalypse's help and became his Horseman of Famine."
  },
  {
   "q": "وايت فوكس (White Fox) هي آخر أفراد أي سلالة من المخلوقات الأسطورية الكورية؟",
@@ -410,14 +292,6 @@
   "fact": "Co-created by Gerard Way, lead vocalist and co-founder of My Chemical Romance."
  },
  {
-  "q": "أي شرير من مارفل صنع جيف القرش (Jeff) في تجربة لإنتاج أسلحة بيولوجية؟",
-  "a": "مودوك (M.O.D.O.K.)",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark"
-  ],
-  "fact": "Jeff was the result of a bioengineering experiment by M.O.D.O.K. to create land sharks as biological weapons."
- },
- {
   "q": "سايلوك في مارفل رايفلز ليست بيتسي برادوك ولا كوانون، بل محاربة من اليابان القديمة. ما اسمها؟",
   "a": "ساي (Sai)",
   "src": [
@@ -432,14 +306,6 @@
    "https://marvelrivals.fandom.com/wiki/Daredevil"
   ],
   "fact": "His new powers derive from the Beast, a demonic entity that possessed him in Shadowland (2010)."
- },
- {
-  "q": "في سلسلة The Immortal Hulk، ما لون الباب الغامض الذي يعود منه هالك إلى الحياة كلما مات؟",
-  "a": "أخضر (The Green Door)",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Hulk"
-  ],
-  "fact": "The Green Door is a portal back to life for deceased gamma mutates; popularized by The Immortal Hulk."
  },
  {
   "q": "ماغنيتو معروف باسم إريك لينشر (Erik Lehnsherr)، لكن ما اسمه الحقيقي عند الولادة في القصص المصورة؟",
@@ -468,14 +334,6 @@
   "fact": "The original Human Torch was an android (Jim Hammond) created by Phineas Horton; debuted in Marvel Comics #1 (1939)."
  },
  {
-  "q": "أي بطل قابل للعب في مارفل رايفلز ظهر في القصص المصورة عام 1939، قبل كابتن أمريكا نفسه؟",
-  "a": "نامور (Namor)",
-  "src": [
-   "https://marvelrivals.fandom.com/wiki/Namor"
-  ],
-  "fact": "Namor debuted in 1939; oldest Marvel character by debut in the game (Captain America: 1941)."
- },
- {
   "q": "ما اسم النقابة الإجرامية التي ينتمي إليها كلٌّ من غامبيت وبلاك كات وروكيت راكون في مارفل رايفلز؟",
   "a": "نقابة اللصوص (Thieves Guild)",
   "src": [
@@ -484,5 +342,405 @@
    "https://marvelrivals.fandom.com/wiki/Rocket_Raccoon"
   ],
   "fact": "Affiliation fields of all three pages list the Thieves Guild."
+ },
+ {
+  "q": "كل الأبطال ينظرون إليك في شاشة الاختيار إلا ديرديفل، يعطيك أذنه! لماذا؟",
+  "a": "لأنه أعمى",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Daredevil"
+  ],
+  "fact": "The only hero who does not look at the player; he stays still or lends his ear."
+ },
+ {
+  "q": "عندما يغوص جيف القرش تحت الأرض يدندن أحياناً موسيقى فيلم رعب شهير. ما هو؟",
+  "a": "Jaws (الفك المفترس)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark"
+  ],
+  "fact": "While using Hide and Seek he sometimes sings the Jaws theme."
+ },
+ {
+  "q": "من أضخم شخصية قابلة للعب في مارفل رايفلز، أضخم حتى من هالك؟",
+  "a": "ديفل دايناصور (Devil Dinosaur)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Devil_Dinosaur"
+  ],
+  "fact": "Devil Dinosaur is the largest character in the game."
+ },
+ {
+  "q": "إذا هزم بانيشر ألترون يقول له «Hasta la vista, robot». هذه تقليد لأي فيلم؟",
+  "a": "Terminator 2",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Punisher"
+  ],
+  "fact": "Reference to Hasta la vista, baby from Terminator 2."
+ },
+ {
+  "q": "عند القتل بقدرته القصوى يقول ستار لورد «Another one bites the dust». أي فرقة غنّت هذه الأغنية؟",
+  "a": "كوين (Queen)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Star-Lord"
+  ],
+  "fact": "Reference to the Queen song."
+ },
+ {
+  "q": "في صورة إعلان الموسم السادس وقف ديدبول وقفة بطلة أنمي مشهورة. من هي؟",
+  "a": "سيلور مون (Sailor Moon)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Deadpool"
+  ],
+  "fact": "The Season 6 promo image shows Deadpool doing a Sailor Moon pose."
+ },
+ {
+  "q": "ماذا تفعل نُسخ لوكي الوهمية إذا رقص هو أمام الأعداء؟",
+  "a": "ترقص معه",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Loki"
+  ],
+  "fact": "When Loki emotes, all of his clones emote with him."
+ },
+ {
+  "q": "دقّق في وجه لونا سنو (Luna Snow). ما الشيء غير العادي في عينيها؟",
+  "a": "كل عين بلون",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Luna_Snow"
+  ],
+  "fact": "She has heterochromia: one brown eye and one blue."
+ },
+ {
+  "q": "غروت لا يقول إلا «أنا غروت»، لكن إيما فروست تسمع أفكاره. كيف وصفت كلامه؟",
+  "a": "مؤدب جداً",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Groot"
+  ],
+  "fact": "Emma Frost hears him by telepathy and notes that he is very polite."
+ },
+ {
+  "q": "عند تحريك السلحفاة العملاقة في كون لون، يقترح سبايدر مان إطعامها بيتزا. يقصد أي أبطال؟",
+  "a": "سلاحف النينجا",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Spider-Man"
+  ],
+  "fact": "A reference to the Teenage Mutant Ninja Turtles."
+ },
+ {
+  "q": "فينوم المرعب يقول عند القتل جملة من أغنية بوب شهيرة! من مغنيتها؟",
+  "a": "بريتني سبيرز (Britney Spears)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Venom"
+  ],
+  "fact": "One KO line references Oops!... I Did It Again."
+ },
+ {
+  "q": "سكويرل غيرل اعترفت أنها ما زالت معجبة ببطل عصبي من إكس مين. من هو؟",
+  "a": "وولفرين (Wolverine)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Squirrel_Girl"
+  ],
+  "fact": "She admits to still having a crush on Wolverine."
+ },
+ {
+  "q": "حركات آيرون فيست وثقته الزائدة في اللعبة مستوحاة من أي أسطورة حقيقية في فنون القتال؟",
+  "a": "بروس لي (Bruce Lee)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Iron_Fist"
+  ],
+  "fact": "His mannerisms are inspired by Bruce Lee."
+ },
+ {
+  "q": "إذا لبس ثور زي «Love and Thunder»، ماذا تسمع مع ضرباته؟",
+  "a": "عزف غيتار",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Thor"
+  ],
+  "fact": "A distinct guitar riff plays with certain abilities."
+ },
+ {
+  "q": "تحية ماغنيتو «Hello There» لها معنى عند محبي الأفلام. أي شخصية من Star Wars مشهورة بها؟",
+  "a": "أوبي وان كينوبي (Obi-Wan)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Magneto"
+  ],
+  "fact": "His voice actor James Arnold Taylor voices Obi-Wan Kenobi."
+ },
+ {
+  "q": "صوت نامور المهيب استلهمه ممثله من ملك في فيلم كرتون. من هو؟",
+  "a": "موفاسا (Mufasa)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Namor"
+  ],
+  "fact": "Voice actor Daniel Marin derives inspiration from Mufasa."
+ },
+ {
+  "q": "تقرأ إيما فروست في عقل وينتر سولجر: «شوق، صدأ، فرن». ما هذه الكلمات في الأفلام؟",
+  "a": "كلمات تفعيله كقاتل",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Winter_Soldier"
+  ],
+  "fact": "A nod to the trigger words from Captain America: Civil War."
+ },
+ {
+  "q": "تصميم بيني باركر وروبوتها SP//dr مستوحى من أي أنمي روبوتات شهير؟",
+  "a": "إيفانجيليون (Neon Genesis Evangelion)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Peni_Parker"
+  ],
+  "fact": "Peni and the SP//dr suit are inspired by Neon Genesis Evangelion."
+ },
+ {
+  "q": "قبل أن تصير فينيكس، ما أول اسم بطولي حملته جين غراي في القصص المصورة؟",
+  "a": "Marvel Girl",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Phoenix"
+  ],
+  "fact": "Her first appearance was as Marvel Girl in 1963."
+ },
+ {
+  "q": "في عرش نَل المظلم تتذكر روغ (Rogue) مرحلة محرجة من شبابها. أي ستايل كانت تتبعه؟",
+  "a": "القوطي (Goth)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Rogue"
+  ],
+  "fact": "In Throne of Knull she mentions her goth phase."
+ },
+ {
+  "q": "قوى جيف القرش جاءت من أشياء ثمينة أكلها في متحف الكوليكتور. ماذا أكل؟",
+  "a": "أحجار اللانهاية وتحفاً خارقة",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Jeff_the_Land_Shark"
+  ],
+  "fact": "He ate powerful artifacts, including all six Infinity Stones, from the Collector's gallery."
+ },
+ {
+  "q": "قبل نزول بلاك كات بأسبوع تغيّر ملصق «مطلوبة» الخاص بها في تايمز سكوير. ماذا ظهر عليه؟",
+  "a": "آثار مخالب",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Black_Cat"
+  ],
+  "fact": "Her wanted billboard appeared with claw marks as an easter egg."
+ },
+ {
+  "q": "إلسا بلودستون مشهورة بشعرها الأحمر. ما لونه الأصلي في أول قصة مصورة لها؟",
+  "a": "أشقر",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Elsa_Bloodstone"
+  ],
+  "fact": "Her original design was blonde; the red came with Nextwave (2006)."
+ },
+ {
+  "q": "مون نايت يطارد دراكولا في اللعبة بحجة مضحكة مأخوذة من ميم مشهور. ماذا يريد منه؟",
+  "a": "فلوس يدين له بها",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Moon_Knight"
+  ],
+  "fact": "His line about Dracula owing him money references a popular meme."
+ },
+ {
+  "q": "بعد هزيمة دراكولا، ماذا أخذ بليد منه وصار يقاتل به في اللعبة؟",
+  "a": "سيفه",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Blade"
+  ],
+  "fact": "Blade wields the Sword of Dracula following his defeat in Season 1."
+ },
+ {
+  "q": "في أفلام مارفل هيلا أخت ثور. لكن في القصص المصورة والأساطير، ابنة من هي؟",
+  "a": "لوكي (Loki)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Hela"
+  ],
+  "fact": "She is the daughter of Loki in the comics and Norse mythology."
+ },
+ {
+  "q": "عبارة سايلوك القصوى باليابانية معناها «ذوقوا رقصة ...». رقصة ماذا؟",
+  "a": "الفراشة",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Psylocke"
+  ],
+  "fact": "Cho no mai o kurae: devour the butterfly dance."
+ },
+ {
+  "q": "في التصاميم المبكرة كانت ملابس ستار لورد مستوحاة من مغنٍّ في أشهر فيديو كليب له. من هو؟",
+  "a": "مايكل جاكسون (Thriller)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Star-Lord"
+  ],
+  "fact": "Early concepts were based on Michael Jackson's outfit in Thriller."
+ },
+ {
+  "q": "يقول سبايدر مان إن حاسته ارتفعت إلى «1.21 غيغاواط». هذا الرقم تحية لأي فيلم؟",
+  "a": "Back to the Future",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Spider-Man"
+  ],
+  "fact": "The power needed by the DeLorean's flux capacitor in Back to the Future."
+ },
+ {
+  "q": "بانيشر رجل عادي بلا قوى، فكيف بقي شاباً يقاتل حتى سنة 2099؟",
+  "a": "أخذ مصلاً يطيل العمر",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Punisher"
+  ],
+  "fact": "He took a serum that extended his prime and lifespan."
+ },
+ {
+  "q": "في أوراق غامبيت كل ورقة عليها شخص من حياته. من يظهر معه على آس القلوب؟",
+  "a": "روغ (Rogue)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Gambit"
+  ],
+  "fact": "Ace of Hearts: him and Rogue."
+ },
+ {
+  "q": "من أول بطلة أعادوا تصميم قدراتها كلها من الصفر بعد شكاوى اللاعبين الكثيرة؟",
+  "a": "بلاك ويدو (Black Widow)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Black_Widow"
+  ],
+  "fact": "Completely reworked in Season 9, the first hero to receive a full gameplay overhaul."
+ },
+ {
+  "q": "ما الاسم القديم الذي كانت تُعرف به المرأة الخفية سو ستورم في أول سنوات الفريق؟",
+  "a": "الفتاة الخفية (Invisible Girl)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Invisible_Woman"
+  ],
+  "fact": "During her early years she was known as Invisible Girl."
+ },
+ {
+  "q": "في زي الراقصين لكلوك وداغر تسمع موسيقى تشايكوفسكي. من أي باليه هي؟",
+  "a": "بحيرة البجع",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Cloak_&_Dagger"
+  ],
+  "fact": "The Dance Partner costume features the Swan Theme from Swan Lake."
+ },
+ {
+  "q": "ملياردير وطيّار حقيقي اسمه هوارد هيوز ألهم ستان لي بشخصية بطل في اللعبة. من هو؟",
+  "a": "آيرون مان (Iron Man)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Iron_Man"
+  ],
+  "fact": "Stan Lee based Tony Stark's personality on Howard Hughes."
+ },
+ {
+  "q": "رقصة هوك آي في زي Binary Arrow اسمها رموز كمبيوتر «0X4152524F57». ما الكلمة المخفية فيها؟",
+  "a": "ARROW (سهم)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Hawkeye"
+  ],
+  "fact": "The hex code translates into ARROW."
+ },
+ {
+  "q": "بلاك بانثر عنده جملة واحدة بلغة أفريقية حقيقية معناها «مرحباً، كيف حالك؟». ما اللغة؟",
+  "a": "الخوسا (Xhosa)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Black_Panther"
+  ],
+  "fact": "\"Molo, unjani?\" is Xhosa for Hello, how are you?"
+ },
+ {
+  "q": "في أول ظهور لآدم وورلوك عام 1967 لم يكن له اسم. بماذا كانوا ينادونه؟",
+  "a": "Him (هو)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Adam_Warlock"
+  ],
+  "fact": "He first appeared as the nameless perfect being called Him."
+ },
+ {
+  "q": "ألترون المعروف بجسد الأدامانتيوم مصنوع في مارفل رايفلز من معدن آخر يقاوم السحر. ما هو؟",
+  "a": "الميستيريوم (Mysterium)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Ultron"
+  ],
+  "fact": "This Ultron's body is made of Mysterium, a metal with anti-magic properties."
+ },
+ {
+  "q": "ألوان زي ذا هود (The Hood) والنجمة على صدره مأخوذة من علم بلده الأصلي. ما هو؟",
+  "a": "بورتوريكو",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/The_Hood"
+  ],
+  "fact": "Colour scheme designed after the Puerto Rican flag."
+ },
+ {
+  "q": "شكل ذا هود الشيطاني المليء بالمسدسات يشبه شيطاناً من أنمي شهير. ما هو الأنمي؟",
+  "a": "تشينسو مان (Chainsaw Man)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/The_Hood"
+  ],
+  "fact": "Seemingly inspired by the Gun Devil from Chainsaw Man."
+ },
+ {
+  "q": "يذكر روكيت أن المنتقمين بنوا مقراً في مكان مرعب. داخل ماذا؟",
+  "a": "جثة كائن سماوي (Celestial)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Rocket_Raccoon"
+  ],
+  "fact": "The Avengers once built a headquarters inside a Celestial's corpse."
+ },
+ {
+  "q": "كيف حصلت غالاكتا، بنت غالاكتوس، على قصتها المصورة الخاصة أصلاً؟",
+  "a": "فازت بتصويت القرّاء",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Galacta"
+  ],
+  "fact": "She won a contest where fans voted for their favourite story."
+ },
+ {
+  "q": "شعار ستورم في اللعبة هو قطعة من زيها الأول عام 1975. ما هي؟",
+  "a": "تاج الرأس (Tiara)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Storm"
+  ],
+  "fact": "Her hero logo is the tiara from her original costume."
+ },
+ {
+  "q": "سمّى جاك كيربي بطلة من الأربعة المذهلين على اسم أقرب الناس إليه. من تكون بالنسبة له؟",
+  "a": "ابنته",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Invisible_Woman"
+  ],
+  "fact": "Jack Kirby named her after his daughter Susan."
+ },
+ {
+  "q": "قبل أن يصير بطلاً محبوباً، ماذا كان غروت في أول ظهور له عام 1960؟",
+  "a": "وحشاً فضائياً",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Groot"
+  ],
+  "fact": "The name and original design date back to a monster in Tales to Astonish #13."
+ },
+ {
+  "q": "عندما تعود جوبيلي للحياة تقول «An extra life? Sweet!»، وممثلتها تؤدي صوت أميرة من نينتندو. من هي؟",
+  "a": "بيتش (Peach)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Jubilee"
+  ],
+  "fact": "Courtney Lin has also been the official voice of Princess Peach since 2025."
+ },
+ {
+  "q": "أقراص ماجيك (Magik) لا تنقلها بين الأماكن فقط. ماذا تستطيع أن تفعل أيضاً بسبب عالم ليمبو؟",
+  "a": "السفر عبر الزمن",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Magik"
+  ],
+  "fact": "Her Stepping Discs also have time travelling capabilities."
+ },
+ {
+  "q": "من أين تأتي أشعة عيني سايكلوبس في مارفل رايفلز؟ من بُعد اسمه غريب. ما هو؟",
+  "a": "بُعد اللكمات (Punch Dimension)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Cyclops"
+  ],
+  "fact": "The source of his powers is the Punch Dimension, an infinite well of kinetic energy."
+ },
+ {
+  "q": "إيموجي مانتيس (Mantis) المسمى Goofy في اللعبة تقليد لميم وجه مصدوم مشهور. من صاحب الوجه؟",
+  "a": "بيكاتشو (Pikachu)",
+  "src": [
+   "https://marvelrivals.fandom.com/wiki/Mantis"
+  ],
+  "fact": "The Goofy emoji is a reference to the Surprised Pikachu meme"
  }
 ]

@@ -1,86 +1,723 @@
 [
  {
-  "q": "يختم ناروتو كلامه بـ«داتيبايو» (Dattebayo) دائماً. ممن ورث هذه العادة الكلامية؟",
-  "a": "من أمه كوشينا",
-  "src": [
-   "https://naruto.fandom.com/wiki/Catchphrases_and_Verbal_Tics",
-   "https://naruto.fandom.com/wiki/Kushina_Uzumaki"
-  ],
-  "fact": "Kushina's tic was 'dattebane'; Naruto inherited the habit, which she had hoped he would not."
- },
- {
-  "q": "على ماذا راهنت تسونادي إن استطاع ناروتو إتقان الراسينغان خلال أسبوع؟",
-  "a": "على عقدها الذي ورثته من الهوكاجي الأول",
+  "q": "من هذه التي سخر منها المقامرون بلقب «المغفّلة الأسطورية» لأنها تخسر كل رهان تقريباً؟",
+  "a": "تسونادي",
   "src": [
    "https://naruto.fandom.com/wiki/Tsunade"
   ],
-  "fact": "If Naruto mastered the Rasengan in a week she would give him the First Hokage's necklace; if not, she got his wallet."
+  "fact": "gamblers mockingly call her The Legendary Sucker"
  },
  {
-  "q": "من مؤلف سلسلة الكتب التي لا يتوقف كاكاشي عن قراءتها حتى أثناء القتال؟",
-  "a": "جيرايا",
+  "q": "قال ناروتو إن هذه الشخصية أجمل من ساكورا، ثم انصدم لما عرف أنه ولد! من هو؟",
+  "a": "هاكو",
   "src": [
-   "https://naruto.fandom.com/wiki/Icha_Icha"
+   "https://naruto.fandom.com/wiki/Haku"
   ],
-  "fact": "The Icha Icha novels Kakashi always carries were written by Jiraiya."
+  "fact": "Naruto said he was prettier than Sakura; he is male"
  },
  {
-  "q": "في اختبار الجرسين، لم يحصل أحد من الفريق السابع على جرس. فلماذا نجّحهم كاكاشي؟",
-  "a": "لأن ساسكي وساكورا أطعما ناروتو رغم أنه منعهما",
+  "q": "خسر أمام ناروتو في امتحان التشونين بأكثر طريقة محرجة: أطلق ناروتو ريحاً في وجهه! من هو؟",
+  "a": "كيبا",
   "src": [
-   "https://naruto.fandom.com/wiki/Sasuke_Uchiha",
-   "https://naruto.fandom.com/wiki/Kakashi_Hatake"
+   "https://naruto.fandom.com/wiki/Kiba_Inuzuka"
   ],
-  "fact": "The real test was teamwork: he passed them when they shared lunch with the tied-up Naruto against his orders."
+  "fact": "Naruto farted in Kiba's face and beat him in the Chunin Exams"
  },
  {
-  "q": "لماذا كان غارا لا ينام تقريباً في طفولته؟",
-  "a": "خوفاً من أن يسيطر الشوكاكو على جسده وهو نائم",
+  "q": "وصل متأخراً حتى في يوم دخوله الأكاديمية، وكان يحلم أن يصبح هوكاجي قبل أن تتغير حياته كلها. من هو؟",
+  "a": "أوبيتو",
   "src": [
-   "https://naruto.fandom.com/wiki/Gaara"
+   "https://naruto.fandom.com/wiki/Obito_Uchiha"
   ],
-  "fact": "Shukaku threatened to take over his body if he fell asleep, making Gaara an insomniac."
+  "fact": "Obito arrived late to his Academy entrance ceremony; dreamed of being Hokage"
  },
  {
-  "q": "في امتحان التشونين، حاصر شيكامارو تيماري بظله وكان الفوز بيده، ثم انسحب فجأة. ما السبب الذي أعلنه؟",
-  "a": "أن الشاكرا لديه أوشكت على النفاد",
+  "q": "هذه الخنزيرة تلبس عقد لؤلؤ، وغالباً تحملها شيزوني بين يديها. ما اسمها؟",
+  "a": "تون تون",
+  "src": [
+   "https://naruto.fandom.com/wiki/Tonton"
+  ],
+  "fact": "Tonton is Tsunade's ninja pig, often kept in the care of Shizune"
+ },
+ {
+  "q": "نينجا تدخل عقول أعدائها، وبعيداً عن المعارك تعمل في محل الزهور الذي تملكه عائلتها. من هي؟",
+  "a": "إينو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Ino_Yamanaka"
+  ],
+  "fact": "family flower shop; Mind Body Switch Technique"
+ },
+ {
+  "q": "سلاحها شيء تستخدمه الناس في الحر، لكن هوا سلاحها يقتلع الأشجار. من هي؟",
+  "a": "تيماري",
+  "src": [
+   "https://naruto.fandom.com/wiki/Temari"
+  ],
+  "fact": "wields a giant iron fan with Wind Release"
+ },
+ {
+  "q": "يحمل على ظهره شيئاً ملفوفاً بالضمادات. ما هذا الشيء في الحقيقة؟",
+  "a": "دمية قتال",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kankurō"
+  ],
+  "fact": "puppet master; carries the puppet Karasu"
+ },
+ {
+  "q": "ما الشيء الغريب الموجود في كفّي يدي ديدارا؟",
+  "a": "فم",
+  "src": [
+   "https://naruto.fandom.com/wiki/Deidara"
+  ],
+  "fact": "he developed a mouth on both of his palms"
+ },
+ {
+  "q": "جاء بديلاً مؤقتاً لكاكاشي، وإذا عاند ناروتو أخافه بنظرة مرعبة من عينين واسعتين. من هو؟",
+  "a": "الكابتن ياماتو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Yamato"
+  ],
+  "fact": "temporary replacement for Kakashi; intimidates Naruto with a ghoul-eyes expression"
+ },
+ {
+  "q": "رسّام لا يعرف كيف يعبّر عن مشاعره، فيغطيها دائماً بابتسامة مزيفة. من هو؟",
+  "a": "ساي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Sai"
+  ],
+  "fact": "lack of emotion which he masks with a small fake smile"
+ },
+ {
+  "q": "كلمة واحدة إذا سمعها تشوجي جن جنونه وهجم على قائلها. ما هي؟",
+  "a": "سمين",
+  "src": [
+   "https://naruto.fandom.com/wiki/Chōji_Akimichi"
+  ],
+  "fact": "becomes highly agitated when somebody calls him fat"
+ },
+ {
+  "q": "عاد ناروتو بعد غياب سنتين، وعرف كل أصحابه إلا هذا، فزعل منه! من هو؟",
+  "a": "شينو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Shino_Aburame"
+  ],
+  "fact": "held a grudge when Naruto failed to recognise him at the start of Part II"
+ },
+ {
+  "q": "لا يكفي أن تقتل كاكوزو مرة واحدة، لأنه يحتفظ بأكثر من قلب في جسمه. كم قلباً؟",
+  "a": "خمسة",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kakuzu"
+  ],
+  "fact": "keeping a total of five hearts at any time"
+ },
+ {
+  "q": "سمّاه جده الهوكاجي على اسم القرية كلها، ومع ذلك لا أحد يناديه باسمه بل بلقب «الحفيد المحترم». من هو؟",
+  "a": "كونوهامارو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Konohamaru_Sarutobi"
+  ],
+  "fact": "named after Konoha by his grandfather; never called by his name by villagers"
+ },
+ {
+  "q": "تصنع من هذه المادة الخفيفة أجنحة تطير بها وأسلحة تفجّرها. ما هي المادة؟",
+  "a": "الورق",
+  "src": [
+   "https://naruto.fandom.com/wiki/Konan"
+  ],
+  "fact": "paper wings; uses paper in all techniques"
+ },
+ {
+  "q": "حامل البيجو ذي الثمانية ذيول لا يحلم بأن يكون أقوى نينجا، بل أن يكون الأفضل في العالم في ماذا؟",
+  "a": "غناء الراب",
+  "src": [
+   "https://naruto.fandom.com/wiki/Killer_B"
+  ],
+  "fact": "B aspires to be the world's greatest rapper"
+ },
+ {
+  "q": "أي حيوان يستدعيه مايت غاي ليساعده؟",
+  "a": "سلحفاة",
+  "src": [
+   "https://naruto.fandom.com/wiki/Might_Guy"
+  ],
+  "fact": "He can summon tortoises, such as Ningame"
+ },
+ {
+  "q": "تعب الفريق السابع وهو يخطط ليرى وجه كاكاشي تحت القناع. ولما نزعه أخيراً، ماذا وجدوا؟",
+  "a": "قناعاً آخر",
+  "src": [
+   "https://naruto.fandom.com/wiki/Gotta_See!_Gotta_Know!_Kakashi-Sensei's_True_Face!"
+  ],
+  "fact": "under the mask there was another mask"
+ },
+ {
+  "q": "عبقري كسول، لو تركته وحده لاستلقى على ظهره ساعات يتأمل شيئاً واحداً. ما هو؟",
+  "a": "الغيوم",
   "src": [
    "https://naruto.fandom.com/wiki/Shikamaru_Nara"
   ],
-  "fact": "He forfeited, saying he had spent too much chakra to fight safely in later matches."
+  "fact": "his favourite spot to watch clouds"
  },
  {
-  "q": "من أهدى كاكاشي عين الشارينغان التي اشتهر بها؟",
-  "a": "زميله في الفريق أوبيتو",
+  "q": "في قتاله ضد غارا، رمى روك لي شيئاً كان يلبسه في ساقيه فاهتزت الساحة كلها. ما هو؟",
+  "a": "أثقال",
   "src": [
-   "https://naruto.fandom.com/wiki/Kakashi_Hatake"
+   "https://naruto.fandom.com/wiki/Rock_Lee"
   ],
-  "fact": "Obito, believed dying, gave Kakashi his Sharingan; Rin transplanted it."
+  "fact": "he removed his ankle weights to increase his speed against Gaara"
  },
  {
-  "q": "في بداية القصة، من المعلم الذي خدع ناروتو وجعله يسرق لفافة الأختام؟",
-  "a": "ميزوكي",
+  "q": "ما معنى الكلمة اليابانية المكتوبة على جبين غارا؟",
+  "a": "الحب",
   "src": [
-   "https://naruto.fandom.com/wiki/Naruto_Uzumaki",
-   "https://naruto.fandom.com/wiki/Mizuki"
+   "https://naruto.fandom.com/wiki/Gaara"
   ],
-  "fact": "Mizuki tricked Naruto into stealing the Scroll of Seals, then told him about the Nine-Tails."
+  "fact": "used his sand to etch the kanji for love on his forehead"
  },
  {
-  "q": "لكل نينجا طبيعة شاكرا يميل إليها، مثل النار لعشيرة أوتشيها. فما طبيعة شاكرا ناروتو؟",
-  "a": "الرياح",
+  "q": "كلما طلب ساسكي من أخيه أن يدرّبه، اعتذر له إيتاتشي بحركة صارت مشهورة. ماذا كان يفعل؟",
+  "a": "ينقر جبينه بإصبعيه",
   "src": [
-   "https://naruto.fandom.com/wiki/Naruto_Uzumaki",
-   "https://naruto.fandom.com/wiki/Nature_Transformation"
+   "https://naruto.fandom.com/wiki/Itachi_Uchiha"
   ],
-  "fact": "Naruto's natural affinity is Wind Release."
+  "fact": "poking his forehead and promising to train him some other time"
  },
  {
-  "q": "في نهائيات امتحان التشونين، كيف باغت ناروتو نيجي وأسقطه بعدما ظن نيجي أنه فاز؟",
-  "a": "حفر نفقاً وخرج له من تحت الأرض",
+  "q": "في الاختبار الكتابي لامتحان التشونين، كان ناروتو ضائعاً. ماذا عرضت عليه هيناتا؟",
+  "a": "أن يغش من ورقتها",
   "src": [
-   "https://naruto.fandom.com/wiki/Neji_Hy%C5%ABga"
+   "https://naruto.fandom.com/wiki/Hinata_Hyūga"
   ],
-  "fact": "A shadow clone covered the hole while the real Naruto dug to Neji and knocked him out with an uppercut."
+  "fact": "Hinata lets Naruto copy her test"
+ },
+ {
+  "q": "في غابة الموت أمسكتها نينجا الصوت من شعرها الطويل وأهانتها. كيف أفلتت ساكورا؟",
+  "a": "قصّت شعرها",
+  "src": [
+   "https://naruto.fandom.com/wiki/Sakura_Haruno"
+  ],
+  "fact": "She realises long hair is a vulnerability and cuts it"
+ },
+ {
+  "q": "بأي شيء كان الأولاد يسخرون من كوشينا وهي صغيرة بسبب وجهها المدوّر وشعرها الأحمر؟",
+  "a": "طماطم",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kushina_Uzumaki"
+  ],
+  "fact": "kids called her Tomato because of her round face and red hair"
+ },
+ {
+  "q": "يهرب «تورا» من بيته كل مرة، فيُكلَّف به صغار النينجا في كونوها كمهمة مملة. ما هو تورا؟",
+  "a": "قطة",
+  "src": [
+   "https://naruto.fandom.com/wiki/Tora"
+  ],
+  "fact": "Tora is the cat of Madam Shijimi and constantly tries to run away"
+ },
+ {
+  "q": "شعار عشيرة أوتشيها، الأحمر والأبيض، هو رسم لأداة منزلية بسيطة. ما هي؟",
+  "a": "مروحة يدوية",
+  "src": [
+   "https://naruto.fandom.com/wiki/Uchiha_Clan"
+  ],
+  "fact": "uchiwa = paper fan, which is the clan's symbol"
+ },
+ {
+  "q": "أول خطوة في تعلم الراسينغان: أن تفجّر شيئاً في يدك بالشاكرا. ما هو؟",
+  "a": "بالون ماء",
+  "src": [
+   "https://naruto.fandom.com/wiki/Rasengan"
+  ],
+  "fact": "Naruto uses a water balloon for the first step"
+ },
+ {
+  "q": "ما اسم المطعم الذي لا يملّ ناروتو من أكل الرامن فيه؟",
+  "a": "إيتشيراكو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Ramen_Ichiraku"
+  ],
+  "fact": "Naruto's favourite ramen shop, owned by Teuchi"
+ },
+ {
+  "q": "اشتاق لوالديه المقتولين، فصنع دميتين على شكلهما ليحضناه، ولما لم يشعر بشيء قسا قلبه. من هو؟",
+  "a": "ساسوري",
+  "src": [
+   "https://naruto.fandom.com/wiki/Sasori"
+  ],
+  "fact": "created two puppets in the image of his parents"
+ },
+ {
+  "q": "شاكراه كثيرة لدرجة أنهم لقّبوه «البيجو الذي بلا ذيل». من هو؟",
+  "a": "كيسامي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kisame_Hoshigaki"
+  ],
+  "fact": "nicknamed the Tailed Beast without a Tail"
+ },
+ {
+  "q": "هيدان خالد ولا يموت. فكيف تخلّص منه شيكامارو؟",
+  "a": "دفنه في حفرة",
+  "src": [
+   "https://naruto.fandom.com/wiki/Hidan"
+  ],
+  "fact": "blown to bits, fell into a pit that Shikamaru collapsed on him"
+ },
+ {
+  "q": "كارين تعالج المصابين بطريقة غريبة تركت آثاراً على جسمها كله. ماذا يفعل المصاب ليشفى؟",
+  "a": "يعضّها",
+  "src": [
+   "https://naruto.fandom.com/wiki/Karin"
+  ],
+  "fact": "bite marks that result from people biting her to heal"
+ },
+ {
+  "q": "لا تنفع معه السيوف لأن جسمه يتحول إلى سائل متى أراد، ولذلك يحمل معه الماء دائماً. من هو؟",
+  "a": "سويغيتسو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Suigetsu_Hōzuki"
+  ],
+  "fact": "unique ability to liquefy himself; belt with water bottles"
+ },
+ {
+  "q": "زعيم الضفادع في جبل ميوبوكو، يدخّن الغليون ويحمل سيفاً، ولا يطيع أي أحد بسهولة. من هو؟",
+  "a": "غامابونتا",
+  "src": [
+   "https://naruto.fandom.com/wiki/Gamabunta"
+  ],
+  "fact": "chief toad of Mount Myoboku; kiseru pipe; dosu blade"
+ },
+ {
+  "q": "في الأنمي، انصدمت ساكورا لما اكتشفت أنها تستخدم نفس المنتج الذي يستخدمه باكون، كلب كاكاشي. ما هو؟",
+  "a": "الشامبو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Pakkun"
+  ],
+  "fact": "used the same shampoo as Sakura"
+ },
+ {
+  "q": "إلى أي سلاح يتحول القرد إنما ليقاتل به الهوكاجي الثالث؟",
+  "a": "عصا",
+  "src": [
+   "https://naruto.fandom.com/wiki/Monkey_King:_Enma"
+  ],
+  "fact": "Transformation: Adamantine Staff"
+ },
+ {
+  "q": "لعبة لوحية كان أسوما يلعبها مع شيكامارو ولا يكاد يغلبه فيها. ما هي؟",
+  "a": "الشوغي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Asuma_Sarutobi"
+  ],
+  "fact": "Asuma and Shikamaru playing shogi"
+ },
+ {
+  "q": "خبيرة أوهام حاولت أن توقع إيتاتشي في وهم، فقلبه عليها! من هي؟",
+  "a": "كوريناي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kurenai_Yūhi"
+  ],
+  "fact": "Itachi reverses the genjutsu onto her"
+ },
+ {
+  "q": "ضحّت هذه العجوز بحياتها لتعيد غارا من الموت. من هي؟",
+  "a": "تشيو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Chiyo"
+  ],
+  "fact": "her sacrifice brought Gaara back to life"
+ },
+ {
+  "q": "بأي شيء من جسمه يصنع كيميمارو سيوفه؟",
+  "a": "عظامه",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kimimaro"
+  ],
+  "fact": "used his ability to wield his bones as weapons"
+ },
+ {
+  "q": "أخفى دانزو ذراعه اليمنى تحت الضمادات سنوات. ماذا كان مزروعاً فيها؟",
+  "a": "عيون شارينغان",
+  "src": [
+   "https://naruto.fandom.com/wiki/Danzō_Shimura"
+  ],
+  "fact": "The bandages hid an arm implanted with ten Sharingan"
+ },
+ {
+  "q": "من أسرع نينجا أوتشيها، ارتبط لقبه بتقنية الانتقال السريع، وكان لإيتاتشي مثل الأخ. من هو؟",
+  "a": "شيسوي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Shisui_Uchiha"
+  ],
+  "fact": "Shisui of the Body Flicker; brother-like bond with Itachi"
+ },
+ {
+  "q": "مات هذا الشاب مبكراً، لكن جسده ظل يتحرك ويقاتل باسم آخر أرعب عالم النينجا. ما الاسم؟",
+  "a": "باين",
+  "src": [
+   "https://naruto.fandom.com/wiki/Yahiko"
+  ],
+  "fact": "Nagato turned his body into the Deva Path of his Six Paths of Pain"
+ },
+ {
+  "q": "هذه الميزوكاجي تغضب وتهدد إذا ظنت أن أحداً يلمّح إلى موضوع يخصها. ما الموضوع؟",
+  "a": "تأخر زواجها",
+  "src": [
+   "https://naruto.fandom.com/wiki/Mei_Terumī"
+  ],
+  "fact": "running gag: mishears remarks about being past marriageable age"
+ },
+ {
+  "q": "عجوز عنيد يطير فوق ساحة المعركة، لكن ظهره يخونه في أهم اللحظات. من هو؟",
+  "a": "أونوكي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Ōnoki"
+  ],
+  "fact": "can fly; throws his back out during battle"
+ },
+ {
+  "q": "ابتكر تقنية الاستنساخ الظلي وتقنية إحياء الموتى، ثم منعهما بنفسه! من هو؟",
+  "a": "توبيراما",
+  "src": [
+   "https://naruto.fandom.com/wiki/Tobirama_Senju"
+  ],
+  "fact": "created the Shadow Clone Technique and Impure World Reincarnation, which he outlawed"
+ },
+ {
+  "q": "عضو في الأكاتسكي نصفه أبيض ونصفه أسود، وكل نصف له شخصية وكلام! من هو؟",
+  "a": "زيتسو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Zetsu"
+  ],
+  "fact": "composed of White Zetsu and Black Zetsu"
+ },
+ {
+  "q": "ماذا أكلت كاغويا لتصبح أول من امتلك الشاكرا على الأرض؟",
+  "a": "ثمرة شجرة",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kaguya_Ōtsutsuki"
+  ],
+  "fact": "consumed the fruit of the God Tree and became the first wielder of chakra"
+ },
+ {
+  "q": "يغطي نيجي جبينه دائماً. ماذا يخفي تحته؟",
+  "a": "ختم عشيرته",
+  "src": [
+   "https://naruto.fandom.com/wiki/Neji_Hyūga"
+  ],
+  "fact": "forehead branded with the Hyuga main family's cursed seal"
+ },
+ {
+  "q": "لقبه إله الشينوبي، لكنه يكتئب فجأة كالأطفال إذا وبّخه أحد، ثم يعود يضحك بعد لحظة. من هو؟",
+  "a": "هاشيراما",
+  "src": [
+   "https://naruto.fandom.com/wiki/Hashirama_Senju"
+  ],
+  "fact": "goes from laughing to sulking; moping periods typically brief"
+ },
+ {
+  "q": "من أين جاء ميناتو باسم «ناروتو» الذي اختاره لابنه؟",
+  "a": "من بطل رواية",
+  "src": [
+   "https://naruto.fandom.com/wiki/Minato_Namikaze"
+  ],
+  "fact": "named after the main character of Jiraiya's first book"
+ },
+ {
+  "q": "ينتقل أوروتشيمارو من جسد إلى جسد ليبقى حياً. كم سنة يجب أن ينتظر بين كل انتقال؟",
+  "a": "ثلاث سنوات",
+  "src": [
+   "https://naruto.fandom.com/wiki/Orochimaru"
+  ],
+  "fact": "can only be used once every three years"
+ },
+ {
+  "q": "بدأ فريق ساسكي باسم «هيبي» أي الأفعى، ثم غيّره بعدما عرف حقيقة أخيه إلى اسم طائر. أي طائر؟",
+  "a": "الصقر (تاكا)",
+  "src": [
+   "https://naruto.fandom.com/wiki/Sasuke_Uchiha"
+  ],
+  "fact": "the team is renamed Taka (hawk)"
+ },
+ {
+  "q": "كانت تلميذة أوروتشيمارو ثم كرهته، ودخلت على المختبَرين في امتحان التشونين دخلة استعراضية. من هي؟",
+  "a": "أنكو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Anko_Mitarashi"
+  ],
+  "fact": "former student of Orochimaru; makes a dramatic entrance as exam proctor"
+ },
+ {
+  "q": "كيف كان الهوكاجي الثالث يراقب ناروتو وهو جالس في مكتبه؟",
+  "a": "بكرة بلورية",
+  "src": [
+   "https://naruto.fandom.com/wiki/Telescope_Technique",
+   "https://naruto.fandom.com/wiki/Hiruzen_Sarutobi"
+  ],
+  "fact": "peering into a crystal ball to see anyone whose chakra signature is known"
+ },
+ {
+  "q": "وزّعت الأسلحة على أعدائها في كل قتال، ولما كبرت فتحت محلاً تبيعها فيه! من هي؟",
+  "a": "تين تين",
+  "src": [
+   "https://naruto.fandom.com/wiki/Tenten"
+  ],
+  "fact": "ninja-tool user; opened her own weapon shop"
+ },
+ {
+  "q": "الشخص الوحيد الذي احتفظ لأوبيتو بأوراقه يوم تأخر عن الأكاديمية، وأحبها بعد ذلك. من هي؟",
+  "a": "رين نوهارا",
+  "src": [
+   "https://naruto.fandom.com/wiki/Rin_Nohara"
+  ],
+  "fact": "Rin handed Obito his entrance documents"
+ },
+ {
+  "q": "غاب ناروتو عن يوم تنصيبه هوكاجي بعدما أغمي عليه! من ضربه؟",
+  "a": "ابنته هيماواري",
+  "src": [
+   "https://naruto.fandom.com/wiki/Himawari_Uzumaki"
+  ],
+  "fact": "on inauguration day Himawari awoke her Byakugan; Naruto shielded Boruto and was knocked out"
+ },
+ {
+  "q": "ختم اللعنة الذي منح ساسكي قوته لم يخترعه أوروتشيمارو من لا شيء، بل أخذه من دم هذا الشاب. من هو؟",
+  "a": "جوغو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Jūgo"
+  ],
+  "fact": "cursed seals devised with enzymes isolated from Jugo's blood"
+ },
+ {
+  "q": "حكم الجولة التمهيدية في امتحان التشونين، واشتهر بأنه لا يتوقف عن السعال. من هو؟",
+  "a": "هاياتي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Hayate_Gekkō"
+  ],
+  "fact": "unexplained chronic cough; proctor in the Chunin Exams"
+ },
+ {
+  "q": "أعطى عينيه لأخيه قبل موته، فحصل أخوه على مانغيكيو أبدي. من هو؟",
+  "a": "إيزونا",
+  "src": [
+   "https://naruto.fandom.com/wiki/Izuna_Uchiha"
+  ],
+  "fact": "dying Izuna gave Madara his eyes"
+ },
+ {
+  "q": "صارت وريثة عشيرتها بدل أختها الكبرى. من هي؟",
+  "a": "هانابي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Hanabi_Hyūga"
+  ],
+  "fact": "heiress of the Hyuga clan; younger sister of Hinata"
+ },
+ {
+  "q": "نينجا من قرية الغيم، كلمته المفضلة «ممل»، وهي لعبة على اسمه باليابانية. من هو؟",
+  "a": "داروي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Darui"
+  ],
+  "fact": "refers to things as dull (darui), a pun on his name"
+ },
+ {
+  "q": "عبقري خطط الحرب وعلى وجهه ندبتان، لكن ابنه يقول إن أمه هي التي تحكمه في البيت! من هو؟",
+  "a": "شيكاكو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Shikaku_Nara"
+  ],
+  "fact": "two scars on his face; his son says his wife had him whipped"
+ },
+ {
+  "q": "أصابت نار الأماتيراسو السوداء ذراع الرايكاغي وهو يقاتل ساسكي. ماذا فعل ليوقفها؟",
+  "a": "قطع ذراعه",
+  "src": [
+   "https://naruto.fandom.com/wiki/A_(Fourth_Raikage)"
+  ],
+  "fact": "amputated his left forearm after it was burned by Amaterasu"
+ },
+ {
+  "q": "زوجة الهوكاجي الأول، وأول إنسان خُتم فيه كوراما. من هي؟",
+  "a": "ميتو أوزوماكي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Mito_Uzumaki"
+  ],
+  "fact": "married Hashirama; first jinchuriki of the Nine-Tails"
+ },
+ {
+  "q": "حفيدة عنيدة من قرية الصخر، ورثت منصب جدها وصارت التسوتشيكاجي الرابعة. من هي؟",
+  "a": "كوروتسوتشي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kurotsuchi"
+  ],
+  "fact": "became the Fourth Tsuchikage"
+ },
+ {
+  "q": "معلم فريق غارا وإخوته. وبعد سنوات صار هو من ينحني لغارا احتراماً! من هو؟",
+  "a": "باكي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Baki"
+  ],
+  "fact": "Gaara's former teacher, now bows and refers to him with an honourific"
+ },
+ {
+  "q": "من الذي اختار اسم «كونوها» للقرية، لما نظر إليها من خلال ورقة شجر؟",
+  "a": "مادارا أوتشيها",
+  "src": [
+   "https://naruto.fandom.com/wiki/Madara_Uchiha"
+  ],
+  "fact": "Madara named that village Konohagakure, seeing it through leaves"
+ },
+ {
+  "q": "ما معنى الكلمة المكتوبة على عصابة رأس جيرايا؟",
+  "a": "زيت",
+  "src": [
+   "https://naruto.fandom.com/wiki/Jiraiya"
+  ],
+  "fact": "forehead protector with the kanji for oil"
+ },
+ {
+  "q": "قسم ميناتو كوراما نصفين، وختم نصفاً في ابنه. أين ختم النصف الثاني؟",
+  "a": "في نفسه",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kurama"
+  ],
+  "fact": "sealed the Yin half within himself and the Yang half within Naruto"
+ },
+ {
+  "q": "بيجو على شكل قرد، ويحمل نفس اسم بطل أنمي آخر مشهور جداً. ما اسمه؟",
+  "a": "سون غوكو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Son_Gokū"
+  ],
+  "fact": "the Four-Tails, a monkey-like beast named Son Goku"
+ },
+ {
+  "q": "السيف الحي «ساميهادا» خان صاحبه كيسامي، لأن شاكرا شخص آخر أعجبته أكثر! من هو؟",
+  "a": "كيلر بي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Samehada"
+  ],
+  "fact": "grew fond of Killer B's chakra and betrayed Kisame"
+ },
+ {
+  "q": "سيف زابوزا العملاق يصلح نفسه بنفسه إذا انكسر. ما الذي يصلحه؟",
+  "a": "دم ضحاياه",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kubikiribōchō"
+  ],
+  "fact": "he struck down enemies to reform the broken blade; regenerates using blood"
+ },
+ {
+  "q": "في أي طفل زرع مادارا عيني الرينيغان سراً دون أن يعرف أهله؟",
+  "a": "ناغاتو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Nagato"
+  ],
+  "fact": "Madara secretly transplanted his Rinnegan into Nagato"
+ },
+ {
+  "q": "بلد محايد يجتمع فيه الكاغي، ولا يحميه النينجا بل الساموراي. ما اسمه؟",
+  "a": "بلاد الحديد",
+  "src": [
+   "https://naruto.fandom.com/wiki/Land_of_Iron"
+  ],
+  "fact": "its military is made up of samurai; neutral meeting place"
+ },
+ {
+  "q": "حبس إيتاتشي كابوتو في وهم يعيد نفسه بلا نهاية حتى يتقبل حقيقته، وكلّفه ذلك نور إحدى عينيه. ما اسم التقنية؟",
+  "a": "إيزانامي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Izanami"
+  ],
+  "fact": "infinite loop; the Sharingan used loses its light forever"
+ },
+ {
+  "q": "والد كاكاشي كان مشهوراً في كل عالم النينجا، ولقبه جاء من لمعان سيفه. ما اللقب؟",
+  "a": "الناب الأبيض",
+  "src": [
+   "https://naruto.fandom.com/wiki/Sakumo_Hatake"
+  ],
+  "fact": "Konoha's White Fang, from his White Light Chakra Sabre"
+ },
+ {
+  "q": "في الحرب الرابعة نزع النينجا شعارات قراهم ولبسوا كلهم عصابة واحدة. ما الكلمة المكتوبة عليها؟",
+  "a": "شينوبي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Allied_Shinobi_Forces"
+  ],
+  "fact": "forehead protector with the kanji Shinobi"
+ },
+ {
+  "q": "في القصة التجريبية التي رسمها كيشيموتو قبل السلسلة، لم يكن ناروتو إنساناً. ماذا كان؟",
+  "a": "ثعلباً",
+  "src": [
+   "https://naruto.fandom.com/wiki/Naruto_Uzumaki"
+  ],
+  "fact": "in the original pilot Naruto was a demon fox living as a human boy"
+ },
+ {
+  "q": "في آخر فصل من مانجا ناروتو أخفى كيشيموتو تحية لمانجا منافسة على تمثال ناروتو. شعار من رسم؟",
+  "a": "طاقم قبعة القش",
+  "src": [
+   "https://naruto.fandom.com/wiki/Naruto_Uzumaki"
+  ],
+  "fact": "chapter 700: the Straw Hat Pirates symbol on Naruto's statue"
+ },
+ {
+  "q": "مدرب خصوصي لنخبة النينجا، كان يحتقر ناروتو ثم صار من المدافعين عنه. من هو؟",
+  "a": "إيبيسو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Ebisu"
+  ],
+  "fact": "elite trainer; first hated Naruto, then changed drastically"
+ },
+ {
+  "q": "درّب ناروتو على وضع الحكيم، وكان يضربه بعصا كلما أخطأ. ما اسم هذا الضفدع؟",
+  "a": "فوكاساكو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Fukasaku"
+  ],
+  "fact": "beat him with a staff to keep him from taking in too much natural energy"
+ },
+ {
+  "q": "اسم أكامارو يبدأ بكلمة «أحمر» مع أن فروه أبيض. متى يصير أحمر فعلاً؟",
+  "a": "إذا أكل حبوب الجنود",
+  "src": [
+   "https://naruto.fandom.com/wiki/Akamaru"
+  ],
+  "fact": "when he ingests soldier pills his fur turns red, which is why he is named Akamaru"
+ },
+ {
+  "q": "«تايويا» من رباعي الصوت تتحكم بثلاثة وحوش ضخمة بآلة موسيقية. ما الآلة؟",
+  "a": "الناي",
+  "src": [
+   "https://naruto.fandom.com/wiki/Tayuya"
+  ],
+  "fact": "used her flute to control her Doki, three massive ogre-like creatures"
+ },
+ {
+  "q": "يعرفه الناس كأسطورة باسم «حكيم المسارات الستة». ما اسمه الحقيقي؟",
+  "a": "هاغورومو",
+  "src": [
+   "https://naruto.fandom.com/wiki/Hagoromo_Ōtsutsuki"
+  ],
+  "fact": "the Sage of Six Paths"
+ },
+ {
+  "q": "أم لولدين من أشهر نينجا كونوها، وكانت صديقة مقربة لكوشينا. من هي؟",
+  "a": "ميكوتو أوتشيها",
+  "src": [
+   "https://naruto.fandom.com/wiki/Mikoto_Uchiha"
+  ],
+  "fact": "mother of Itachi and Sasuke; good friend of Kushina"
+ },
+ {
+  "q": "لم يكن يتذكر اسمه، فسمّته مربية الميتم «كابوتو» بسبب شيء وُضع على رأسه. ما هو؟",
+  "a": "خوذة",
+  "src": [
+   "https://naruto.fandom.com/wiki/Kabuto_Yakushi"
+  ],
+  "fact": "Urushi placed a helmet on his head, prompting Nono to name him Kabuto"
  }
 ]

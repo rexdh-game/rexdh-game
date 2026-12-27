@@ -1,134 +1,722 @@
 [
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "المسجد الأقصى (الجامع القبلي)",
+  "q": "ما المخلوق الصغير الذي كشف للجن أن سليمان عليه السلام قد مات وهو متكئ على عصاه؟",
+  "a": "دابة الأرض (الأرضة)",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg",
-   "https://en.wikipedia.org/wiki/Al-Aqsa_Mosque",
-   "https://ar.wikipedia.org/wiki/المصلى_القبلي"
+   "https://en.wikipedia.org/wiki/Solomon_in_Islam"
   ],
-  "vis": "img/q/d5b6112602a25038.webp",
-  "license": "CC BY-SA 4.0",
-  "author": "Godot13"
+  "fact": "Quran 34:14: a small creature gnawed the staff until Solomon's body fell."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "جامع السلطان أحمد (المسجد الأزرق)",
+  "q": "قطعة ملابس ظهرت في قصة يوسف عليه السلام ثلاث مرات: دم كاذب، ثم دليل براءة، ثم شفاء بصر أبيه. ما هي؟",
+  "a": "القميص",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
-   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul",
-   "https://ar.wikipedia.org/wiki/جامع_السلطان_أحمد"
+   "https://ar.wikipedia.org/wiki/سورة_يوسف"
   ],
-  "vis": "img/q/18b771309cc1cb1a.webp",
-  "license": "CC BY-SA 2.0",
-  "author": "Pedro Szekely from Los Angeles, USA"
+  "fact": "The shirt of Joseph carried three signs in the surah."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "مسجد الحسن الثاني (الدار البيضاء)",
+  "q": "غاب موسى عليه السلام للقاء ربه، فصنع رجل لبني إسرائيل عجلاً له خوار. بماذا يُعرف هذا الرجل؟",
+  "a": "السامري",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Mosque_Hassan_Ii_2_(133662553).jpeg",
-   "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
-   "https://ar.wikipedia.org/wiki/مسجد_الحسن_الثاني"
+   "https://ar.wikipedia.org/wiki/السامري"
   ],
-  "vis": "img/q/1441038a9b29a6ce.webp",
-  "license": "CC BY-SA 3.0",
-  "author": "Nabil Elminaoui"
+  "fact": "The Samiri made the calf in the Quranic account."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "مسجد قباء",
+  "q": "عائلة يحتفظ أبناؤها بمفتاح الكعبة منذ نحو 1400 سنة. ما اسمها؟",
+  "a": "بنو شيبة",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Quba_Mosque_Full_Picture_(2024).jpg",
-   "https://en.wikipedia.org/wiki/Quba_Mosque",
-   "https://ar.wikipedia.org/wiki/مسجد_قباء"
+   "https://ar.wikipedia.org/wiki/بنو_شيبة"
   ],
-  "vis": "img/q/06f6ecbb80b93a74.webp",
-  "license": "CC BY-SA 4.0",
-  "author": "Kaliper1"
+  "fact": "Banu Shaybah keep the key of the Kaaba."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "مسجد الملك فيصل (إسلام آباد)",
+  "q": "جبل قال عنه النبي ﷺ: «هذا جبل يحبنا ونحبه». ما هو؟",
+  "a": "جبل أحد",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg",
-   "https://en.wikipedia.org/wiki/Faisal_Mosque",
-   "https://ar.wikipedia.org/wiki/مسجد_الملك_فيصل"
+   "https://ar.wikipedia.org/wiki/جبل_أحد"
   ],
-  "vis": "img/q/0eb39a9060b7edeb.webp",
-  "license": "CC BY-SA 4.0",
-  "author": "Ali Mujtaba"
+  "fact": "Authentic hadith about Mount Uhud."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "مسجد محمد علي (قلعة القاهرة)",
+  "q": "اختلفت قريش قبل البعثة فيمن يضع الحجر الأسود، فحلّ النبي ﷺ الخلاف بذكاء ليرفعوه جميعاً. على ماذا وضعه؟",
+  "a": "ثوب (رداء)",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG",
-   "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque",
-   "https://ar.wikipedia.org/wiki/مسجد_محمد_علي"
+   "https://ar.wikipedia.org/wiki/الحجر_الأسود"
   ],
-  "vis": "img/q/1a67016625765d93.webp",
-  "license": "CC BY-SA 3.0",
-  "author": "Ahmed Ragheb 97"
+  "fact": "He put the Black Stone on a cloth and the clans lifted it together."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "جامع عقبة بن نافع (القيروان)",
+  "q": "ما الكلمات الثلاث المنقوشة على خاتم النبي ﷺ الذي كان يختم به رسائله؟",
+  "a": "محمد رسول الله",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
-   "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan",
-   "https://ar.wikipedia.org/wiki/جامع_عقبة_بن_نافع"
+   "https://en.wikipedia.org/wiki/Seal_of_Muhammad"
   ],
-  "vis": "img/q/5aa8cab0945b69fb.webp",
-  "license": "CC BY-SA 2.0",
-  "author": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND"
+  "fact": "The seal ring was inscribed \"Muhammad Rasul Allah\"."
  },
  {
-  "q": "ما اسم هذا الجامع التاريخي؟",
-  "a": "جامع قرطبة",
+  "q": "صحابي استُشهد في مؤتة، فأبدله الله جناحين يطير بهما في الجنة. من هو؟",
+  "a": "جعفر بن أبي طالب",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
-   "https://en.wikipedia.org/wiki/Mosque–Cathedral_of_Córdoba",
-   "https://ar.wikipedia.org/wiki/كاتدرائية_قرطبة_وجامعها"
+   "https://ar.wikipedia.org/wiki/جعفر_بن_أبي_طالب"
   ],
-  "vis": "img/q/bdcf358dbce5f5ca.webp",
-  "license": "CC BY-SA 2.0",
-  "author": "Toni Castillo Quero"
+  "fact": "Known as Ja'far al-Tayyar, \"he of the two wings\"."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "مسجد أحمد بن طولون (القاهرة)",
+  "q": "شاب عمره نحو 18 سنة ولّاه النبي ﷺ قيادة جيش فيه كبار الصحابة. من هو؟",
+  "a": "أسامة بن زيد",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
-   "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
-   "https://ar.wikipedia.org/wiki/مسجد_ابن_طولون"
+   "https://ar.wikipedia.org/wiki/أسامة_بن_زيد"
   ],
-  "vis": "img/q/2b02d34b961c02bb.webp",
-  "license": "CC BY 3.0",
-  "author": "User:Berthold Werner"
+  "fact": "Young Usama was given command of an army including senior Companions."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "جامع سامراء الكبير (الملوية)",
+  "q": "صحابي انكسرت في يده تسعة أسياف في معركة واحدة، وهي مؤتة! من هو؟",
+  "a": "خالد بن الوليد",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg",
-   "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra",
-   "https://ar.wikipedia.org/wiki/جامع_الملوية_(سامراء)"
+   "https://ar.wikipedia.org/wiki/خالد_بن_الوليد"
   ],
-  "vis": "img/q/33aaf616b31e14bc.webp",
-  "license": "CC BY-SA 4.0",
-  "author": "Fakhri Mahmood"
+  "fact": "Nine swords broke in Khalid's hand at Mu'tah."
  },
  {
-  "q": "ما اسم هذا المسجد؟",
-  "a": "الجامع الكبير في جينيه (مالي)",
+  "q": "وصف الله الجبال يوم القيامة بأنها تصير «كالعهن المنفوش». ما العهن؟",
+  "a": "الصوف",
   "src": [
-   "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
-   "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenné",
-   "https://ar.wikipedia.org/wiki/الجامع_الكبير_في_جينيه"
+   "https://ar.wikipedia.org/wiki/سورة_القارعة"
   ],
-  "vis": "img/q/1b0129e885913a36.webp",
-  "license": "CC BY-SA 3.0",
-  "author": "Ruud Zwart"
+  "fact": "The mountains become like fluffed wool."
+ },
+ {
+  "q": "فُرضت الصلاة أولاً خمسين في اليوم، فأي نبي نصح النبي ﷺ ليلة المعراج أن يسأل ربه التخفيف؟",
+  "a": "موسى عليه السلام",
+  "src": [
+   "https://ar.wikipedia.org/wiki/الإسراء_والمعراج"
+  ],
+  "fact": "Moses told him to ask for the prayers to be lightened."
+ },
+ {
+  "q": "مسجد في المدينة ارتبط اسمه بتحوّل المصلين من جهة إلى أخرى وهم في الصلاة نفسها. ما اسمه؟",
+  "a": "مسجد القبلتين",
+  "src": [
+   "https://ar.wikipedia.org/wiki/مسجد_القبلتين"
+  ],
+  "fact": "The change of qibla is linked to this mosque."
+ },
+ {
+  "q": "بيت في مكة كان النبي ﷺ يجتمع فيه سراً بأوائل المسلمين. بيت من؟",
+  "a": "الأرقم بن أبي الأرقم",
+  "src": [
+   "https://ar.wikipedia.org/wiki/دار_الأرقم"
+  ],
+  "fact": "Dar al-Arqam hosted the early secret call."
+ },
+ {
+  "q": "ثلاثة رجال ناموا في غار فانسدّ عليهم، ولم يخرجوا إلا بدعاء كل واحد بأخلص أعماله. ماذا سدّ الغار؟",
+  "a": "صخرة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أصحاب_الغار"
+  ],
+  "fact": "A rock fell and blocked the cave; it moved with each prayer."
+ },
+ {
+  "q": "ما اسم خازن النار الذي يناديه أهلها كما ورد في القرآن؟",
+  "a": "مالك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Maalik"
+  ],
+  "fact": "Malik, named in Quran 43:77, is the keeper of Hell."
+ },
+ {
+  "q": "صحابي أقسم النبي ﷺ أن الشيطان ما لقيه في طريق إلا سلك طريقاً غيره. من هو؟",
+  "a": "عمر بن الخطاب",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عمر_بن_الخطاب"
+  ],
+  "fact": "Authentic hadith: Satan takes another path than Umar's."
+ },
+ {
+  "q": "لهذا الجامع في إسطنبول ست مآذن، لكنه اشتهر بلون بلاطه من الداخل. ما لقبه المشهور؟",
+  "a": "المسجد الأزرق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  ],
+  "fact": "Six minarets and thousands of predominantly blue Iznik tiles."
+ },
+ {
+  "q": "أقسم الله تعالى بـ«العاديات ضبحاً». ما المقصود بالعاديات عند أكثر المفسرين؟",
+  "a": "الخيل",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سورة_العاديات"
+  ],
+  "fact": "The oath is by running horses."
+ },
+ {
+  "q": "أي ملك مزّق رسالة النبي ﷺ غاضباً، فدعا عليه أن يُمزَّق ملكه؟",
+  "a": "كسرى ملك الفرس",
+  "src": [
+   "https://ar.wikipedia.org/wiki/كسرى_الثاني"
+  ],
+  "fact": "Khosrow tore the letter."
+ },
+ {
+  "q": "كثيرون يظنون أن «أبابيل» اسم نوع من الطيور. فماذا تعني الكلمة فعلاً؟",
+  "a": "جماعات متفرقة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سورة_الفيل"
+  ],
+  "fact": "Ababil means groups, not a bird species."
+ },
+ {
+  "q": "أرسل أصحاب الكهف أحدهم إلى المدينة «بوَرِقكم هذه» ليشتري طعاماً. ما الوَرِق هنا؟",
+  "a": "نقود فضية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Seven_Sleepers"
+  ],
+  "fact": "Quran 18:19: silver coins used to buy food."
+ },
+ {
+  "q": "رفعت ملكة سبأ ثوبها عند دخول قصر سليمان عليه السلام لأنها ظنت أرضه ماءً. من أي مادة كانت؟",
+  "a": "الزجاج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Queen_of_Sheba"
+  ],
+  "fact": "Quran 27:44: a palace floor of smooth glass."
+ },
+ {
+  "q": "ملك اختبر جيشه بنهر: من شرب منه فليس معه، إلا غرفة بيده. من هو؟",
+  "a": "طالوت",
+  "src": [
+   "https://ar.wikipedia.org/wiki/طالوت"
+  ],
+  "fact": "Saul (Talut) tested his army with the river."
+ },
+ {
+  "q": "أنزل الله على بني إسرائيل «المنّ والسلوى». ما السلوى عند جمهور المفسرين؟",
+  "a": "طائر يشبه السمان",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سمان"
+  ],
+  "fact": "Salwa is the quail."
+ },
+ {
+  "q": "نبي سمّاه الله بنفسه قبل أن يولد، ولم يُسمَّ أحد قبله بهذا الاسم. من هو؟",
+  "a": "يحيى عليه السلام",
+  "src": [
+   "https://ar.wikipedia.org/wiki/يحيى_بن_زكريا"
+  ],
+  "fact": "Quran 19:7: \"whose name is Yahya; We have given that name to none before him\"."
+ },
+ {
+  "q": "ضاع عقد عائشة رضي الله عنها في سفر، فتأخر الناس بلا ماء، فنزلت رخصة نستخدمها إلى اليوم. ما هي؟",
+  "a": "التيمم",
+  "src": [
+   "https://ar.wikipedia.org/wiki/تيمم"
+  ],
+  "fact": "The tayammum verse came after the search for Aisha's necklace."
+ },
+ {
+  "q": "يوم الحديبية تباطأ الصحابة عن الحلق والنحر حزناً، فأشارت زوجة على النبي ﷺ أن يبدأ بنفسه، ففعلوا. من هي؟",
+  "a": "أم سلمة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أم_سلمة"
+  ],
+  "fact": "Umm Salama's advice at Hudaybiyyah."
+ },
+ {
+  "q": "فارس لحق بالنبي ﷺ في طريق الهجرة طمعاً في جائزة قريش، فغاصت قوائم فرسه في الأرض. من هو؟",
+  "a": "سراقة بن مالك",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سراقة_بن_مالك"
+  ],
+  "fact": "Suraqa pursued the Prophet during the Hijra."
+ },
+ {
+  "q": "كان جبريل عليه السلام يأتي أحياناً في صورة رجل، وأشبه ما يكون بصحابي معروف بجماله. من هو؟",
+  "a": "دحية الكلبي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/دحية_الكلبي"
+  ],
+  "fact": "Gabriel appeared in the likeness of Dihya al-Kalbi."
+ },
+ {
+  "q": "صحابي نزل النبي ﷺ في بيته أول وصوله المدينة، وقبره اليوم في إسطنبول. من هو؟",
+  "a": "أبو أيوب الأنصاري",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أبو_أيوب_الأنصاري"
+  ],
+  "fact": "He hosted the Prophet and died on the campaign to Constantinople."
+ },
+ {
+  "q": "ضحك بعض الصحابة من نحافة ساقيه، فقال النبي ﷺ إنه أثقل في الميزان من جبل أحد. من هو؟",
+  "a": "عبد الله بن مسعود",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عبد_الله_بن_مسعود"
+  ],
+  "fact": "Hadith about Ibn Mas'ud's thin legs."
+ },
+ {
+  "q": "يوم خيبر بات الناس يتمنون الراية، فأُعطيت لرجل كانت عيناه مريضتين فشُفي في الحال. من هو؟",
+  "a": "علي بن أبي طالب",
+  "src": [
+   "https://ar.wikipedia.org/wiki/غزوة_خيبر"
+  ],
+  "fact": "The banner of Khaybar was given to Ali, whose eyes were sore."
+ },
+ {
+  "q": "من الصحابي الوحيد الذي ذكره القرآن باسمه الصريح؟",
+  "a": "زيد بن حارثة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/زيد_بن_حارثة"
+  ],
+  "fact": "No other Companion is named in the Quran (33:37)."
+ },
+ {
+  "q": "قتل حمزة رضي الله عنه قبل إسلامه، ثم أسلم وشارك في قتل مسيلمة الكذاب. من هو؟",
+  "a": "وحشي بن حرب",
+  "src": [
+   "https://ar.wikipedia.org/wiki/وحشي_بن_حرب"
+  ],
+  "fact": "Wahshi killed Hamza and later Musaylima."
+ },
+ {
+  "q": "ملك مات بعيداً عن المدينة، فأخبر النبي ﷺ أصحابه في اليوم نفسه وصلى عليه صلاة الغائب. من هو؟",
+  "a": "النجاشي ملك الحبشة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أصحمة_النجاشي"
+  ],
+  "fact": "The Prophet prayed the funeral prayer in absentia for the Negus Ashama."
+ },
+ {
+  "q": "شاعر صدق في الاعتراف بأنه تخلّف عن تبوك بلا عذر، فقاطعه الناس خمسين ليلة ثم نزلت توبته. من هو؟",
+  "a": "كعب بن مالك",
+  "src": [
+   "https://ar.wikipedia.org/wiki/كعب_بن_مالك"
+  ],
+  "fact": "One of the three whose repentance was accepted after Tabuk."
+ },
+ {
+  "q": "صحابي حمى النبي ﷺ من السهام بيده يوم أحد حتى شُلّت. من هو؟",
+  "a": "طلحة بن عبيد الله",
+  "src": [
+   "https://ar.wikipedia.org/wiki/طلحة_بن_عبيد_الله"
+  ],
+  "fact": "Qays ibn Abi Hazim: \"I saw Talha's paralysed hand with which he protected the Prophet at Uhud.\""
+ },
+ {
+  "q": "عرض عليه أخوه الأنصاري نصف ماله، فاعتذر وقال: «دلني على السوق»، فصار من أغنى الصحابة. من هو؟",
+  "a": "عبد الرحمن بن عوف",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عبد_الرحمن_بن_عوف"
+  ],
+  "fact": "He declined half of Sa'd ibn al-Rabi's wealth and went to trade."
+ },
+ {
+  "q": "ما اسم سيف النبي ﷺ المشهور الذي غنمه يوم بدر؟",
+  "a": "ذو الفقار",
+  "src": [
+   "https://ar.wikipedia.org/wiki/ذو_الفقار"
+  ],
+  "fact": "Dhu al-Faqar belonged to al-As ibn Munabbih, killed at Badr."
+ },
+ {
+  "q": "بيت في السماء يدخله كل يوم سبعون ألف ملك، ثم لا يعودون إليه أبداً. ما اسمه؟",
+  "a": "البيت المعمور",
+  "src": [
+   "https://ar.wikipedia.org/wiki/البيت_المعمور"
+  ],
+  "fact": "Seventy thousand angels enter it daily and never return."
+ },
+ {
+  "q": "بنى ذو القرنين ردم يأجوج ومأجوج من معدنين. ما هما؟",
+  "a": "الحديد والنحاس",
+  "src": [
+   "https://ar.wikipedia.org/wiki/ذو_القرنين"
+  ],
+  "fact": "Iron blocks with molten copper poured over them."
+ },
+ {
+  "q": "كتاب «الأربعون النووية» ليس فيه أربعون حديثاً بالضبط! كم عددها فعلاً؟",
+  "a": "42 حديثاً",
+  "src": [
+   "https://ar.wikipedia.org/wiki/الأربعون_النووية"
+  ],
+  "fact": "Al-Nawawi's \"Forty\" contains 42 hadiths."
+ },
+ {
+  "q": "من الإمام من الأئمة الأربعة الذي وُلد في غزة وحفظ القرآن وعمره سبع سنين؟",
+  "a": "الإمام الشافعي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/محمد_بن_إدريس_الشافعي"
+  ],
+  "fact": "Born in Gaza in 150 AH; memorised the Quran at seven."
+ },
+ {
+  "q": "اليوم الثامن من ذي الحجة اسمه «يوم التروية». ماذا كان الحجاج يفعلون فيه حتى سُمّي بذلك؟",
+  "a": "يتزودون بالماء",
+  "src": [
+   "https://ar.wikipedia.org/wiki/يوم_التروية"
+  ],
+  "fact": "From supplying themselves with water before Mina and Arafat."
+ },
+ {
+  "q": "«أبو لهب» كنية وليست اسماً. فما اسمه الحقيقي؟",
+  "a": "عبد العزى",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أبو_لهب"
+  ],
+  "fact": "Abd al-Uzza ibn Abd al-Muttalib."
+ },
+ {
+  "q": "هذا المسجد الأندلسي بأقواسه الحمراء والبيضاء صار اليوم كاتدرائية. في أي مدينة يقع؟",
+  "a": "قرطبة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/جامع_قرطبة"
+  ],
+  "fact": "The Great Mosque of Cordoba is now a cathedral."
+ },
+ {
+  "q": "حمل صحابي أمتعة ثقيلة عن رفاقه في سفر، فلقّبه النبي ﷺ باسم وسيلة نقل. ما لقبه؟",
+  "a": "سفينة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سفينة_مولى_رسول_الله"
+  ],
+  "fact": "\"Carry, you are nothing but a ship (Safina).\""
+ },
+ {
+  "q": "يوم وفاة إبراهيم ابن النبي ﷺ حدث أمر في السماء ظنه الناس بسبب موته، فصحّح لهم النبي ﷺ. ما هو؟",
+  "a": "كسوف الشمس",
+  "src": [
+   "https://ar.wikipedia.org/wiki/صلاة_الكسوف"
+  ],
+  "fact": "The sun eclipsed the day Ibrahim died; the Prophet said it eclipses for no one's death."
+ },
+ {
+  "q": "بئر في المدينة اشتراها عثمان رضي الله عنه من ماله وجعلها سبيلاً للمسلمين. ما اسمها؟",
+  "a": "بئر رومة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/بئر_رومة"
+  ],
+  "fact": "Uthman bought Rumah well and gave it to the Muslims."
+ },
+ {
+  "q": "صحابي جعل النبي ﷺ شهادته وحده تساوي شهادة رجلين. من هو؟",
+  "a": "خزيمة بن ثابت",
+  "src": [
+   "https://ar.wikipedia.org/wiki/خزيمة_بن_ثابت"
+  ],
+  "fact": "Called Dhu al-Shahadatayn."
+ },
+ {
+  "q": "امرأة خرجت يوم أحد تسقي الجرحى، فلما اشتد القتال وقفت بالسيف تدافع عن النبي ﷺ. من هي؟",
+  "a": "أم عمارة نسيبة بنت كعب",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أم_عمارة"
+  ],
+  "fact": "Nusayba bint Ka'b fought at Uhud."
+ },
+ {
+  "q": "فارس كان إذا ربط عصابته الحمراء عرف الناس أنه سيقاتل بشدة، وهو الذي أخذ سيف النبي ﷺ يوم أحد بحقه. من هو؟",
+  "a": "أبو دجانة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أبو_دجانة"
+  ],
+  "fact": "Known by his red headband in battles."
+ },
+ {
+  "q": "يوم اليمامة طلب أن يرفعوه على ترس ويلقوه خلف أسوار الحديقة ليفتح بابها وحده! من هو؟",
+  "a": "البراء بن مالك",
+  "src": [
+   "https://ar.wikipedia.org/wiki/البراء_بن_مالك"
+  ],
+  "fact": "He was thrown into the garden on a shield and opened the gate."
+ },
+ {
+  "q": "ألفاظ الأذان رآها صحابي في منامه، فقال النبي ﷺ إنها رؤيا حق وأمر بلالاً أن يؤذن بها. من هو؟",
+  "a": "عبد الله بن زيد",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أذان"
+  ],
+  "fact": "Abdullah ibn Zayd saw the adhan in a dream."
+ },
+ {
+  "q": "يوم بدر رمى صحابي تمرات في يده وقال: «لئن حييت حتى آكلها إنها لحياة طويلة»، ثم قاتل حتى استُشهد. من هو؟",
+  "a": "عمير بن الحمام",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عمير_بن_الحمام"
+  ],
+  "fact": "Hadith of Umayr ibn al-Humam and the dates at Badr."
+ },
+ {
+  "q": "شاب طلب منه النبي ﷺ أن يتعلم لغة اليهود ليكتب رسائله، فأتقنها في نصف شهر. من هو؟",
+  "a": "زيد بن ثابت",
+  "src": [
+   "https://ar.wikipedia.org/wiki/زيد_بن_ثابت"
+  ],
+  "fact": "\"Not half a month passed before I mastered it.\""
+ },
+ {
+  "q": "تروي كتب السيرة أن رجلاً أسلم سراً يوم الأحزاب، فأوقع الشك بين قريش وبني قريظة بحيلة ذكية وفرّق حلفهم. من هو؟",
+  "a": "نعيم بن مسعود",
+  "src": [
+   "https://ar.wikipedia.org/wiki/نعيم_بن_مسعود"
+  ],
+  "fact": "The Prophet told him: \"War is deceit\", and he split the confederates."
+ },
+ {
+  "q": "صحابية دعا لها النبي ﷺ أن تكون مع الغزاة في البحر، فماتت هناك ونُسب إليها قبر في قبرص. من هي؟",
+  "a": "أم حرام بنت ملحان",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أم_حرام_بنت_ملحان"
+  ],
+  "fact": "Known as the martyr of the sea; shrine near Larnaca."
+ },
+ {
+  "q": "تروي كتب السيرة أن شاعراً خوّفته قريش من سماع النبي ﷺ حتى حشا أذنيه قطناً، ثم سمعه فأسلم ودعا قبيلته دوساً. من هو؟",
+  "a": "الطفيل بن عمرو",
+  "src": [
+   "https://ar.wikipedia.org/wiki/الطفيل_بن_عمرو_الدوسي"
+  ],
+  "fact": "He stuffed his ears with cotton (kursuf)."
+ },
+ {
+  "q": "سيد بني حنيفة أُسر ورُبط بسارية المسجد النبوي، فأُطلق بلا فدية فاغتسل وعاد وأسلم. من هو؟",
+  "a": "ثمامة بن أثال",
+  "src": [
+   "https://ar.wikipedia.org/wiki/ثمامة_بن_أثال"
+  ],
+  "fact": "Thumama, chief of Banu Hanifa, was tied to a mosque pillar."
+ },
+ {
+  "q": "قال له النبي ﷺ: «إن الله أمرني أن أقرأ عليك القرآن»، فقال: آلله سمّاني لك؟ من هو؟",
+  "a": "أبي بن كعب",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أبي_بن_كعب"
+  ],
+  "fact": "Hadith narrated by Anas about Ubayy ibn Ka'b."
+ },
+ {
+  "q": "بعد إحدى الغزوات سأل النبي ﷺ عن رجل لم يفتقده أحد، ثم قال: «هذا مني وأنا منه». من هو؟",
+  "a": "جليبيب",
+  "src": [
+   "https://ar.wikipedia.org/wiki/جليبيب"
+  ],
+  "fact": "Hadith in Sahih Muslim about Julaybib."
+ },
+ {
+  "q": "قال يوم أحد إنه يجد ريح الجنة، ولم يعرفه أحد بعد استشهاده إلا أخته من أصابعه. من هو؟",
+  "a": "أنس بن النضر",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أنس_بن_النضر"
+  ],
+  "fact": "His sister recognised him by his fingertips."
+ },
+ {
+  "q": "دليل خبير بالصحراء قاد النبي ﷺ وأبا بكر في طريق الهجرة، ولم يكن مسلماً حينها. من هو؟",
+  "a": "عبد الله بن أريقط",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عبد_الله_بن_أريقط"
+  ],
+  "fact": "Abdullah ibn Urayqit guided the Hijra."
+ },
+ {
+  "q": "ورد في الحديث الصحيح أن والد يحيى عليه السلام كان يعمل بيده. ما مهنة زكريا عليه السلام؟",
+  "a": "النجارة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/زكريا"
+  ],
+  "fact": "Zechariah was a carpenter."
+ },
+ {
+  "q": "حفيدة كان النبي ﷺ يحملها وهو يصلي، فإذا سجد وضعها. ما اسمها؟",
+  "a": "أمامة بنت أبي العاص",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أمامة_بنت_أبي_العاص"
+  ],
+  "fact": "Daughter of Zaynab bint Muhammad."
+ },
+ {
+  "q": "أي أمهات المؤمنين كانت تفتخر بأن الله زوّجها من فوق سبع سماوات؟",
+  "a": "زينب بنت جحش",
+  "src": [
+   "https://ar.wikipedia.org/wiki/زينب_بنت_جحش"
+  ],
+  "fact": "\"Your families married you off, and God married me from above seven heavens.\""
+ },
+ {
+  "q": "أي أمهات المؤمنين كانت من نسل نبي الله هارون عليه السلام؟",
+  "a": "صفية بنت حيي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/صفية_بنت_حيي"
+  ],
+  "fact": "\"My father is Aaron and my uncle is Moses.\""
+ },
+ {
+  "q": "عند أي باب يدرك عيسى عليه السلام المسيح الدجال فيقتله كما ورد في الحديث الصحيح؟",
+  "a": "باب لُدّ",
+  "src": [
+   "https://ar.wikipedia.org/wiki/المسيح_الدجال"
+  ],
+  "fact": "Jesus catches him at the gate of Ludd."
+ },
+ {
+  "q": "غزوة تقطّعت فيها أقدام الصحابة من المشي، فلفّوا عليها قطع القماش وصار ذلك اسمها. ما اسمها؟",
+  "a": "غزوة ذات الرقاع",
+  "src": [
+   "https://ar.wikipedia.org/wiki/غزوة_ذات_الرقاع"
+  ],
+  "fact": "Named after the rags wrapped on their feet."
+ },
+ {
+  "q": "تروي كتب السيرة أن غلاماً من نينوى قدّم العنب للنبي ﷺ بعد أذى أهل الطائف، وتعجّب حين سمعه يسمّي الله. ما اسمه؟",
+  "a": "عداس",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عداس"
+  ],
+  "fact": "Addas, a Christian youth from Nineveh, served him grapes."
+ },
+ {
+  "q": "قال تعالى: «ما يملكون من قطمير». القطمير شيء صغير جداً، فأين تجده؟",
+  "a": "على نواة التمر",
+  "src": [
+   "https://ar.wikipedia.org/wiki/قطمير"
+  ],
+  "fact": "Qitmir is the thin membrane between a date and its stone."
+ },
+ {
+  "q": "«وإذا العشار عُطّلت»: من هول القيامة يترك العرب أغلى أموالهم. ما العشار؟",
+  "a": "النوق الحوامل",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سورة_التكوير"
+  ],
+  "fact": "She-camels ten months pregnant, the Arabs' most prized property."
+ },
+ {
+  "q": "من نعيم الجنة «وزرابيّ مبثوثة». ما الزرابي؟",
+  "a": "السجاد",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سورة_الغاشية"
+  ],
+  "fact": "Zarabi are wide carpets."
+ },
+ {
+  "q": "مئذنة هذا الجامع يلتف طريق صعودها من الخارج كالحلزون. ما اسمها المشهور؟",
+  "a": "الملوية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra"
+  ],
+  "fact": "The Malwiya spiral minaret of Samarra."
+ },
+ {
+  "q": "أكبر مبنى طيني في العالم، ويجتمع أهل المدينة كل سنة لتلييسه من جديد. في أي دولة أفريقية يقع هذا المسجد؟",
+  "a": "مالي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+  ],
+  "fact": "The adobe mosque of Djenne is replastered at an annual festival."
+ },
+ {
+  "q": "أيام التشريق بعد عيد الأضحى، سُمّيت بذلك لأن الناس كانوا يفعلون شيئاً باللحم. ما هو؟",
+  "a": "تجفيفه في الشمس",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أيام_التشريق"
+  ],
+  "fact": "From drying strips of sacrificial meat in the sun."
+ },
+ {
+  "q": "تروي كتب السير أن صحابياً أسره الروم، فقبّل رأس ملكهم مقابل إطلاق كل أسرى المسلمين، فقبّل عمر رأسه لما عاد! من هو؟",
+  "a": "عبد الله بن حذافة السهمي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/عبد_الله_بن_حذافة_السهمي"
+  ],
+  "fact": "He kissed Caesar's head in return for freeing all Muslim prisoners."
+ },
+ {
+  "q": "صحابي عدّاء كان يسبق الخيل جرياً على قدميه، واسترد إبل النبي ﷺ من اللصوص وحده. من هو؟",
+  "a": "سلمة بن الأكوع",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سلمة_بن_الأكوع"
+  ],
+  "fact": "\"The best of our foot soldiers is Salama.\""
+ },
+ {
+  "q": "صحابي أعمى نزلت فيه بداية سورة «عبس» كما ذكر المفسرون، وكان يؤذن للنبي ﷺ. من هو؟",
+  "a": "عبد الله بن أم مكتوم",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%A3%D9%85_%D9%85%D9%83%D8%AA%D9%88%D9%85"
+  ],
+  "fact": "Blind companion about whom Surat Abasa was revealed"
+ },
+ {
+  "q": "صحابي قال النبي ﷺ إن عرش الرحمن اهتز لموته، وكان سيد الأوس. من هو؟",
+  "a": "سعد بن معاذ",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF_%D8%A8%D9%86_%D9%85%D8%B9%D8%A7%D8%B0"
+  ],
+  "fact": "The Throne shook at his death"
+ },
+ {
+  "q": "صحابي أخبره النبي ﷺ سراً بأسماء المنافقين، فلُقّب «صاحب السر». من هو؟",
+  "a": "حذيفة بن اليمان",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AD%D8%B0%D9%8A%D9%81%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D9%8A%D9%85%D8%A7%D9%86"
+  ],
+  "fact": "Known as the keeper of the secret of the Prophet"
+ },
+ {
+  "q": "أُعيد إلى قريش بعد صلح الحديبية فهرب، ثم أقام على طريق قوافلها ومعه عشرات المسلمين حتى ضاقت بهم. من هو؟",
+  "a": "أبو بصير",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D8%B5%D9%8A%D8%B1"
+  ],
+  "fact": "Settled at al-Is on the Meccan trade route with some 60-70 Muslims after Hudaybiyya"
+ },
+ {
+  "q": "أراد المشركون أخذ رأس الصحابي عاصم بن ثابت بعد استشهاده، فحماه الله بحشرات أبعدتهم عنه. ما هي؟",
+  "a": "الدبابير",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B5%D9%85_%D8%A8%D9%86_%D8%AB%D8%A7%D8%A8%D8%AA"
+  ],
+  "fact": "A swarm of hornets (al-dabr) protected his body"
+ },
+ {
+  "q": "أسير عند قريش طلب أن يصلي ركعتين قبل قتله، فصار أول من سنّ ذلك. من هو؟",
+  "a": "خبيب بن عدي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D9%8A%D8%A8_%D8%A8%D9%86_%D8%B9%D8%AF%D9%8A"
+  ],
+  "fact": "First to establish praying two rakahs before being killed in captivity"
+ },
+ {
+  "q": "صحابي كتب إلى قريش سراً يحذرها قبل فتح مكة، فأُدركت المرأة والرسالة مخبأة في شعرها. من هو؟",
+  "a": "حاطب بن أبي بلتعة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%B7%D8%A8_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%A8%D9%84%D8%AA%D8%B9%D8%A9"
+  ],
+  "fact": "Letter to Quraysh was taken out of the woman's hair"
+ },
+ {
+  "q": "خرج عريساً إلى معركة أحد على عجل قبل أن يغتسل فاستُشهد، ولُقّب «غسيل الملائكة». من هو؟",
+  "a": "حنظلة بن أبي عامر",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AD%D9%86%D8%B8%D9%84%D8%A9_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B9%D8%A7%D9%85%D8%B1"
+  ],
+  "fact": "Called the one washed by the angels, killed at Uhud"
+ },
+ {
+  "q": "سنة قحط شديد في خلافة عمر رضي الله عنه، اسودّت فيها الأرض حتى صارت كلون ما تتركه النار. ما اسمها؟",
+  "a": "عام الرمادة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D8%A9"
+  ],
+  "fact": "Drought year named because the land turned black like ash"
+ },
+ {
+  "q": "ما السورة الوحيدة التي يرد لفظ الجلالة «الله» في كل آية من آياتها؟",
+  "a": "المجادلة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%AF%D9%84%D8%A9"
+  ],
+  "fact": "The only surah in which the name Allah occurs in every verse"
  }
 ]

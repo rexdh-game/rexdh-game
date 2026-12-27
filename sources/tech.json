@@ -1,27 +1,722 @@
 [
  {
-  "q": "العصفور الأزرق في شعار تويتر القديم كان له اسم مأخوذ من لاعب كرة سلة أمريكي. ما اسمه؟",
-  "a": "لاري (Larry)",
+  "q": "عام 1947 تعطل حاسوب في جامعة هارفارد، فوجدوا «خللاً» حقيقياً عالقاً بداخله! ما هو؟",
+  "a": "عثّة (حشرة)",
   "src": [
-   "https://sports.yahoo.com/twitter-logo-named-larry-bird-005145351.html",
-   "https://nesn.com/2011/08/twitter-co-founder-biz-stone-confirms-logos-bird-named-larry-after-larry-bird/"
+   "https://en.wikipedia.org/wiki/Software_bug"
   ],
-  "fact": "Twitter co-founder Biz Stone confirmed in 2011 that the logo bird is named Larry after Larry Bird."
+  "fact": "A dead moth was removed from the Harvard Mark II and taped in its log"
  },
  {
-  "q": "ما التقنية التي يتكوّن شعارها من حرفين رونيّين قديمين هما الحرفان الأولان من اسم ملك دنماركي ولقبه؟",
-  "a": "بلوتوث (Bluetooth)",
-  "src": [
-   "https://en.wikipedia.org/wiki/Bluetooth"
-  ],
-  "fact": "The Bluetooth logo is a bind rune merging the runes for the initials of Danish king Harald Bluetooth."
- },
- {
-  "q": "في أي مكان صُوّر أول فيديو رُفع على يوتيوب عام 2005؟",
-  "a": "حديقة حيوان",
+  "q": "أول فيديو رُفع على يوتيوب مدته 19 ثانية فقط. أين صُوّر؟",
+  "a": "في حديقة حيوان",
   "src": [
    "https://en.wikipedia.org/wiki/Me_at_the_zoo"
   ],
-  "fact": "\"Me at the zoo\", filmed at the San Diego Zoo and uploaded 23 April 2005, shows co-founder Jawed Karim by the elephants."
+  "fact": "\"Me at the zoo\" shows Jawed Karim at the San Diego Zoo"
+ },
+ {
+  "q": "تقنية في جوالك تحمل لقب ملك من عصر الفايكنج عاش قبل أكثر من ألف سنة! ما هي؟",
+  "a": "بلوتوث",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bluetooth"
+  ],
+  "fact": "Bluetooth is named after the 10th-century Viking king Harald Bluetooth"
+ },
+ {
+  "q": "قبل الجوالات بأكثر من قرن، بدأت شركة نوكيا كمصنع. ماذا كانت تصنع؟",
+  "a": "الورق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nokia"
+  ],
+  "fact": "Nokia was established as a pulp mill in 1865"
+ },
+ {
+  "q": "رمز كان مهملاً في لوحة المفاتيح، فاختاره راي توملينسون ليفصل اسمك عن عنوانك في الإيميل. ما هو؟",
+  "a": "@",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ray_Tomlinson"
+  ],
+  "fact": "Tomlinson used the @ sign to separate the user name from the machine name"
+ },
+ {
+  "q": "ترتيب حروف QWERTY في لوحة مفاتيحك أقدم من الحواسيب بكثير. لأي جهاز صُمم أصلاً؟",
+  "a": "الآلة الكاتبة",
+  "src": [
+   "https://en.wikipedia.org/wiki/QWERTY"
+  ],
+  "fact": "QWERTY is based on the layout of the Sholes and Glidden typewriter"
+ },
+ {
+  "q": "دفع مبرمج أمريكي 10 آلاف بيتكوين عام 2010 في أشهر صفقة ندم! ماذا اشترى؟",
+  "a": "بيتزا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bitcoin"
+  ],
+  "fact": "Laszlo Hanyecz bought two pizzas for 10,000 bitcoins"
+ },
+ {
+  "q": "ظلت إصدارات أندرويد لسنوات تحمل أسماء طريفة مثل «كب كيك». ما الذي كانت تُسمى عليه؟",
+  "a": "الحلويات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Android_version_history"
+  ],
+  "fact": "Android releases used a confectionery-themed naming scheme starting with Cupcake"
+ },
+ {
+  "q": "أي لغة برمجة مشهورة سمّاها أصحابها على نوع من القهوة؟",
+  "a": "جافا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Java_(programming_language)"
+  ],
+  "fact": "Renamed Java, from Java coffee, a type of coffee from Indonesia"
+ },
+ {
+  "q": "عام 2000 أصاب فيروس ملايين الحواسيب، لأن الناس فتحوا مرفقاً في الإيميل ظنوه شيئاً لطيفاً. ماذا ظنوه؟",
+  "a": "رسالة حب",
+  "src": [
+   "https://en.wikipedia.org/wiki/ILOVEYOU"
+  ],
+  "fact": "The ILOVEYOU worm spread as an email attachment posing as a love letter"
+ },
+ {
+  "q": "كلمة «إيموجي» ليست من emotion الإنجليزية كما يظن الناس. من أي لغة جاءت؟",
+  "a": "اليابانية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emoji"
+  ],
+  "fact": "The word emoji comes from Japanese e (picture) + moji (character)"
+ },
+ {
+  "q": "زر «حفظ» في البرامج مرسوم على شكل شيء لم يعد أحد يستخدمه. ما هو؟",
+  "a": "القرص المرن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Floppy_disk"
+  ],
+  "fact": "Programs still use save icons that look like floppy disks"
+ },
+ {
+  "q": "ماذا نسمي الحالة التي يخترع فيها الذكاء الاصطناعي معلومة غلط ويقولها بكل ثقة؟",
+  "a": "الهلوسة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"
+  ],
+  "fact": "An AI hallucination is false or misleading information presented as fact"
+ },
+ {
+  "q": "ما اسم الروبوت الذي حصل على الجنسية السعودية عام 2017؟",
+  "a": "صوفيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sophia_(robot)"
+  ],
+  "fact": "In October 2017 Sophia was granted Saudi Arabian citizenship"
+ },
+ {
+  "q": "كابلات ضخمة تنقل الإنترنت بين القارات، وأغلب الناس لا يعرفون بوجودها. أين مُدّت؟",
+  "a": "في قاع البحر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+  ],
+  "fact": "Submarine cables laid on the seabed carry data between continents"
+ },
+ {
+  "q": "عملة رقمية بدأت كمزحة وعليها وجه كلب، ثم اشتهرت في العالم كله. ما هي؟",
+  "a": "دوجكوين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dogecoin"
+  ],
+  "fact": "Two engineers created Dogecoin as a joke"
+ },
+ {
+  "q": "كان «كليبي» مساعداً مزعجاً يقفز لك في برنامج وورد القديم. ما الشيء الذي كان على شكله؟",
+  "a": "مشبك ورق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Office_Assistant"
+  ],
+  "fact": "The best-known Office Assistant was a paperclip nicknamed Clippy"
+ },
+ {
+  "q": "نوع من الصور المتحركة ما زال الناس يتخانقون على طريقة نطق اسمه! ما هو؟",
+  "a": "GIF",
+  "src": [
+   "https://en.wikipedia.org/wiki/GIF"
+  ],
+  "fact": "The pronunciation of GIF is famously disputed"
+ },
+ {
+  "q": "منعت شركات الطيران هذا الجوال من الطائرات عام 2016 لأن بطاريته كانت تشتعل. ما هو؟",
+  "a": "جالكسي نوت 7",
+  "src": [
+   "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7"
+  ],
+  "fact": "The Note 7 could catch fire and was prohibited by many airlines"
+ },
+ {
+  "q": "ما اللقب المرعب للشاشة التي تظهر لك فجأة لما ينهار ويندوز؟",
+  "a": "شاشة الموت الزرقاء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Blue_screen_of_death"
+  ],
+  "fact": "The blue screen of death is Windows's critical error screen"
+ },
+ {
+  "q": "اقترحها مستخدم في تغريدة عام 2007 ولم يسجل براءة اختراعها، واليوم يستخدمها الجميع. ما هي؟",
+  "a": "الهاشتاق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hashtag"
+  ],
+  "fact": "Chris Messina proposed hashtags in a 2007 tweet and did not patent the idea"
+ },
+ {
+  "q": "كلمة «Algorithm» التي تحدد ماذا يظهر لك في تيك توك، أصلها اسم عالم مسلم. من هو؟",
+  "a": "الخوارزمي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Algorithm"
+  ],
+  "fact": "The word algorithm derives from the name of al-Khwarizmi"
+ },
+ {
+  "q": "كسل باحثو كامبريدج عن المشي للمطبخ، فركّبوا أول كاميرا ويب في التاريخ. ماذا كانت تراقب؟",
+  "a": "إبريق القهوة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+  ],
+  "fact": "The predecessor of the webcam watched a coffee pot at Cambridge"
+ },
+ {
+  "q": "من أي مادة كان هيكل أول فأرة حاسوب صنعها دوغلاس إنغلبارت؟",
+  "a": "الخشب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+  ],
+  "fact": "Engelbart's patented mouse was a wooden shell with two metal wheels"
+ },
+ {
+  "q": "كم كان الراتب السنوي الرسمي لستيف جوبز بعد عودته لقيادة آبل؟",
+  "a": "دولار واحد",
+  "src": [
+   "https://en.wikipedia.org/wiki/One-dollar_salary"
+  ],
+  "fact": "Steve Jobs (Apple) is listed among executives with a one-dollar salary"
+ },
+ {
+  "q": "قبل تأسيس «علي بابا»، تقدم 24 شخصاً لوظيفة في مطعم، فقبلوا 23 ورفضوا جاك ما وحده! ما المطعم؟",
+  "a": "كنتاكي (KFC)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jack_Ma"
+  ],
+  "fact": "Ma said 24 applied to KFC, 23 were accepted and he was the only one rejected"
+ },
+ {
+  "q": "لعبة السوليتير القديمة في ويندوز كانت تدرّب الناس بدون ما ينتبهون على جهاز جديد. ما هو؟",
+  "a": "الفأرة (الماوس)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Microsoft_Solitaire"
+  ],
+  "fact": "Solitaire helped familiarise users with the mouse and drag-and-drop"
+ },
+ {
+  "q": "نصيحة حقيقية للمبرمجين: إذا علقت في مشكلة، اشرح الكود بصوت عالٍ للعبة على مكتبك! ما اللعبة المشهورة؟",
+  "a": "بطة مطاطية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rubber_duck_debugging"
+  ],
+  "fact": "Rubber duck debugging: explaining code to a rubber duck to find bugs"
+ },
+ {
+  "q": "تضغط رابطاً مهماً فتفتح لك أغنية ريك آستلي بدل الموضوع! ما اسم هذا المقلب؟",
+  "a": "الريك رول",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rickrolling"
+  ],
+  "fact": "Rickrolling is a prank using Rick Astley's Never Gonna Give You Up"
+ },
+ {
+  "q": "من أين أخذت حواسيب «ماكنتوش» اسمها؟",
+  "a": "نوع من التفاح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Macintosh"
+  ],
+  "fact": "The name is a reference to the McIntosh apple"
+ },
+ {
+  "q": "اسم جوجل تحريف لكلمة تعني رقماً ضخماً: واحد وبعده أصفار كثيرة. كم صفراً؟",
+  "a": "100",
+  "src": [
+   "https://en.wikipedia.org/wiki/Googol"
+  ],
+  "fact": "Google is a misspelling of googol, the number 10^100"
+ },
+ {
+  "q": "بدأت سامسونج عام 1938 كمتجر بعيد جداً عن الإلكترونيات. ماذا كانت تبيع؟",
+  "a": "سمك مجفف ونودلز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Samsung"
+  ],
+  "fact": "Samsung began as a trading company dealing in dried fish, groceries and noodles"
+ },
+ {
+  "q": "قبل البلايستيشن والتلفزيونات بسنين، كان أول منتج لسوني جهاز مطبخ. ماذا يطبخ؟",
+  "a": "الأرز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sony"
+  ],
+  "fact": "Sony's first product was an electric rice cooker in the late 1940s"
+ },
+ {
+  "q": "أول رسالة نصية SMS أُرسلت في ديسمبر 1992 وكانت كلمتين فقط. ماذا قالت؟",
+  "a": "Merry Christmas",
+  "src": [
+   "https://en.wikipedia.org/wiki/SMS"
+  ],
+  "fact": "Neil Papworth sent \"Merry Christmas\" on 3 December 1992"
+ },
+ {
+  "q": "عام 1982 اقترح عالم حاسوب الوجه ‎:-)‎ ليعرف القراء أن الكلام المكتوب شيء معين. ما هو؟",
+  "a": "مزحة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emoticon"
+  ],
+  "fact": "Scott Fahlman proposed :-) as a joke marker"
+ },
+ {
+  "q": "أول قطعة بيعت على موقع eBay كانت خربانة، ومع ذلك اشتراها شخص يجمع الخربان! ما هي؟",
+  "a": "مؤشر ليزر",
+  "src": [
+   "https://en.wikipedia.org/wiki/EBay"
+  ],
+  "fact": "eBay's first sale was a broken laser pointer for $14.83"
+ },
+ {
+  "q": "باع رونالد وين، الشريك الثالث المنسي في تأسيس آبل، حصته بعد أيام. بكم دولار؟",
+  "a": "800 دولار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ronald_Wayne"
+  ],
+  "fact": "Wayne was paid $800 for relinquishing his stake in Apple"
+ },
+ {
+  "q": "قبل أن يصير نظاماً للجوالات، كان أندرويد مخططاً لجهاز آخر. ما هو؟",
+  "a": "الكاميرات الرقمية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Android_(operating_system)"
+  ],
+  "fact": "Android began as an operating system for digital cameras"
+ },
+ {
+  "q": "لما كنت تكتب كلمات «أنا لست روبوت» المشوّهة، كنت تعمل مجاناً في مشروع ضخم! ماذا كنت تساعد في تحويله إلى نص رقمي؟",
+  "a": "الكتب القديمة",
+  "src": [
+   "https://en.wikipedia.org/wiki/ReCAPTCHA"
+  ],
+  "fact": "The first reCAPTCHA helped digitize books that computers could not read"
+ },
+ {
+  "q": "رسائل «السبام» المزعجة أخذت اسمها من منتج في السوبرماركت. ما نوعه؟",
+  "a": "لحم معلّب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Spamming"
+  ],
+  "fact": "Spam is named after the luncheon meat, by way of a Monty Python sketch"
+ },
+ {
+  "q": "لغة «بايثون» لم تُسمَّ على الثعبان كما يظن الجميع! على ماذا سُميت؟",
+  "a": "برنامج كوميدي بريطاني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Python_(programming_language)"
+  ],
+  "fact": "Named after the British comedy series Monty Python's Flying Circus"
+ },
+ {
+  "q": "شاركت هيدي لامار في ابتكار تقنية «القفز بين الترددات» التي استُخدمت لاحقاً في الاتصالات. بماذا كانت مشهورة؟",
+  "a": "التمثيل في هوليوود",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+  ],
+  "fact": "Actress Hedy Lamarr co-patented a frequency-hopping radio guidance system"
+ },
+ {
+  "q": "في أول مكالمة علنية بجوال محمول عام 1973، بمن اتصل مخترعه مارتن كوبر ليغيظه؟",
+  "a": "منافسه في شركة أخرى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)"
+  ],
+  "fact": "Cooper dialed his chief competitor, Joel Engel at AT&T"
+ },
+ {
+  "q": "أول رسالة على شبكة أربانت، جدة الإنترنت، كان مفروضاً أن تكون LOGIN لكن الجهاز انهار. ماذا وصل منها؟",
+  "a": "LO",
+  "src": [
+   "https://en.wikipedia.org/wiki/ARPANET"
+  ],
+  "fact": "The system crashed after Kline typed the first two characters of \"login\""
+ },
+ {
+  "q": "الهاكر الشرير يسمى «قبعة سوداء» والطيب «قبعة بيضاء». من أي نوع أفلام جاءت الفكرة؟",
+  "a": "أفلام الكاوبوي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Black_hat_(computer_security)"
+  ],
+  "fact": "From 1950s westerns in which bad guys wore black hats and heroes white ones"
+ },
+ {
+  "q": "في 2015 لم تختر قواميس أكسفورد كلمة لتكون «كلمة السنة»، بل إيموجي! أي إيموجي؟",
+  "a": "وجه دموع الضحك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Face_with_Tears_of_Joy_emoji"
+  ],
+  "fact": "Oxford Dictionaries' Word of the Year 2015 was the Face with Tears of Joy emoji"
+ },
+ {
+  "q": "برمج الحاسوب العملاق «إنياك» في الأربعينات 6 أشخاص، ونُسيت أسماؤهم عقوداً. ما المشترك بينهم؟",
+  "a": "كلهم نساء",
+  "src": [
+   "https://en.wikipedia.org/wiki/ENIAC"
+  ],
+  "fact": "ENIAC's six primary programmers were women, forgotten for decades"
+ },
+ {
+  "q": "في القرن الثامن عشر أبهرت أوروبا آلة تلعب الشطرنج وحدها وتهزم الكبار. ما سرها؟",
+  "a": "رجل مختبئ بداخلها",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mechanical_Turk"
+  ],
+  "fact": "A chess master hidden inside operated the Mechanical Turk"
+ },
+ {
+  "q": "في كذبة أبريل عام 1990 نُشرت وثيقة تقنية ساخرة تشرح نقل بيانات الإنترنت بطريقة غريبة. بماذا؟",
+  "a": "الحمام الزاجل",
+  "src": [
+   "https://en.wikipedia.org/wiki/IP_over_Avian_Carriers"
+  ],
+  "fact": "IP over Avian Carriers is an April Fools' proposal using homing pigeons"
+ },
+ {
+  "q": "اخترع مهندس شاب أول كاميرا رقمية محمولة عام 1975 وهو يعمل في شركة قتلتها الكاميرات الرقمية لاحقاً! ما الشركة؟",
+  "a": "كوداك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kodak"
+  ],
+  "fact": "Steven Sasson built the first handheld digital camera prototype at Kodak in 1975"
+ },
+ {
+  "q": "لاري بيج، أحد مؤسسي جوجل، صنع أيام الجامعة طابعة شغالة من لعبة أطفال. ما هي؟",
+  "a": "ليغو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Larry_Page"
+  ],
+  "fact": "Page created an inkjet printer made of Lego bricks at the University of Michigan"
+ },
+ {
+  "q": "خلفية ويندوز إكس بي، التل الأخضر والسماء الزرقاء، صورة حقيقية! في أي ولاية أمريكية التُقطت؟",
+  "a": "كاليفورنيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bliss_(photograph)"
+  ],
+  "fact": "Bliss was photographed in Sonoma County, California"
+ },
+ {
+  "q": "تدين للعالم لاري تيسلر بأمر تستخدمه يومياً في كل واجب مدرسي ورسالة! ماذا ابتكر؟",
+  "a": "النسخ واللصق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Larry_Tesler"
+  ],
+  "fact": "Tesler is known for cut, copy and paste"
+ },
+ {
+  "q": "مبتكر لينكس اختار حيواناً تميمة لنظامه، ويمزح أن واحداً منه عضّه في حديقة بأستراليا. ما الحيوان؟",
+  "a": "البطريق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tux_(mascot)"
+  ],
+  "fact": "Linus Torvalds mentioned being bitten by a penguin at a zoo in Canberra"
+ },
+ {
+  "q": "متصفح «فايرفوكس» معناه الحرفي ثعلب النار، لكنه لقب حيوان آخر. ما هو؟",
+  "a": "الباندا الأحمر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Firefox"
+  ],
+  "fact": "The name was derived from a nickname of the red panda"
+ },
+ {
+  "q": "كلمة «ويكي» في ويكيبيديا من لغة سكان هاواي. ما معناها؟",
+  "a": "سريع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wiki"
+  ],
+  "fact": "Wiki is a Hawaiian word meaning quick"
+ },
+ {
+  "q": "القناع المبتسم الذي اشتهر مع هاكرز «أنونيموس» يمثل رجلاً حقيقياً من التاريخ الإنجليزي. من هو؟",
+  "a": "غاي فوكس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Guy_Fawkes_mask"
+  ],
+  "fact": "The Guy Fawkes mask became a symbol for the hacktivist group Anonymous"
+ },
+ {
+  "q": "خاف العالم من انهيار الحواسيب ليلة رأس سنة 2000. ما السبب البسيط؟",
+  "a": "كتابة السنة برقمين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Year_2000_problem"
+  ],
+  "fact": "Many programs stored years with only two digits, making 2000 look like 1900"
+ },
+ {
+  "q": "حاسوب من IBM صدم العالم عام 1997 حين هزم بطل الشطرنج كاسباروف. ما اسمه؟",
+  "a": "ديب بلو (Deep Blue)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
+  ],
+  "fact": "An upgraded Deep Blue beat Garry Kasparov in the 1997 rematch"
+ },
+ {
+  "q": "صممها مهندس في IBM لتحتاج يدين حتى لا تضغطها بالغلط فيُعاد تشغيل الجهاز. ما هذه الأزرار الثلاثة؟",
+  "a": "Ctrl + Alt + Delete",
+  "src": [
+   "https://en.wikipedia.org/wiki/Control-Alt-Delete"
+  ],
+  "fact": "David Bradley designed it for soft reboot after finding Ctrl+Alt+Esc too easy to hit by accident"
+ },
+ {
+  "q": "قبل أن يصير اسمه جوجل، كان لمحرك البحث اسم غريب له علاقة بالمساج! ما هو؟",
+  "a": "باك رب (BackRub)",
+  "src": [
+   "https://en.wikipedia.org/wiki/History_of_Google"
+  ],
+  "fact": "Page and Brin's search engine was first known as BackRub (1996)"
+ },
+ {
+  "q": "في الستينات فضفض الناس لأول روبوت محادثة شهير، وكان يقلد طبيباً نفسياً. ما اسمه؟",
+  "a": "إليزا (ELIZA)",
+  "src": [
+   "https://en.wikipedia.org/wiki/ELIZA"
+  ],
+  "fact": "ELIZA's DOCTOR script simulated a Rogerian psychotherapist"
+ },
+ {
+  "q": "قبل الآيفون بأكثر من 10 سنوات، صنعت IBM جوالاً بشاشة لمس يوصف بأنه أول هاتف ذكي. ما اسمه؟",
+  "a": "سايمون (Simon)",
+  "src": [
+   "https://en.wikipedia.org/wiki/IBM_Simon"
+  ],
+  "fact": "The IBM Simon has retrospectively been called the first true smartphone"
+ },
+ {
+  "q": "أول نطاق ‎.com‎ في التاريخ سُجل عام 1985 لشركة حواسيب لا يعرفها أغلب الناس. ما اسمها؟",
+  "a": "سيمبوليكس (Symbolics)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Symbolics"
+  ],
+  "fact": "symbolics.com, registered 15 March 1985, was the first .com domain"
+ },
+ {
+  "q": "آدا لافليس، التي توصف بأول مبرمجة في التاريخ، كان أبوها مشهوراً بشيء بعيد عن الأرقام. من هو؟",
+  "a": "الشاعر اللورد بايرون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ada_Lovelace"
+  ],
+  "fact": "Ada Lovelace, born Augusta Ada Byron, was the daughter of poet Lord Byron"
+ },
+ {
+  "q": "من أوائل البرامج التي تنقلت بين الحواسيب، وكان يكتب: «أمسكني إن استطعت!». ما اسمه؟",
+  "a": "كريبر (Creeper)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Creeper_and_Reaper"
+  ],
+  "fact": "Creeper printed \"I'M THE CREEPER : CATCH ME IF YOU CAN\""
+ },
+ {
+  "q": "اكتُشفت عام 2010 دودة إلكترونية تستهدف أجهزة الطرد المركزي في المصانع لا الحواسيب المنزلية. ما اسمها؟",
+  "a": "ستكسنت (Stuxnet)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Stuxnet"
+  ],
+  "fact": "Stuxnet targeted industrial control systems including gas centrifuges"
+ },
+ {
+  "q": "أوقف الشاب ماركوس هاتشينز هجوم الفدية «واناكراي» عام 2017 بحركة بسيطة. ماذا فعل؟",
+  "a": "سجّل اسم موقع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Marcus_Hutchins"
+  ],
+  "fact": "Hutchins found an odd domain in WannaCry's code; registering it acted as a kill switch"
+ },
+ {
+  "q": "عام 1988 عطّل طالب جزءاً كبيراً من الإنترنت بدودة أطلقها، فحملت اسم عائلته. ما اسمها؟",
+  "a": "دودة موريس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Morris_worm"
+  ],
+  "fact": "The 1988 worm was written by Robert Tappan Morris"
+ },
+ {
+  "q": "هاكر أمريكي أقنع المسؤولون القاضي بأنه قد يشعل حرباً نووية بالتصفير في هاتف عمومي! من هو؟",
+  "a": "كيفن ميتنيك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kevin_Mitnick"
+  ],
+  "fact": "Officials convinced a judge Mitnick could \"start a nuclear war by whistling into a pay phone\""
+ },
+ {
+  "q": "صورة شهيرة لمبرمجة تقف بجانب كومة أوراق بطولها، وهي كود رحلة أبولو إلى القمر. من هي؟",
+  "a": "مارغريت هاميلتون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)"
+  ],
+  "fact": "Hamilton in 1969 standing next to listings of the Apollo guidance software"
+ },
+ {
+  "q": "عام 2011 كانت امرأة تحفر بحثاً عن خردة، فقطعت الإنترنت عن دولة كاملة تقريباً! ما الدولة؟",
+  "a": "أرمينيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Internet_outage"
+  ],
+  "fact": "A woman digging for scrap metal severed most connectivity for Armenia in 2011"
+ },
+ {
+  "q": "الخطأ 418 على الإنترنت مزحة من المبرمجين. إذا طلبت منه قهوة، ماذا يقول لك الجهاز إنه؟",
+  "a": "إبريق شاي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol"
+  ],
+  "fact": "Error 418 \"I'm a teapot\" comes from an April Fools' protocol"
+ },
+ {
+  "q": "رفعت مغنية قضية لإخفاء صورة بيتها، فشاهدها مئات الآلاف! أي مغنية سُمي هذا «التأثير» باسمها؟",
+  "a": "باربرا سترايساند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Streisand_effect"
+  ],
+  "fact": "Streisand's 2003 lawsuit led more than 420,000 people to view the photo"
+ },
+ {
+  "q": "أول خادم ويب في العالم كان جهازاً من شركة أسسها ستيف جوبز بعد خروجه من آبل. ما الشركة؟",
+  "a": "نكست (NeXT)",
+  "src": [
+   "https://en.wikipedia.org/wiki/NeXT_Computer"
+  ],
+  "fact": "A NeXTcube was used by Tim Berners-Lee as the first web server"
+ },
+ {
+  "q": "اختير اسم بريد «هوتميل» لأن حروفه تخفي اختصاراً تقنياً. ما هو؟",
+  "a": "HTML",
+  "src": [
+   "https://en.wikipedia.org/wiki/Outlook.com"
+  ],
+  "fact": "\"Hotmail\" was chosen as it included the letters HTML, stylised HoTMaiL"
+ },
+ {
+  "q": "كلمة «روبوت» ظهرت أول مرة في مسرحية تشيكية. ما معنى أصلها؟",
+  "a": "العمل القسري",
+  "src": [
+   "https://en.wikipedia.org/wiki/Robot"
+  ],
+  "fact": "From Czech robota, forced labour, used in Karel Čapek's play R.U.R."
+ },
+ {
+  "q": "وعدت إليزابيث هولمز بفحوصات كاملة من قطرات دم قليلة، ثم انكشف الاحتيال وأُدينت. ما اسم شركتها؟",
+  "a": "ثيرانوس (Theranos)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Theranos"
+  ],
+  "fact": "Theranos, founded by Elizabeth Holmes, collapsed; she was convicted in January 2022"
+ },
+ {
+  "q": "بين 2012 و2014 ظهرت ألغاز إنترنت غامضة تبحث عن «أذكياء»، ولم يُعرف أصحابها. ما الاسم الذي وقّعت به؟",
+  "a": "سيكادا 3301",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cicada_3301"
+  ],
+  "fact": "Cicada 3301 posted puzzles from 2012 to 2014 to recruit intelligent individuals"
+ },
+ {
+  "q": "أطلقت مايكروسوفت روبوت محادثة على تويتر عام 2016، فعلّمه الناس الكلام السيئ وأُغلق بعد 16 ساعة. ما اسمه؟",
+  "a": "تاي (Tay)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tay_(chatbot)"
+  ],
+  "fact": "Microsoft shut Tay down 16 hours after launch because of offensive tweets"
+ },
+ {
+  "q": "جهاز يوناني قديم بتروس معقدة وُجد في حطام سفينة، ويوصف بأقدم حاسوب في العالم. ما اسمه؟",
+  "a": "آلية أنتيكيثيرا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  ],
+  "fact": "Retrieved in 1901 from a shipwreck off the Greek island Antikythera"
+ },
+ {
+  "q": "قبل الحواسيب بأكثر من قرن، كانت آلة جاكار «تُبرمج» ببطاقات مثقبة. ماذا كانت تصنع؟",
+  "a": "النسيج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jacquard_machine"
+  ],
+  "fact": "The Jacquard loom used punched cards to weave patterns and inspired Babbage"
+ },
+ {
+  "q": "شارك إيلون ماسك عام 1999 في تأسيس بنك على الإنترنت صار لاحقاً PayPal، وظل يعشق اسمه. ماذا كان الاسم؟",
+  "a": "X.com",
+  "src": [
+   "https://en.wikipedia.org/wiki/X.com_(bank)"
+  ],
+  "fact": "X.com merged with Confinity, eventually forming PayPal"
+ },
+ {
+  "q": "أول اسم اختاره جيف بيزوس لأمازون كان كلمة سحرية مختصرة. ما هو؟",
+  "a": "كادابرا (Cadabra)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Amazon_(company)"
+  ],
+  "fact": "Amazon was founded in 1994 as \"Cadabra\""
+ },
+ {
+  "q": "ما الجائزة التي تلقب بـ«نوبل الحوسبة»، وتحمل اسم عالم ساعد في كسر شيفرات الألمان؟",
+  "a": "جائزة تورينغ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Turing_Award"
+  ],
+  "fact": "The Turing Award is often called the \"Nobel Prize in Computing\""
+ },
+ {
+  "q": "في اسم ChatGPT، حرف T يشير إلى نوع الشبكة العصبية التي بُني عليها. ما الكلمة؟",
+  "a": "Transformer",
+  "src": [
+   "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer"
+  ],
+  "fact": "GPT stands for generative pre-trained transformer"
+ },
+ {
+  "q": "توقع أحد مؤسسي إنتل أن يتضاعف عدد الترانزستورات في الشريحة كل سنتين تقريباً. ما اسم هذا القانون؟",
+  "a": "قانون مور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Moore's_law"
+  ],
+  "fact": "Moore's law observes transistor counts doubling about every two years"
+ },
+ {
+  "q": "ما البرنامج الذي هزم الكوري لي سيدول عام 2016 في لعبة «غو»، وكان الخبراء يظنون ذلك بعيداً؟",
+  "a": "ألفا غو (AlphaGo)",
+  "src": [
+   "https://en.wikipedia.org/wiki/AlphaGo"
+  ],
+  "fact": "AlphaGo beat Lee Sedol in a five-game match in March 2016"
+ },
+ {
+  "q": "أول فيروس لحواسيب IBM الشخصية كتبه أخوان عام 1986، وتركا بداخله عنوانهما ورقم هاتفهما! من أي دولة هما؟",
+  "a": "باكستان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Brain_(computer_virus)"
+  ],
+  "fact": "Brain, by brothers Basit and Amjad Farooq Alvi of Lahore, Pakistan, contained their address and phone numbers"
+ },
+ {
+  "q": "في الستينات اكتشف الهواة أن صفارة لعبة تخدع شبكة الهاتف فيتصلون مجاناً! مع أي منتج كانت توزع؟",
+  "a": "حبوب الإفطار",
+  "src": [
+   "https://en.wikipedia.org/wiki/John_Draper"
+  ],
+  "fact": "John \"Captain Crunch\" Draper is linked to the 2600 Hz Cap'n Crunch cereal whistle"
  }
 ]

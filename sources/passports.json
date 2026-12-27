@@ -958,5 +958,437 @@
   "vis": "img/passports/liechtenstein.jpg",
   "license": "Public domain",
   "author": "Government of Liechenstein"
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "الأردن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Jordan"
+  ],
+  "fact": "Royal arms of Jordan: Hashemite crown, mantle, eagle on a globe."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ألمانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/German_passport"
+  ],
+  "fact": "Burgundy cover with the German eagle."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "فرنسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/French_passport"
+  ],
+  "fact": "French passport cover with the RF fasces emblem."
+ },
+ {
+  "q": "في شعار هذا الجواز كف اليد «الخميسة» تحت شمس تشرق خلف الجبال. لأي دولة؟",
+  "a": "الجزائر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Algeria"
+  ],
+  "fact": "Hand of Fatima in front of the Atlas Mountains below a rising sun."
+ },
+ {
+  "q": "نسر برأسين يمسك الصولجان والكرة الملكية. جواز سفر أي دولة هذا؟",
+  "a": "روسيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Russia"
+  ],
+  "fact": "Double-headed eagle with sceptre and orb."
+ },
+ {
+  "q": "نجمة فوق ترس صناعي بين غصني زيتون وبلوط. جواز سفر أي دولة هذا؟",
+  "a": "إيطاليا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Italy"
+  ],
+  "fact": "Star on a cogwheel between olive and oak branches."
+ },
+ {
+  "q": "قلعة وأسد وتاج، كل رمز لمملكة قديمة توحدت مع غيرها. جواز سفر أي دولة هذا؟",
+  "a": "إسبانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Spain"
+  ],
+  "fact": "Quarterly Castile (castle), Leon (lion), Aragon and Navarre."
+ },
+ {
+  "q": "نسر يلتهم أفعى فوق صبّارة، من أسطورة شعب الأزتك. جواز سفر أي دولة هذا؟",
+  "a": "المكسيك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Mexico"
+  ],
+  "fact": "Golden eagle on a cactus devouring a rattlesnake, from Aztec legend."
+ },
+ {
+  "q": "حيوانان لا يعيشان طبيعياً إلا في هذا البلد يحملان درعه. جواز سفر أي دولة هذا؟",
+  "a": "أستراليا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Australia"
+  ],
+  "fact": "Shield held by the kangaroo and the emu, native Australian animals."
+ },
+ {
+  "q": "عدد ريش هذا الطائر الأسطوري مرتب على تاريخ استقلال البلد! جواز سفر أي دولة هذا؟",
+  "a": "إندونيسيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/National_emblem_of_Indonesia"
+  ],
+  "fact": "Garuda's feathers represent 17 August 1945."
+ },
+ {
+  "q": "تمثال أسود من زمن الإمبراطور أشوكا قبل أكثر من ألفي سنة. جواز سفر أي دولة هذا؟",
+  "a": "الهند",
+  "src": [
+   "https://en.wikipedia.org/wiki/State_Emblem_of_India"
+  ],
+  "fact": "Adapted from the Lion Capital of Ashoka."
+ },
+ {
+  "q": "شعار مرسوم على شكل زهرة التوليب. جواز سفر أي دولة هذا؟",
+  "a": "إيران",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Iran"
+  ],
+  "fact": "Emblem shaped to resemble a tulip."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "سويسرا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Swiss_passport"
+  ],
+  "fact": "Red Swiss passport with Swiss crosses."
+ },
+ {
+  "q": "رقعة الشطرنج هذه يعرفها كل مشجع كرة قدم. جواز سفر أي دولة هذا؟",
+  "a": "كرواتيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Croatia"
+  ],
+  "fact": "The Croatian checkerboard, 25 red and white fields."
+ },
+ {
+  "q": "على هذا الجواز نجوم كوكبة الصليب الجنوبي. لأي دولة؟",
+  "a": "البرازيل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Brazilian_passport"
+  ],
+  "fact": "Dark blue cover with the Southern Cross."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "كوريا الجنوبية",
+  "src": [
+   "https://en.wikipedia.org/wiki/South_Korean_passport"
+  ],
+  "fact": "Blue South Korean passport cover with the taegeuk emblem."
+ },
+ {
+  "q": "فوق النسر ذي الرأسين خوذة بطل قومي قديم. جواز سفر أي دولة هذا؟",
+  "a": "ألبانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Albania"
+  ],
+  "fact": "Double-headed eagle with a helmet (Skanderbeg's) above it."
+ },
+ {
+  "q": "رمح ثلاثي ذهبي عمره قرون صار شعار الدولة. جواز سفر أي دولة هذا؟",
+  "a": "أوكرانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ukraine"
+  ],
+  "fact": "Golden trident, the tryzub."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "اليونان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Greek_passport"
+  ],
+  "fact": "Burgundy cover with the Greek cross in a laurel wreath."
+ },
+ {
+  "q": "«الغارودا»، مخلوق أسطوري نصفه إنسان ونصفه طائر. جواز سفر أي دولة هذا؟",
+  "a": "تايلاند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Thailand"
+  ],
+  "fact": "Garuda with wings displayed."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "البرتغال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Portuguese_passport"
+  ],
+  "fact": "Burgundy cover with the Portuguese arms and armillary sphere."
+ },
+ {
+  "q": "أسد متوّج يحمل فأساً. جواز سفر أي دولة هذا؟",
+  "a": "النرويج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Norway"
+  ],
+  "fact": "Crowned lion bearing an axe."
+ },
+ {
+  "q": "حيوان الفيكونيا وشجرة وقرن تنسكب منه النقود. جواز سفر أي دولة هذا؟",
+  "a": "بيرو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Peru"
+  ],
+  "fact": "Vicuna, cinchona tree and a cornucopia."
+ },
+ {
+  "q": "بلد يلقب بـ«أرض النار» وضع اللهب في قلب شعاره. جواز سفر أي دولة هذا؟",
+  "a": "أذربيجان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Azerbaijan"
+  ],
+  "fact": "Fire at the centre; nickname 'land of eternal fire'."
+ },
+ {
+  "q": "على اليمين طائر الكركي المتوّج، وعلى اليسار ظبي الكوب. جواز سفر أي دولة هذا؟",
+  "a": "أوغندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Uganda"
+  ],
+  "fact": "Supporters: Ugandan kob and crested crane."
+ },
+ {
+  "q": "جبل إفرست نفسه مرسوم داخل هذا الشعار. جواز سفر أي دولة هذا؟",
+  "a": "نيبال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Nepal"
+  ],
+  "fact": "The emblem features Mount Everest."
+ },
+ {
+  "q": "طائر الكاتب يفرد جناحيه، وتحته شخصان يتصافحان. جواز سفر أي دولة هذا؟",
+  "a": "جنوب أفريقيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_South_Africa"
+  ],
+  "fact": "Secretary bird above a shield with two human figures."
+ },
+ {
+  "q": "حمامة تحمل غصن زيتون، وتحتها سنة الاستقلال. جواز سفر أي دولة هذا؟",
+  "a": "قبرص",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Cyprus"
+  ],
+  "fact": "Dove with olive branch above 1960."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "فيتنام",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vietnamese_passport"
+  ],
+  "fact": "Vietnamese passport cover with the national emblem."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "بولندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Polish_passport"
+  ],
+  "fact": "Burgundy cover with the crowned Polish eagle."
+ },
+ {
+  "q": "البلد الذي شعاره آلة موسيقية. جواز سفر أي دولة هذا؟",
+  "a": "أيرلندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ireland"
+  ],
+  "fact": "Azure a harp Or."
+ },
+ {
+  "q": "فارس يطعن التنين بين أسدين. جواز سفر أي دولة هذا؟",
+  "a": "جورجيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Georgia_(country)"
+  ],
+  "fact": "St George slaying the dragon, with two lion supporters."
+ },
+ {
+  "q": "مفتاح ونخلة على الشعار، لأن الجزيرة «مفتاح الخليج». جواز سفر أي دولة هذا؟",
+  "a": "كوبا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Cuba"
+  ],
+  "fact": "Key representing Cuba as the key to the Gulf, and a royal palm."
+ },
+ {
+  "q": "طائر «الهُما» الأسطوري يفرد جناحيه أمام الشمس. جواز سفر أي دولة هذا؟",
+  "a": "أوزبكستان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Uzbekistan"
+  ],
+  "fact": "Khumo bird with spread wings before the sun."
+ },
+ {
+  "q": "الكتابة العمودية من خط البلد التقليدي. جواز سفر أي دولة هذا؟",
+  "a": "منغوليا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mongolian_passport"
+  ],
+  "fact": "Bright red cover with the emblem and traditional script."
+ },
+ {
+  "q": "بحيرة وجبال تيان شان وصقر ناشر جناحيه. جواز سفر أي دولة هذا؟",
+  "a": "قيرغيزستان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Kyrgyzstan"
+  ],
+  "fact": "Falcon, Issyk-Kul lake and Ala-Too peaks."
+ },
+ {
+  "q": "في قلب الشعار خريطة الدولة نفسها أمام الشمس. جواز سفر أي دولة هذا؟",
+  "a": "بيلاروسيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/National_emblem_of_Belarus"
+  ],
+  "fact": "Outline of Belarus superimposed over the rays of the sun."
+ },
+ {
+  "q": "راهبان يحملان السيوف! جواز سفر أي دولة هذا؟",
+  "a": "موناكو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Monaco"
+  ],
+  "fact": "Two Franciscan monks each holding a raised sword."
+ },
+ {
+  "q": "في نسخة 2006 من هذا الجواز، إذا قلّبت الصفحات بسرعة رأيت أيلاً يمشي! لأي دولة؟",
+  "a": "فنلندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Finnish_passport"
+  ],
+  "fact": "Flipbook pages: the 2006 version showed a moose in motion."
+ },
+ {
+  "q": "حصان أبيض يركض، وتغيّر اتجاه ركضه رسمياً عام 2006. جواز سفر أي دولة هذا؟",
+  "a": "فنزويلا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Venezuela"
+  ],
+  "fact": "White horse; the direction it runs was changed by the 2006 law."
+ },
+ {
+  "q": "أسد يحمل سيفاً داخل دائرة من بتلات اللوتس. جواز سفر أي دولة هذا؟",
+  "a": "سريلانكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Sri_Lanka"
+  ],
+  "fact": "Lion passant bearing a sword."
+ },
+ {
+  "q": "نسر وأسد يحملان درعاً فيه سفينة نوح على جبل أرارات. جواز سفر أي دولة هذا؟",
+  "a": "أرمينيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Armenia"
+  ],
+  "fact": "Mount Ararat with Noah's ark; eagle and lion supporters."
+ },
+ {
+  "q": "في الوسط حصان «أخال تيكي» الشهير بلمعة شعره. جواز سفر أي دولة هذا؟",
+  "a": "تركمانستان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Turkmenistan"
+  ],
+  "fact": "Akhal-Teke horse in the centre."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "ناميبيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Namibia"
+  ],
+  "fact": "African fish eagle above, two oryx as supporters."
+ },
+ {
+  "q": "منجل طويل (ساطور) ومعول ونصف ترس. جواز سفر أي دولة هذا؟",
+  "a": "أنغولا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Angola"
+  ],
+  "fact": "Machete and hoe with a cogwheel."
+ },
+ {
+  "q": "أسد وشجرة الباوباب. جواز سفر أي دولة هذا؟",
+  "a": "السنغال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Senegal"
+  ],
+  "fact": "Lion rampant and a baobab tree."
+ },
+ {
+  "q": "جواز سفر أي دولة هذا؟",
+  "a": "لوكسمبورغ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Luxembourg_passport"
+  ],
+  "fact": "Burgundy cover with the Luxembourg lion."
+ },
+ {
+  "q": "تاج على شكل أسوار قلعة، ووسام شجاعة في زاوية الدرع. جواز سفر أي دولة هذا؟",
+  "a": "مالطا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Malta"
+  ],
+  "fact": "Mural crown and the George Cross in the shield's canton."
+ },
+ {
+  "q": "فارس مدرّع على حصانه يرفع السيف. جواز سفر أي دولة هذا؟",
+  "a": "ليتوانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Lithuania"
+  ],
+  "fact": "Armoured knight on horseback holding a sword."
+ },
+ {
+  "q": "غلاف عليه خريطة أمريكا الوسطى، ودولة واحدة فيها مظللة. ما هي؟",
+  "a": "هندوراس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Honduran_passport"
+  ],
+  "fact": "Cover carries a map of Central America with Honduras highlighted."
+ },
+ {
+  "q": "معبد «ثات لوانغ» وطريق وحقول أرز. جواز سفر أي دولة هذا؟",
+  "a": "لاوس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emblem_of_Laos"
+  ],
+  "fact": "Pha That Luang shrine, road and paddy fields."
+ },
+ {
+  "q": "جبل بثلاث قمم وفوقه ثلاث نجوم. جواز سفر أي دولة هذا؟",
+  "a": "سلوفينيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_Slovenia"
+  ],
+  "fact": "Mount Triglav with three stars above."
+ },
+ {
+  "q": "خريطة جزيرة، وتحتها رأس بقرة الزيبو. جواز سفر أي دولة هذا؟",
+  "a": "مدغشقر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Seal_of_Madagascar"
+  ],
+  "fact": "Map of the island with the head of a zebu below."
+ },
+ {
+  "q": "رأس نمر أرقط بين ناب فيل ورمح. جواز سفر أي دولة هذا؟",
+  "a": "الكونغو الديمقراطية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Democratic_Republic_of_the_Congo"
+  ],
+  "fact": "Leopard head between an elephant tusk and a spear."
  }
 ]
