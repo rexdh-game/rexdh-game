@@ -1,14 +1,5 @@
 [
  {
-  "q": "ما المخلوق الذي تروّضه بأن تركب على ظهره وتطعمه بينما هو يحاول أن يرميك عنه؟",
-  "a": "الحصان (Equus)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Equus",
-   "https://ark.wiki.gg/wiki/Taming"
-  ],
-  "fact": "Equus is tamed non-violently by mounting it and feeding it while it bucks to try to dismount the player."
- },
- {
   "q": "ما الديناصور العاشب الذي يمكنك استخدامه كجهاز إنذار يكشف الأعداء القريبين من قاعدتك وينبّهك؟",
   "a": "الباراصور (Parasaur)",
   "src": [
@@ -16,93 +7,6 @@
    "https://ark.wiki.gg/wiki/Tender_Loving_Care"
   ],
   "fact": "In turret/alarm mode the Parasaur scans for hostile creatures or players nearby and alerts you."
- },
- {
-  "q": "ما نوع التوت الذي يُعد الأكثر فاعلية في ترويض الحيوانات العاشبة في آرك؟",
-  "a": "الميجوبيري (Mejoberry)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Mejoberry",
-   "https://ark.wiki.gg/wiki/Taming"
-  ],
-  "fact": "Mejoberries are the most effective berries for taming herbivores; herbivores prefer them over Tintoberries."
- },
- {
-  "q": "ما الحيوان المكسو بالفرو صاحب القرون الذي يهاجم بالاندفاع، وكلما جرى مسافة أطول قبل الاصطدام صارت ضربته أقوى؟",
-  "a": "وحيد القرن الصوفي (Woolly Rhino)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Woolly_Rhino"
-  ],
-  "fact": "The Woolly Rhino's charge gets more powerful the longer the distance it covers while charging."
- },
- {
-  "q": "ما اسم العالمة الأحيائية التي كتبت ملفات وصف المخلوقات (Dossiers) في آرك؟",
-  "a": "هيلينا والكر (Helena Walker)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Helena_Walker",
-   "https://ark.wiki.gg/wiki/Dossiers"
-  ],
-  "fact": "Helena Walker, a biologist from modern Australia, is the creator of the creature dossiers."
- },
- {
-  "q": "ما التوت الذي يقلل التخدير (Torpor) عندما تأكله، لكنه يجعلك عطشاناً؟",
-  "a": "الستيمبيري (Stimberry)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Stimberry",
-   "https://ark.wiki.gg/wiki/Berries"
-  ],
-  "fact": "Eating a Stimberry restores torpidity points (lowers torpor) but drains water, dehydrating the player."
- },
- {
-  "q": "ما الجهاز الذي ظهر أول مرة مع توسعة Extinction ويسمح لك بتجميد مخلوقك المروّض داخله وحمله في حقيبتك كأنه غرض؟",
-  "a": "الكرايوبود (Cryopod)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Cryopod",
-   "https://ark.wiki.gg/wiki/Cryofridge"
-  ],
-  "fact": "The Cryopod was originally an Extinction-exclusive engram (opened to all maps with Valguero); a cryopodded creature acts like an item and can be carried in inventory."
- },
- {
-  "q": "ما اسم عملية الاعتناء بالمخلوق الصغير بعد ولادته (تحضنه وتطعمه وتمشّيه) لترتفع قوته، ويحصل من رعاه على مكافأة عندما يركبه؟",
-  "a": "الطبع (Imprinting)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Imprinting",
-   "https://ark.wiki.gg/wiki/Breeding"
-  ],
-  "fact": "Imprinting: the baby asks for cuddles, walks or food; the imprinter gets stat bonuses and an extra bonus (up to 30% damage/resistance) when riding it."
- },
- {
-  "q": "ما السلاح الذي يُرمى ليقيّد اللاعبين والمخلوقات الصغيرة ويثبتهم في مكانهم لفترة؟",
-  "a": "البولا (Bola)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Bola"
-  ],
-  "fact": "The Bola is a thrown weapon used to immobilize enemy survivors and small creatures, rooting them in place."
- },
- {
-  "q": "ما الديناصور العاشب ذو المخالب الطويلة جداً الذي يُعد من أفضل المخلوقات لجمع الألياف (Fiber) والخشب؟",
-  "a": "الثيريزينوصور (Therizinosaurus)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Therizinosaur",
-   "https://ark.wiki.gg/wiki/Fiber"
-  ],
-  "fact": "The Therizinosaur's delicate claw attack harvests fiber and its power attack harvests wood, both rated top efficiency."
- },
- {
-  "q": "ما الكنغر العملاق في آرك الذي يحمل في جيبه لاعباً آخر أو مخلوقاً صغيراً؟",
-  "a": "البروكوبتودون (Procoptodon)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Procoptodon"
-  ],
-  "fact": "The Procoptodon can carry an extra player besides the rider, or a small or baby creature, inside its pouch."
- },
- {
-  "q": "ما الأغراض التي تجدها عادةً في نهاية الكهوف وتحتاجها (مع الجزية) لاستدعاء الزعماء؟",
-  "a": "الآرتيفاكت (Artifacts)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Artifacts",
-   "https://ark.wiki.gg/wiki/Tributes"
-  ],
-  "fact": "Artifacts are progression items typically located in caves and are the key requirement (with other tributes) to open a boss portal."
  },
  {
   "q": "ما لعبة آرك الجانبية ذات الرسوم المكعّبة على طريقة ماين كرافت، التي نزلت بالوصول المبكر عام 2018؟",
@@ -114,14 +18,6 @@
   "fact": "ark.wiki.gg: PixARK is a voxel sandbox survival game by Snail Games based on ARK; Steam Early Access 25 March 2018."
  },
  {
-  "q": "ما المفترس الذي يختبئ فوق أشجار غابة الخشب الأحمر العملاقة (Redwoods) وينقضّ على فريسته من الأعلى؟",
-  "a": "الثيلاكوليو (Thylacoleo)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Thylacoleo"
-  ],
-  "fact": "Wild Thylacoleos wait high in Redwood trees and ambush passing prey by pouncing on them from above."
- },
- {
   "q": "ما الحيوان الأليف الذي تحمله على كتفك فيحميك من البرد، ويصطاد الأسماك ويستخرج منها اللؤلؤ؟",
   "a": "القضاعة (Otter)",
   "src": [
@@ -131,15 +27,6 @@
   "fact": "The Otter is a shoulder pet that gives cold (and some heat) insulation and hunts fish, harvesting fish meat, Silica Pearls and Black Pearls."
  },
  {
-  "q": "ما الوحش الذي يظهر في فعالية الهالوين (Fear Evolved) ويجمع بين الدودو والتي-ريكس، وأصله تصميم من صنع المعجبين؟",
-  "a": "الدودوريكس (DodoRex)",
-  "src": [
-   "https://ark.wiki.gg/wiki/DodoRex",
-   "https://ark.wiki.gg/wiki/ARK:_Fear_Evolved"
-  ],
-  "fact": "The DodoRex is a fan-made event creature (by DragonAsis and Drugged Kaddy) from the Fear Evolved Halloween event, first in 2015."
- },
- {
   "q": "في قصة آرك، ما حقيقة «الآرك» (ARK) التي يستيقظ عليها اللاعب؟",
   "a": "محطة فضائية تدور حول كوكب الأرض",
   "src": [
@@ -147,42 +34,6 @@
    "https://ark.wiki.gg/wiki/ARKs"
   ],
   "fact": "ark.wiki.gg Lore: the ARKs are kilometres-wide space stations that wait in Earth orbit, simulating an ecosystem under a dome."
- },
- {
-  "q": "ما المخلوق في خريطة Extinction الذي تطعمه أغراضاً فيُنتج لك كريستالات تحتوي على موارد وأغراض؟",
-  "a": "الغاتشا (Gacha)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Gacha",
-   "https://ark.wiki.gg/wiki/Gacha_Crystal"
-  ],
-  "fact": "After eating enough of an item, a Gacha forms a Gacha Crystal that gives resources when consumed."
- },
- {
-  "q": "ما المخلوق في Aberration الذي يتسلّق الجدران وينزلق في الهواء ويستطيع أن يتخفّى، ويحصل عليه اللاعبون عادةً بسرقة بيضته من عشّه؟",
-  "a": "الروك دريك (Rock Drake)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Rock_Drake",
-   "https://ark.wiki.gg/wiki/Rock_Drake_Egg"
-  ],
-  "fact": "Rock Drakes climb walls, glide and can turn invisible; their eggs are stolen from nests in the Grave of the Lost, angering nearby drakes."
- },
- {
-  "q": "ما اسم زعيم خريطة Scorched Earth؟",
-  "a": "المانتيكور (Manticore)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Manticore",
-   "https://ark.wiki.gg/wiki/Manticore_Arena_(Scorched_Earth)"
-  ],
-  "fact": "Manticore page: boss of Scorched Earth; a hybrid with the body and head of a lion, bat-like wings and a scorpion's tail (from Persian mythology)."
- },
- {
-  "q": "أي مستكشف من كتّاب ملاحظات آرك (Explorer Notes) تحوّل إلى وحش وصار زعيم خريطة Aberration؟",
-  "a": "روكويل (Edmund Rockwell)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Edmund_Rockwell",
-   "https://ark.wiki.gg/wiki/Rockwell"
-  ],
-  "fact": "Sir Edmund Rockwell, an explorer who wrote Explorer Notes, injected Element into his body, became a monster and is the Aberration boss."
  },
  {
   "q": "ما المخلوق الذي يعيش في كهوف آرك ويُروَّض بأن تُلقي أمامه بيضاً مخصّباً ليأكله؟",
@@ -203,24 +54,6 @@
   "fact": "Michelle Yeoh voices Mei-Yin Li in ARK: The Animated Series (first episodes on Paramount+, March 2024)."
  },
  {
-  "q": "ما اللقب الذي اشتهرت به المحاربة الصينية ماي يين لي (Mei-Yin Li) في قصة آرك؟",
-  "a": "ملكة الوحوش (Beast Queen)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Explorer_Notes/Mei-Yin_Li",
-   "https://ark.wiki.gg/wiki/ARK:_The_Animated_Series"
-  ],
-  "fact": "Mei-Yin's notes say a fishing tribe called her the Beast Queen of the Jungle; Diana's log calls her Beast Queen of the Jungle, the Depths and the Wastes."
- },
- {
-  "q": "بأي لغة كتب نيرفا (Nerva) ملاحظاته (Explorer Notes) التي تجدها في آرك؟",
-  "a": "اللاتينية",
-  "src": [
-   "https://ark.wiki.gg/wiki/Explorer_Notes/Gaius_Marcellus_Nerva",
-   "https://ark.wiki.gg/wiki/Gaius_Marcellus_Nerva"
-  ],
-  "fact": "ark.wiki.gg: Gaius Marcellus Nerva is a Roman Centurion who wrote his notes in Latin (shown with English translations)."
- },
- {
   "q": "ما اسم الرفيقة الآلية التي ترافق اللاعب في Genesis، وهي ذكاء اصطناعي صنعته هيلينا ويحمل شيئاً من شخصيتها وصوتها؟",
   "a": "HLN-A",
   "src": [
@@ -228,15 +61,6 @@
    "https://ark.wiki.gg/wiki/Genesis_Chronicles"
   ],
   "fact": "ark.wiki.gg HLN-A: an NPC guide exclusive to Genesis Parts 1 and 2, an artificial being created by Helena with some of her personality and voice."
- },
- {
-  "q": "ما اسم الشخصية التي يؤديها الممثل فين ديزل في لعبة ARK 2؟",
-  "a": "سانتياغو (Santiago)",
-  "src": [
-   "https://www.gamesradar.com/ark-2-announced-starring-vin-diesel",
-   "https://ark.wiki.gg/wiki/ARK:_The_Animated_Series"
-  ],
-  "fact": "ARK II was revealed at The Game Awards 2020 with Vin Diesel as Santiago; ark.wiki.gg (Animated Series) also lists Vin Diesel as the Mek pilot Santiago."
  },
  {
   "q": "ما الديناصور الصغير المريّش الذي ينقضّ على من يركب مخلوقاً فيُسقطه من فوق ظهره؟",
@@ -278,14 +102,6 @@
    "https://ark.wiki.gg/wiki/Fjordur"
   ],
   "fact": "The Fjordhawk grabs a dead survivor's loot (except the implant) and returns it wherever they respawn (with a cooldown)."
- },
- {
-  "q": "ما المخلوق البحري «السحري» الذي يُروَّض بالعسل ويبقى معك مؤقتاً ثم يختفي، ويمنحك تأثيراً يحسّن الغنائم في صناديق الإمدادات؟",
-  "a": "الليوبلوريدون (Liopleurodon)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Liopleurodon"
-  ],
-  "fact": "Liopleurodon: honey-eating temporary tame (30 minutes, then disappears) that gives the Mystic Skin Oil buff, increasing the value of items in supply crates."
  },
  {
   "q": "ما الديناصور العاشب الذي يستطيع التبديل بين المشي على قدمين وعلى أربع، ويحوّل التوت إلى بذور؟",
@@ -460,22 +276,6 @@
   "fact": "With Wander enabled the Achatina passively produces Organic Polymer and Achatina Paste."
  },
  {
-  "q": "أي خريطة في آرك زعيمها ملك من قرود الدينوبيثيكس (Dinopithecus King)؟",
-  "a": "Lost Island",
-  "src": [
-   "https://ark.wiki.gg/wiki/Dinopithecus_King"
-  ],
-  "fact": "The Dinopithecus King is a boss in the Lost Island expansion map."
- },
- {
-  "q": "ما المخلوق الآلي في Genesis: Part 2 الذي لا تروّضه بل تخترق نظامه (Hacking) باستخدام مادة الميوتاجيل؟",
-  "a": "التك سترايدر (Tek Stryder)",
-  "src": [
-   "https://ark.wiki.gg/wiki/Tek_Stryder"
-  ],
-  "fact": "Tek Stryders are \"tamed\" through a unique hacking process using Mutagel after clearing a number of missions."
- },
- {
   "q": "ما الحيوان الضخم في خريطة Fjordur الذي تروّضه بأن ترمي له عسلاً، ثم تركبه بسرعة وهو يأكل؟",
   "a": "الأندروسارخوس (Andrewsarchus)",
   "src": [
@@ -490,5 +290,445 @@
    "https://ark.wiki.gg/wiki/Phiomia"
   ],
   "fact": "Dossier: a stimberry serves as a laxative for the Phiomia, so tribes keep herds of them to mass-produce fertilizer."
+ },
+ {
+  "q": "زعيم الهالوين نصفه دودو ونصفه تي-ريكس، والعجيب أن فكرته ليست من الشركة! من ابتكره؟",
+  "a": "لاعبون معجبون باللعبة",
+  "src": [
+   "https://ark.wiki.gg/wiki/DodoRex"
+  ],
+  "fact": "The DodoRex was a user-made creature by two fans."
+ },
+ {
+  "q": "كيف يحصل اللاعبون عادةً على مخلوق الروك دريك (Rock Drake) في خريطة Aberration؟",
+  "a": "يسرقون بيضته من العش",
+  "src": [
+   "https://ark.wiki.gg/wiki/Rock_Drake"
+  ],
+  "fact": "Rock Drakes cannot be directly tamed; their eggs are stolen from nests."
+ },
+ {
+  "q": "ما المفترس النعسان الذي ينام طوال النهار ولا ينشط إلا في الليل، حتى بعد ترويضه؟",
+  "a": "الميغالوصور (Megalosaurus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Megalosaurus"
+  ],
+  "fact": "Stays asleep during daylight but active at night even once tamed."
+ },
+ {
+  "q": "من يطير بزلاجته فوق الخريطة في موسم الكريسماس ويرمي لك الهدايا؟",
+  "a": "رابتور كلوز (Raptor Claus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Raptor_Claus"
+  ],
+  "fact": "A Raptor dressed as Santa flying on a sleigh dropping gifts."
+ },
+ {
+  "q": "ما الطائر الصغير المزعج على الشاطئ الذي ينقضّ عليك فيُسقط سلاحك من يدك ويسرق أكلك؟",
+  "a": "الإكثيورنيس (Ichthyornis)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Ichthyornis"
+  ],
+  "fact": "Dive-bombs survivors, knocks tools out of their hands and steals food."
+ },
+ {
+  "q": "ما المخلوق الذي يجمع لك العسل بلا لسعة واحدة، وحتى النحل يتجاهلك وأنت راكبه؟",
+  "a": "الدب العملاق (Dire Bear)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Dire_Bear"
+  ],
+  "fact": "Harvests honey without getting stung; bees ignore the rider."
+ },
+ {
+  "q": "سرج القندس العملاق (Castoroides) فيه ورشة متنقلة. أي طاولة صناعة هي؟",
+  "a": "طاولة الحدادة (Smithy)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Castoroides"
+  ],
+  "fact": "Its saddle doubles as a mobile Smithy."
+ },
+ {
+  "q": "ما الخنزير المرعب الذي يعالج كل مخلوقاتك من حوله، بشرط أن يأكل كميات هائلة؟",
+  "a": "الدايودون (Daeodon)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Daeodon"
+  ],
+  "fact": "Passively heals nearby tames by consuming its own food."
+ },
+ {
+  "q": "قبل أن يصنعوا المكيفات، أي مخلوق صاحب شراع يوقفه اللاعبون جنب البيض ليضبط حرارته؟",
+  "a": "الدايمترودون (Dimetrodon)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Dimetrodon"
+  ],
+  "fact": "Insulation used to incubate eggs without air conditioners."
+ },
+ {
+  "q": "ما الذي قد يفعله الجيجانوتوصور (Giganotosaurus) براكبه إذا أكل ضرباً كثيراً وثار غضبه؟",
+  "a": "يرميه عن السرج ويأكله",
+  "src": [
+   "https://ark.wiki.gg/wiki/Giganotosaurus"
+  ],
+  "fact": "If it builds up too much rage it may even eat its own rider, right off the saddle."
+ },
+ {
+  "q": "فقست عندك بيضة وايفرن. ما الطعام الخاص الذي لازم تجيبه حتى لا يموت الصغير؟",
+  "a": "حليب الوايفرن",
+  "src": [
+   "https://ark.wiki.gg/wiki/Wyvern"
+  ],
+  "fact": "Babies need milk taken from female wyverns."
+ },
+ {
+  "q": "بماذا يقذفك القرد الصغير ميزوبيثيكس (Mesopithecus) وهو جالس على كتف صاحبه؟",
+  "a": "البراز",
+  "src": [
+   "https://ark.wiki.gg/wiki/Mesopithecus"
+  ],
+  "fact": "It throws feces at its enemy even while perched on a shoulder."
+ },
+ {
+  "q": "ما النبتة التي تزرعها حول قاعدتك فتطلق النار على الأعداء من نفسها؟",
+  "a": "Plant Species X",
+  "src": [
+   "https://ark.wiki.gg/wiki/Plant_Species_X"
+  ],
+  "fact": "A defensive plant that acts as a turret."
+ },
+ {
+  "q": "ما المخلوق الصغير الذي تمسح على رأسه فيعطي من حوله خبرة (XP) أكثر لفترة؟",
+  "a": "الليستروصور (Lystrosaurus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Lystrosaurus"
+  ],
+  "fact": "Gives a temporary experience boost buff when petted."
+ },
+ {
+  "q": "غلطت في توزيع نقاطك! ما المشروب الذي ينسّيك كل ما تعلمته لتبدأ التوزيع من جديد؟",
+  "a": "Mindwipe Tonic",
+  "src": [
+   "https://ark.wiki.gg/wiki/Mindwipe_Tonic"
+  ],
+  "fact": "Resets engrams and stats."
+ },
+ {
+  "q": "ما الشيء الغريب المزروع في ذراعك اليسرى وتنظر إليه الشخصية أول ما تستيقظ على الشاطئ؟",
+  "a": "شريحة الإمبلانت (Specimen Implant)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Specimen_Implant"
+  ],
+  "fact": "Implanted in the left arm of every survivor."
+ },
+ {
+  "q": "الغاتشا يأكل أغراضك ويخرج لك كريستالات فيها جوائز عشوائية. من أي شيء ياباني أخذ اسمه؟",
+  "a": "آلات الألعاب العشوائية (Gachapon)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Gacha"
+  ],
+  "fact": "The name refers to gachapon, a Japanese toy machine."
+ },
+ {
+  "q": "ما المخلوق الصغير لصّ البيض الذي إذا أوقفته قرب مخلوقاتك صارت تبيض أسرع؟",
+  "a": "الأوفيرابتور (Oviraptor)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Oviraptor"
+  ],
+  "fact": "Provides an egg laying boost to nearby mate-boosted tames."
+ },
+ {
+  "q": "ما الحشرة التي تعطيها سيفاً أو فأساً فتمسكه بيديها وتستعمله؟",
+  "a": "فرس النبي العملاق (Mantis)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Mantis"
+  ],
+  "fact": "Developed an opposable digit and uses tools and weapons."
+ },
+ {
+  "q": "ما المخلوق البركاني في Genesis الذي يحصد المعدن ويصهره في بطنه كأنه فرن يمشي؟",
+  "a": "الماغماصور (Magmasaur)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Magmasaur"
+  ],
+  "fact": "Harvests metal and passively smelts it; a mobile forge."
+ },
+ {
+  "q": "الريبر (Reaper) يزرع صغيره داخل جسمك ثم يخرج منه! أي سلسلة أفلام رعب فضائية ألهمت تصميمه؟",
+  "a": "Alien",
+  "src": [
+   "https://ark.wiki.gg/wiki/Reaper"
+  ],
+  "fact": "Inspired by Xenomorphs from the Alien franchise; code name Xenomorph."
+ },
+ {
+  "q": "هجوم الديبلودوكس (Diplodocus) غريب جداً مقارنة ببقية الديناصورات. لماذا؟",
+  "a": "لا يسبب أي ضرر",
+  "src": [
+   "https://ark.wiki.gg/wiki/Diplodocus"
+  ],
+  "fact": "High-knockback attacks incapable of dealing direct damage."
+ },
+ {
+  "q": "الدوديكورس (Doedicurus) يلتف كالكرة ليحمي نفسه. أين تصير هذه الحركة قاتلة له؟",
+  "a": "تحت الماء",
+  "src": [
+   "https://ark.wiki.gg/wiki/Doedicurus"
+  ],
+  "fact": "Rolled into a ball underwater it will not uncurl and drowns."
+ },
+ {
+  "q": "زئير أي مفترس مكسو بالريش يجعل مخلوقات أعدائك تهرب مذعورة، ويرفع شجاعة جيشك؟",
+  "a": "اليوتيرانوس (Yutyrannus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Yutyrannus"
+  ],
+  "fact": "Its roar causes fear; its battle cry counteracts fear in allies."
+ },
+ {
+  "q": "ما المخلوق الذي يجعلك مثل سبايدرمان: يطلق خيوطاً ويتأرجح بك في الهواء ويشرب الدم؟",
+  "a": "البلودستوكر (Bloodstalker)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Bloodstalker"
+  ],
+  "fact": "Grapples with webs, traverses environments, drains blood."
+ },
+ {
+  "q": "الثيلاكوليو (Thylacoleo) الذي يقفز عليك من الشجر يشبه الأسد. لكن من أقاربه الحقيقيون؟",
+  "a": "الكنغر والكوالا",
+  "src": [
+   "https://ark.wiki.gg/wiki/Thylacoleo"
+  ],
+  "fact": "A marsupial more closely related to kangaroos and koalas."
+ },
+ {
+  "q": "ما ديناصور الصحراء الذي يخزّن الماء في سنامه مثل الجمل، وهو من خيال المطورين أصلاً؟",
+  "a": "الموريلاتوبس (Morellatops)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Morellatops"
+  ],
+  "fact": "Stores water in its humps; made up by the developers."
+ },
+ {
+  "q": "تخيّل حضانة أطفال طائرة: ما المخلوق الذي يرضع صغار كل مخلوقاتك ويحمل أربعة منهم؟",
+  "a": "الميوينغ (Maewing)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Maewing"
+  ],
+  "fact": "Engineered as a wet nurse; nurses babies and its saddle carries four."
+ },
+ {
+  "q": "ما الخفاش مصاص الدماء الذي دخل اللعبة لأنه فاز بتصويت اللاعبين؟",
+  "a": "الديزمودوس (Desmodus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Desmodus"
+  ],
+  "fact": "Vampire bat, the second Creature Vote winner."
+ },
+ {
+  "q": "مفارقة: دم أي مخلوق يدخل في علاج الحمّى التي ينقلها هو بنفسه؟",
+  "a": "العلقة (Leech)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Leech"
+  ],
+  "fact": "Leech Blood crafts the Lesser Antidote that cures Swamp Fever."
+ },
+ {
+  "q": "الكسلان العملاق (Megatherium) هادئ جداً، لكن قتل أي نوع من الكائنات يحوّله إلى وحش هائج؟",
+  "a": "الحشرات",
+  "src": [
+   "https://ark.wiki.gg/wiki/Megatherium"
+  ],
+  "fact": "Insect Killer buff after killing a chitinous creature."
+ },
+ {
+  "q": "ما المخلوق الآلي في Genesis: Part 2 الذي لا تروّضه بل «تهكّره» بعد إنهاء عدد من المهمات؟",
+  "a": "التك سترايدر (Tek Stryder)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Tek_Stryder"
+  ],
+  "fact": "Tamed through a hacking process using Mutagel after clearing missions."
+ },
+ {
+  "q": "في ملفات هيلينا ذكر لسمكة ليدز بيضاء عملاقة تطارد القوارب. هذه تحية لأي رواية بحرية شهيرة؟",
+  "a": "موبي ديك (Moby Dick)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Leedsichthys"
+  ],
+  "fact": "The Great Albino Leedsichthys is a reference to Moby Dick."
+ },
+ {
+  "q": "ليوبلوريدون «السحري سيدلّك على الطريق»! وصفه في آرك مأخوذ من أي فيديو يوتيوب قديم مشهور؟",
+  "a": "Charlie the Unicorn",
+  "src": [
+   "https://ark.wiki.gg/wiki/Liopleurodon"
+  ],
+  "fact": "Its dossier references the viral video Charlie the Unicorn."
+ },
+ {
+  "q": "مهمات الدلفين الفضائي في Genesis: Part 2 تحية لأي سلسلة ألعاب من نينتندو؟",
+  "a": "Star Fox",
+  "src": [
+   "https://ark.wiki.gg/wiki/Astrodelphis"
+  ],
+  "fact": "The missions appear inspired by the Star Fox games."
+ },
+ {
+  "q": "الفيروكس (Ferox) صغير ولطيف حتى تطعمه إلمنت فيصير وحشاً! أي فيلم من الثمانينات ألهم فكرته؟",
+  "a": "Gremlins",
+  "src": [
+   "https://ark.wiki.gg/wiki/Ferox"
+  ],
+  "fact": "The Ferox are inspired by the Gremlins franchise."
+ },
+ {
+  "q": "ما أول مخلوق في آرك صار يظهر معه صغار في البرية، لا في مزارع اللاعبين فقط؟",
+  "a": "البطريق كايروكو (Kairuku)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Kairuku"
+  ],
+  "fact": "The first creature in the game to have babies in the wild."
+ },
+ {
+  "q": "من المرأة التي تركب الرابتور على غلاف لعبة آرك؟",
+  "a": "هيلينا والكر (Helena Walker)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Mei-Yin_Li"
+  ],
+  "fact": "ARK Digest 49 confirmed the woman riding the raptor on the box art is Helena."
+ },
+ {
+  "q": "ألوان الوايفرن الثلاثة الأصلية (نار وسم وبرق) ليست صدفة. مع ماذا تتطابق؟",
+  "a": "ألوان شعار اللعبة",
+  "src": [
+   "https://ark.wiki.gg/wiki/Wyvern"
+  ],
+  "fact": "The three color schemes coincide with the 3 colors of the ARK logo."
+ },
+ {
+  "q": "كيف بدأت خريطة The Center قبل أن تصبح خريطة رسمية؟",
+  "a": "مود صنعه لاعب",
+  "src": [
+   "https://ark.wiki.gg/wiki/The_Center"
+  ],
+  "fact": "Originated as a custom map by modder Ben Burkart."
+ },
+ {
+  "q": "من أي حضارة قديمة جاءت الكاهنة رايا (Raia) التي تقرأ ملاحظاتها في Scorched Earth؟",
+  "a": "مصر القديمة",
+  "src": [
+   "https://ark.wiki.gg/wiki/Raia"
+  ],
+  "fact": "An Ancient Egyptian priestess who grew up in Luxor."
+ },
+ {
+  "q": "ما الروبوت في خريطة Extinction الذي لا يُروَّض أبداً، بل تصنعه من بلوبرنت؟",
+  "a": "الإنفورسر (Enforcer)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Enforcer"
+  ],
+  "fact": "Must be crafted from a blueprint at a City Terminal or Tek Replicator."
+ },
+ {
+  "q": "ما أول مخلوق جديد أُضيف إلى آرك بعد أيام من نزولها عام 2015؟",
+  "a": "السبينوصور (Spinosaurus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Spino"
+  ],
+  "fact": "The first new creature added after ARK went live (v173.0, 13 June 2015)."
+ },
+ {
+  "q": "ما القرد الذي كان أول فائز في تصويت المخلوقات، ويرمي برازاً يعطّل أجهزة التك؟",
+  "a": "الدينوبيثيكس (Dinopithecus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Dinopithecus"
+  ],
+  "fact": "First-ever Creature Vote winner, known for Tek-disabling poop."
+ },
+ {
+  "q": "ما الطائر الذي على سرجه محرك نفاث ومدفع قنابل؟",
+  "a": "التروبيوغناثوس (Tropeognathus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Tropeognathus"
+  ],
+  "fact": "Its saddle has a gasoline jet engine and a grenade-firing flak cannon."
+ },
+ {
+  "q": "سانتياغو أغضب هيلينا الأسترالية لأنه خلط بين بلدها وبلد آخر. ما هو؟",
+  "a": "نيوزيلندا",
+  "src": [
+   "https://ark.wiki.gg/wiki/Helena_Walker"
+  ],
+  "fact": "He confused Australia with New Zealand, which made her furious."
+ },
+ {
+  "q": "السينوماكروبس (Sinomacrops) الصغير لطيف مع الجميع، لكنه يهاجمك إذا لبست درعاً من مادة معيّنة. ما هي؟",
+  "a": "الكايتين (Chitin)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Sinomacrops"
+  ],
+  "fact": "It eats insects, so chitin armor triggers an attack response."
+ },
+ {
+  "q": "ما لقب الأستروسيتوس (Astrocetus)، المخلوق الذي ينتقل عبر الفضاء الفائق وترى عظامه من جلده؟",
+  "a": "حوت الفضاء (Space Whale)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Astrocetus"
+  ],
+  "fact": "Often called the Space Whale; translucent skin; warps through hyperspace."
+ },
+ {
+  "q": "ما الأداة التي لا تُصنع في أي مكان في اللعبة إلا على سرج الحصان؟",
+  "a": "حبل الرعاة (Lasso)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Equus"
+  ],
+  "fact": "The Equus is the only creature or structure that lets you craft the Lasso."
+ },
+ {
+  "q": "أول مشهد في إعلان الجيجانوتوصور الجديد (في Survival Ascended) تحية لأي فيلم وحوش ياباني؟",
+  "a": "Godzilla Minus One",
+  "src": [
+   "https://ark.wiki.gg/wiki/Giganotosaurus"
+  ],
+  "fact": "The first scene of the Giga's TLC trailer references Godzilla Minus One."
+ },
+ {
+  "q": "ما السمكة المدرّعة التي يسميها اللاعبون «أنكيلو البحر» لأنها تكسر الصخور والمعادن في القاع؟",
+  "a": "الدنكلوستيوس (Dunkleosteus)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Dunkleosteus"
+  ],
+  "fact": "The only water creature that breaks stone; often called the Ankylosaurus of the ocean."
+ },
+ {
+  "q": "من كاتب الملاحظات الذي كان قائداً عسكرياً رومانياً وحاول أن يحكم الجزيرة بجيشه؟",
+  "a": "نيرفا (Nerva)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Gaius_Marcellus_Nerva"
+  ],
+  "fact": "A Roman centurion who led the New Legion to conquer the Island."
+ },
+ {
+  "q": "ما الطائر العملاق الذي تبني على ظهره قاعدة كاملة تطير بك؟",
+  "a": "الكتزل (Quetzal)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Quetzal"
+  ],
+  "fact": "Known as a flying mobile shelter with its platform saddle."
+ },
+ {
+  "q": "كيف تفرّق بين ذكر الميغالوسيروس (الغزال العملاق) وأنثاه بنظرة واحدة؟",
+  "a": "القرون للذكر فقط",
+  "src": [
+   "https://ark.wiki.gg/wiki/Megaloceros"
+  ],
+  "fact": "Known to come with horns only in male form."
+ },
+ {
+  "q": "ما السلطعون العملاق الذي يخطف الراكب من فوق مخلوقه بكمّاشته ويرميه بعيداً؟",
+  "a": "الكاركينوس (Karkinos)",
+  "src": [
+   "https://ark.wiki.gg/wiki/Karkinos"
+  ],
+  "fact": "Can snatch enemy riders from their mounts, or grab and throw smaller creatures."
  }
 ]

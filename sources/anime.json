@@ -1,0 +1,728 @@
+[
+ {
+  "q": "أقوى جندي في الفيلق مهووس بشيء لا علاقة له بالقتال. ما هو؟",
+  "a": "النظافة",
+  "src": [
+   "https://myanimelist.net/character/45627/Levi",
+   "https://en.wikipedia.org/wiki/Levi_Ackerman"
+  ],
+  "fact": "Levi is a notorious clean freak"
+ },
+ {
+  "q": "من عائلة قتلة محترفين، ومع ذلك سلاحه لعبة أطفال! ما هي؟",
+  "a": "يويو",
+  "src": [
+   "https://myanimelist.net/character/27/Killua_Zoldyck"
+  ],
+  "fact": "Killua uses heavy yo-yos as a weapon"
+ },
+ {
+  "q": "هذا الجبان يصير مقاتلاً خارقاً في حالة واحدة. متى؟",
+  "a": "وهو نائم",
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Demon_Slayer:_Kimetsu_no_Yaiba_characters"
+  ],
+  "fact": "Zenitsu fights effectively only when unconscious"
+ },
+ {
+  "q": "كم مرة في اليوم تستطيع هذه الساحرة إطلاق سحر الانفجار قبل أن تنهار؟",
+  "a": "مرة واحدة",
+  "src": [
+   "https://myanimelist.net/character/117225/Megumin"
+  ],
+  "fact": "Megumin is incapacitated for the day after one Explosion"
+ },
+ {
+  "q": "هذا المعلم يعطي طلابه مهمة غريبة قبل التخرج. ما هي؟",
+  "a": "أن يغتالوه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  ],
+  "fact": "students must assassinate Koro-sensei before graduation"
+ },
+ {
+  "q": "متوحشة وكذابة، لكن قلبها يذوب أمام حيوانها الأليف. ما هو؟",
+  "a": "قطة",
+  "src": [
+   "https://myanimelist.net/character/170733/Power",
+   "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  ],
+  "fact": "Power's cat Meowy (Nyako)"
+ },
+ {
+  "q": "خبيرة السموم هذه تختبر السم على كائن لا يخطر ببالك. من هو؟",
+  "a": "نفسها",
+  "src": [
+   "https://myanimelist.net/character/155904/Maomao"
+  ],
+  "fact": "Maomao tests poisons on herself"
+ },
+ {
+  "q": "يعيش في عالم كل من فيه يملك شيئاً إلا هو. ما الذي ينقصه؟",
+  "a": "السحر",
+  "src": [
+   "https://myanimelist.net/character/124731/Asta"
+  ],
+  "fact": "Asta was born without magic"
+ },
+ {
+  "q": "ماذا يسحب هذا الشاب ليتحول إلى رجل المنشار؟",
+  "a": "حبلاً في صدره",
+  "src": [
+   "https://myanimelist.net/character/170732/Denji"
+  ],
+  "fact": "Denji pulls the cord on his chest"
+ },
+ {
+  "q": "جملة عن أكلة تحبها هذه الطفلة صارت ترند في اليابان. ما الأكلة؟",
+  "a": "الفول السوداني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Anya_Forger"
+  ],
+  "fact": "\"Anya likes peanuts\" was the top trending phrase among Generation Z in Japan"
+ },
+ {
+  "q": "عمرها أكثر من ألف سنة، ومع ذلك تقع في الفخ نفسه لأنها تفتح شيئاً قد يكون وحشاً متنكراً. ما هو؟",
+  "a": "صندوق كنز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Frieren_(character)"
+  ],
+  "fact": "Frieren opens treasure chests that turn out to be mimics despite knowing the danger"
+ },
+ {
+  "q": "ما الذي يحرق كل الشياطين، لكن هذه الفتاة تغلبت عليه؟",
+  "a": "ضوء الشمس",
+  "src": [
+   "https://myanimelist.net/character/146157/Nezuko_Kamado"
+  ],
+  "fact": "Nezuko overcame the sun"
+ },
+ {
+  "q": "هذا المحقق العبقري لا يكاد يأكل إلا نوعاً واحداً من الطعام. ما هو؟",
+  "a": "الحلويات",
+  "src": [
+   "https://myanimelist.net/character/71/L_Lawliet"
+  ],
+  "fact": "L is only ever seen eating sweets"
+ },
+ {
+  "q": "قبل أن يقود ثورة، كان هذا الطالب يهزم الكبار في لعبة. ما هي؟",
+  "a": "الشطرنج",
+  "src": [
+   "https://myanimelist.net/character/417/Lelouch_Lamperouge"
+  ],
+  "fact": "Lelouch is exceptional at chess"
+ },
+ {
+  "q": "دفاتر هذا الطالب مليئة بالملاحظات. عن ماذا يكتب؟",
+  "a": "الأبطال وقدراتهم",
+  "src": [
+   "https://myanimelist.net/character/117909/Izuku_Midoriya"
+  ],
+  "fact": "Deku keeps notebooks analysing heroes"
+ },
+ {
+  "q": "ساحرة خالدة لا تموت، وأكلتها المفضلة وجبة سريعة. ما هي؟",
+  "a": "البيتزا",
+  "src": [
+   "https://myanimelist.net/character/1111/CC"
+  ],
+  "fact": "C.C. is obsessed with pizza"
+ },
+ {
+  "q": "بأي كلمة تنادي هذه الفتاة شريكها في القتال؟",
+  "a": "دارلنغ",
+  "src": [
+   "https://myanimelist.net/character/155679/Zero_Two"
+  ],
+  "fact": "Zero Two calls her partner darling"
+ },
+ {
+  "q": "ماذا يحدث لعيني هذا الشاب إذا غضب؟",
+  "a": "تصيران حمراوين",
+  "src": [
+   "https://myanimelist.net/character/28/Kurapika"
+  ],
+  "fact": "Kurapika's eyes turn scarlet when he is angry"
+ },
+ {
+  "q": "في الليل قاتلة مأجورة، فأين تعمل في النهار؟",
+  "a": "في البلدية",
+  "src": [
+   "https://myanimelist.net/character/170329/Yor_Forger"
+  ],
+  "fact": "Yor works at city hall; assassin Thorn Princess"
+ },
+ {
+  "q": "لماذا ليس لدورايمون أذنان مع أنه قط آلي؟",
+  "a": "أكلهما فأر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Doraemon_(character)"
+  ],
+  "fact": "a robot rat nibbled off Doraemon's ears"
+ },
+ {
+  "q": "في فيلم «جاري توتورو» قط عملاق بأرجل كثيرة له وظيفة غريبة. ماذا يعمل؟",
+  "a": "باص",
+  "src": [
+   "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
+  ],
+  "fact": "the Catbus"
+ },
+ {
+  "q": "في فيلم «المخطوفة» (Spirited Away) أكل والدا تشيهيرو طعاماً ليس لهما. إلى ماذا تحولا؟",
+  "a": "خنزيرين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Spirited_Away"
+  ],
+  "fact": "Chihiro's parents turn into pigs"
+ },
+ {
+  "q": "ريوك، إله الموت في مذكرة الموت (Death Note)، مدمن على فاكهة. ما هي؟",
+  "a": "التفاح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ryuk_(Death_Note)"
+  ],
+  "fact": "Ryuk is addicted to apples"
+ },
+ {
+  "q": "ناتسو بطل فيري تيل (Fairy Tail) لا يخاف التنانين، لكن ما الذي يصيبه بالدوار؟",
+  "a": "ركوب المواصلات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fairy_Tail"
+  ],
+  "fact": "Natsu suffers from motion sickness"
+ },
+ {
+  "q": "لماذا انضم ساكوراغي لفريق السلة في سلام دانك (Slam Dunk) وهو يكره اللعبة؟",
+  "a": "ليعجب فتاة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Slam_Dunk_(manga)"
+  ],
+  "fact": "Sakuragi joins to impress Haruko"
+ },
+ {
+  "q": "قبل أن يصير كافكا بطل «الوحش رقم 8» (Kaiju No. 8) وحشاً، ماذا كانت وظيفته؟",
+  "a": "تنظيف جثث الوحوش",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kaiju_No._8",
+   "https://myanimelist.net/character/187463/Kafka_Hibino"
+  ],
+  "fact": "Kafka worked on a monster clean-up crew"
+ },
+ {
+  "q": "كيكي ساحرة عمرها 13 سنة تكسب رزقها بمكنستها الطائرة. ماذا تعمل؟",
+  "a": "توصل الطلبات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service"
+  ],
+  "fact": "Kiki starts a flying courier service"
+ },
+ {
+  "q": "في شتاينز غيت (Steins;Gate) صنع الأصدقاء آلة زمن بالصدفة من جهاز منزلي. ما هو؟",
+  "a": "ميكروويف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Steins%3BGate"
+  ],
+  "fact": "a microwave that can send text messages to the past"
+ },
+ {
+  "q": "في فيلم «قلعة هاول المتحركة» أصابت لعنة الشابة صوفي. إلى ماذا تحولت؟",
+  "a": "امرأة عجوز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)"
+  ],
+  "fact": "Sophie is turned into an old woman"
+ },
+ {
+  "q": "«بوند» كلب عائلة فورجر في سباي فاميلي (Spy x Family) عنده موهبة سرية. ما هي؟",
+  "a": "يرى المستقبل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bond_Forger"
+  ],
+  "fact": "Bond can glimpse the future"
+ },
+ {
+  "q": "يستطيع تدمير العالم بفكرة، لكن حلوى واحدة تهزمه. ما هي؟",
+  "a": "جيلي القهوة",
+  "src": [
+   "https://myanimelist.net/character/90291/Kusuo_Saiki"
+  ],
+  "fact": "Saiki loves coffee jelly"
+ },
+ {
+  "q": "ماش بطل ماشل (Mashle) بلا سحر، كله عضلات. ما الحلوى التي لا يقاومها؟",
+  "a": "كرات الكريمة",
+  "src": [
+   "https://myanimelist.net/character/178609/Mash_Burnedead"
+  ],
+  "fact": "Mash loves cream puffs"
+ },
+ {
+  "q": "رباه خنزير بري في الجبل، ويكشف خصومه من اهتزاز الهواء. أي حاسة عنده خارقة؟",
+  "a": "اللمس",
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Demon_Slayer:_Kimetsu_no_Yaiba_characters"
+  ],
+  "fact": "Inosuke's heightened sense of touch detects vibrations in the air"
+ },
+ {
+  "q": "ساموراي كسول مدمن سكر، ولا يفوّت عدداً من مجلة مانجا حقيقية. ما اسمها؟",
+  "a": "شونن جمب",
+  "src": [
+   "https://myanimelist.net/character/672/Gintoki_Sakata"
+  ],
+  "fact": "Gintoki is obsessed with sweets and Shonen Jump"
+ },
+ {
+  "q": "بعد أن تغيّر جسمه صار كل طعام البشر مقرفاً له. ما المشروب الذي بقي يستمتع به؟",
+  "a": "القهوة",
+  "src": [
+   "https://myanimelist.net/character/87275/Ken_Kaneki"
+  ],
+  "fact": "Kaneki can still consume coffee"
+ },
+ {
+  "q": "هزم أبطال الألعاب كلهم، ثم عجز أمام فتاة عمياء في لعبة لوحية واحدة. ما اسمها؟",
+  "a": "غونغي",
+  "src": [
+   "https://myanimelist.net/character/23277/Meruem"
+  ],
+  "fact": "Meruem could never beat Komugi at Gungi"
+ },
+ {
+  "q": "طاقته تلتصق وتتمدد لأنها تجمع بين خصائص المطاط وشيء آخر. ما هو؟",
+  "a": "العلكة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hisoka"
+  ],
+  "fact": "Bungee Gum has the properties of both rubber and gum"
+ },
+ {
+  "q": "مل هذا الساحر من قتال اللعنات وتركه سنوات. أين عمل قبل أن يعود؟",
+  "a": "موظفاً في شركة",
+  "src": [
+   "https://myanimelist.net/character/164473/Kento_Nanami"
+  ],
+  "fact": "Nanami quit to be a salaryman, then returned to sorcery"
+ },
+ {
+  "q": "يدير مكتباً لطرد الأرواح ويعلّم فتى خارقاً. ما السر الذي يخفيه؟",
+  "a": "لا يملك أي قوة",
+  "src": [
+   "https://myanimelist.net/character/109931/Arataka_Reigen"
+  ],
+  "fact": "Reigen is a self-proclaimed psychic"
+ },
+ {
+  "q": "كانت سلاحاً في الحرب، ثم وجدت عملاً هادئاً ساعدها على فهم المشاعر. ما هو؟",
+  "a": "كتابة الرسائل",
+  "src": [
+   "https://myanimelist.net/character/141354/Violet_Evergarden"
+  ],
+  "fact": "Violet works as an Auto Memory Doll, ghostwriting letters"
+ },
+ {
+  "q": "ممثلة مشهورة لاحظت أن الناس حولها لم يعودوا يرونها. من هي؟",
+  "a": "ماي ساكوراجيما",
+  "src": [
+   "https://myanimelist.net/character/118739/Mai_Sakurajima"
+  ],
+  "fact": "actress Mai Sakurajima becomes invisible to others"
+ },
+ {
+  "q": "ظهرت هذه الفتاة الصماء في فيلم عن التنمر والاعتذار. ما اسم الفيلم؟",
+  "a": "صوت صامت",
+  "src": [
+   "https://myanimelist.net/character/80243/Shouko_Nishimiya"
+  ],
+  "fact": "Shoko Nishimiya is the deaf girl of A Silent Voice (Koe no Katachi)"
+ },
+ {
+  "q": "بعد مقتل أبيه انضم هذا الفتى إلى فرقة محاربين. من قائدها؟",
+  "a": "قاتل أبيه",
+  "src": [
+   "https://myanimelist.net/character/10138/Thorfinn",
+   "https://myanimelist.net/character/13020/Askeladd"
+  ],
+  "fact": "Thorfinn joined Askeladd's band, the man who killed his father"
+ },
+ {
+  "q": "إله متشرد يكتب رقمه على الجدران وينفذ أي طلب. كم ين يأخذ؟",
+  "a": "5",
+  "src": [
+   "https://myanimelist.net/character/84677/Yato"
+  ],
+  "fact": "Yato charges 5 yen"
+ },
+ {
+  "q": "تحوّل البشر كلهم إلى حجر، ثم استيقظ هذا الفتى. بعد كم سنة تقريباً؟",
+  "a": "3700 سنة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dr._Stone"
+  ],
+  "fact": "petrified for about 3,700 years"
+ },
+ {
+  "q": "عصبي ومزاجه متقلب، ونوع واحد من الطقس يفسد يومه. ما هو؟",
+  "a": "المطر",
+  "src": [
+   "https://myanimelist.net/character/209/Kyou_Souma"
+  ],
+  "fact": "Kyo Sohma dislikes rain and water"
+ },
+ {
+  "q": "عينا هذا الساحر نادرتان ولقوتهما اسم فيه رقم. كم العدد؟",
+  "a": "ست عيون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Satoru_Gojo"
+  ],
+  "fact": "Gojo's Six Eyes"
+ },
+ {
+  "q": "لا ينطق إلا بأسماء حشوات كرات الأرز. لماذا؟",
+  "a": "حتى لا يلعن أحداً",
+  "src": [
+   "https://myanimelist.net/character/164478/Toge_Inumaki",
+   "https://en.wikipedia.org/wiki/List_of_Jujutsu_Kaisen_characters"
+  ],
+  "fact": "Inumaki's voice carries cursed speech, so he speaks only in rice ball ingredients"
+ },
+ {
+  "q": "قصيرة وشرسة، والكل في المدرسة يناديها بلقب فيه حيوان. ما هو؟",
+  "a": "نمر",
+  "src": [
+   "https://myanimelist.net/character/12064/Taiga_Aisaka"
+  ],
+  "fact": "Palmtop Tiger"
+ },
+ {
+  "q": "هذا المقاتل فقد ذراعه وركّب ذراعاً من حديد. ماذا يخبئ داخلها؟",
+  "a": "مدفعاً",
+  "src": [
+   "https://myanimelist.net/character/422/Guts"
+  ],
+  "fact": "Guts' prosthetic arm hides a cannon"
+ },
+ {
+  "q": "عضلاتها ضعيفة مع أنها من الهاشيرا، فبماذا تقتل الشياطين؟",
+  "a": "السم",
+  "src": [
+   "https://myanimelist.net/character/146736/Shinobu_Kochou"
+  ],
+  "fact": "Shinobu relies on poisons because of her below-average strength"
+ },
+ {
+  "q": "كيف يشعل هذا الضابط النار من مسافة بعيدة؟",
+  "a": "بفرقعة أصابعه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Roy_Mustang"
+  ],
+  "fact": "his gloves create a spark when he snaps his fingers"
+ },
+ {
+  "q": "أسماء السايان في دراغون بول، مثل فيجيتا وكاكاروت، مأخوذة من شيء في المطبخ. ما هو؟",
+  "a": "الخضار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vegeta"
+  ],
+  "fact": "Saiyan names are puns on vegetables"
+ },
+ {
+  "q": "اسم استوديو جيبلي (Ghibli) أصله كلمة عربية ليبية. ماذا تعني؟",
+  "a": "ريح الصحراء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Studio_Ghibli"
+  ],
+  "fact": "from the Libyan Arabic name for a hot desert wind"
+ },
+ {
+  "q": "في «الخيميائي الفولاذي» خسر إدوارد ساقه أولاً. ماذا دفع بعدها ليعيد روح أخيه؟",
+  "a": "ذراعه اليمنى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fullmetal_Alchemist"
+  ],
+  "fact": "Edward sacrificed his right arm for Alphonse's soul"
+ },
+ {
+  "q": "عرفناه بالعربي باسم «الكابتن ماجد». ما اسمه في النسخة اليابانية؟",
+  "a": "تسوباسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Captain_Tsubasa"
+  ],
+  "fact": "Tsubasa Oozora is the hero of Captain Tsubasa"
+ },
+ {
+  "q": "حلقة بوكيمون عام 1997 أرسلت مئات الأطفال في اليابان إلى المستشفى. ما السبب؟",
+  "a": "أضواء وامضة سريعة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+  ],
+  "fact": "flashing lights induced photosensitive epileptic seizures"
+ },
+ {
+  "q": "فيلم «أكيرا» عام 1988 قال الناس إنه توقع حدثاً في طوكيو. ما هو؟",
+  "a": "أولمبياد 2020",
+  "src": [
+   "https://en.wikipedia.org/wiki/Akira_(1988_film)"
+  ],
+  "fact": "commentators claimed Akira predicted the 2020 Olympics"
+ },
+ {
+  "q": "بطل دراغون بول مستوحى من بطل رواية صينية قديمة، ولهذا كان له ذيل. أي حيوان ذلك البطل؟",
+  "a": "قرد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Goku"
+  ],
+  "fact": "Goku is based on Sun Wukong, the Monkey King"
+ },
+ {
+  "q": "هالو كيتي (Hello Kitty) تصميم ياباني، لكن قصتها الرسمية تقول إنها تعيش قرب مدينة أخرى. ما هي؟",
+  "a": "لندن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hello_Kitty"
+  ],
+  "fact": "she lives in a London suburb with her family"
+ },
+ {
+  "q": "هذا القائد الماكر يخفي اسمه الحقيقي عن رجاله. ما هو؟",
+  "a": "لوسيوس أرتوريوس كاستوس",
+  "src": [
+   "https://myanimelist.net/character/13020/Askeladd"
+  ],
+  "fact": "his real name is Lucius Artorius Castus"
+ },
+ {
+  "q": "زعيم عصابة لا يهاب الرصاص، لكنه يرتعب من نوع خضار. ما هو؟",
+  "a": "اليقطين",
+  "src": [
+   "https://myanimelist.net/character/13580/Aslan_Jade_Callenreese"
+  ],
+  "fact": "quirky phobia: pumpkins"
+ },
+ {
+  "q": "جزء من جسم صائد الجوائز هذا صناعي وليس طبيعياً. ما هو؟",
+  "a": "إحدى عينيه",
+  "src": [
+   "https://myanimelist.net/character/1/Spike_Spiegel"
+  ],
+  "fact": "one of Spike's eyes is artificial"
+ },
+ {
+  "q": "صاحب الكرات الحديدية هذا كتب عبارة على مكان غريب من جسمه. أين؟",
+  "a": "أسنانه",
+  "src": [
+   "https://myanimelist.net/character/11772/Gyro_Zeppeli"
+  ],
+  "fact": "metal teeth inscribed GO! GO! ZEPPELI"
+ },
+ {
+  "q": "صارت هذه الفتاة شبه عديمة الوزن بعد لقاء حيوان غامض. ما هو؟",
+  "a": "سلطعون",
+  "src": [
+   "https://myanimelist.net/character/22037/Hitagi_Senjougahara"
+  ],
+  "fact": "after encountering a mysterious crab she became nearly weightless"
+ },
+ {
+  "q": "مصاصة دماء عمرها 500 سنة، لكن شكلها طفلة. ما الحلوى التي تعشقها؟",
+  "a": "الدونات",
+  "src": [
+   "https://myanimelist.net/character/23602/Shinobu_Oshino"
+  ],
+  "fact": "Shinobu Oshino loves donuts"
+ },
+ {
+  "q": "جسم هذه الشخصية حجر كريم يتكسر بسهولة. كم صلابته؟",
+  "a": "3.5",
+  "src": [
+   "https://myanimelist.net/character/110355/Phosphophyllite"
+  ],
+  "fact": "Phosphophyllite has hardness 3.5"
+ },
+ {
+  "q": "قائدة جادة في العمل وفوضوية في البيت، وتربي معها حيواناً لا يتوقعه أحد. ما هو؟",
+  "a": "بطريق",
+  "src": [
+   "https://myanimelist.net/character/1259/Misato_Katsuragi"
+  ],
+  "fact": "Misato owns the penguin Pen Pen"
+ },
+ {
+  "q": "قبل أن تسكن مع عائلة سوما، أين كانت هذه الطالبة تعيش وحدها؟",
+  "a": "في خيمة",
+  "src": [
+   "https://myanimelist.net/character/207/Tooru_Honda",
+   "https://en.wikipedia.org/wiki/Fruits_Basket"
+  ],
+  "fact": "Tohru lived in a tent"
+ },
+ {
+  "q": "رائدة عمرها 16 سنة تقود جنودها عن بعد بالصوت. بأي لقب ينادونها؟",
+  "a": "هاندلر ون",
+  "src": [
+   "https://myanimelist.net/character/150824/Vladilena_Miliz%C3%A9"
+  ],
+  "fact": "known as Handler One to her subordinates"
+ },
+ {
+  "q": "خجولة جداً، لكنها عازفة غيتار مبهرة. ما اسم فرقتها؟",
+  "a": "كيسوكو باند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bocchi_the_Rock!"
+  ],
+  "fact": "Hitori Gotoh is lead guitarist of Kessoku Band"
+ },
+ {
+  "q": "أين تخزن هذه الفتاة مسدساتها وقنابلها كلها؟",
+  "a": "في درعها",
+  "src": [
+   "https://myanimelist.net/character/38005/Homura_Akemi"
+  ],
+  "fact": "her shield is a storage and time-jump device"
+ },
+ {
+  "q": "يقدّم نفسه للناس كعالم مجنون باسم اخترعه. ما هو؟",
+  "a": "هوين كيوما",
+  "src": [
+   "https://myanimelist.net/character/35252/Rintarou_Okabe"
+  ],
+  "fact": "Okabe calls himself Hououin Kyouma"
+ },
+ {
+  "q": "تبدو فتاة مقهى لطيفة، لكنها هجين مع شيطان خطير. شيطان ماذا؟",
+  "a": "القنبلة",
+  "src": [
+   "https://myanimelist.net/character/174751/Reze"
+  ],
+  "fact": "Reze is the Bomb hybrid"
+ },
+ {
+  "q": "أقصر لاعب في فريقه، لكنه الأفضل في الدفاع. ما مركزه في الكرة الطائرة؟",
+  "a": "ليبيرو",
+  "src": [
+   "https://myanimelist.net/character/67327/Yuu_Nishinoya"
+  ],
+  "fact": "Nishinoya is Karasuno's libero, 159 cm"
+ },
+ {
+  "q": "طالبة منقولة لا يهمها الفوز بقدر متعة المخاطرة. من هي؟",
+  "a": "يوميكو جابامي",
+  "src": [
+   "https://myanimelist.net/character/119413/Yumeko_Jabami"
+  ],
+  "fact": "Yumeko Jabami finds pleasure in taking risks"
+ },
+ {
+  "q": "كابتن موهوب ولسانه لاذع، ويسمي كاغياما «توبيو» بسخرية. من هو؟",
+  "a": "أويكاوا",
+  "src": [
+   "https://myanimelist.net/character/71611/Tooru_Oikawa"
+  ],
+  "fact": "Toru Oikawa mockingly calls Kageyama Tobio-chan"
+ },
+ {
+  "q": "ساحر شاب ارتبطت به روح صديقة طفولته ريكا. من هو؟",
+  "a": "يوتا أوكوتسو",
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_Jujutsu_Kaisen_characters"
+  ],
+  "fact": "Yuta Okkotsu and the cursed spirit Rika"
+ },
+ {
+  "q": "كانت نجمة وهي طفلة ثم انطفأت شهرتها، وتحاول العودة. من هي؟",
+  "a": "كانا أريما",
+  "src": [
+   "https://myanimelist.net/character/188038/Kana_Arima"
+  ],
+  "fact": "former prodigy child actress"
+ },
+ {
+  "q": "طلب موزع أمريكي قص مشاهد من فيلم «الأميرة مونونوكي». ما الهدية التي وصلته مع رسالة «لا قص»؟",
+  "a": "سيف ساموراي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Princess_Mononoke"
+  ],
+  "fact": "a producer sent Harvey Weinstein a samurai sword with the message No cuts"
+ },
+ {
+  "q": "في 1970 مات ملاكم في مانجا يابانية، فاجتمع مئات المعجبين. ماذا أقاموا له؟",
+  "a": "جنازة حقيقية",
+  "src": [
+   "https://en.wikipedia.org/wiki/T%C5%8Dru_Rikiishi"
+  ],
+  "fact": "a real funeral for Toru Rikiishi was held on 24 March 1970"
+ },
+ {
+  "q": "خسر آش بطل بوكيمون دوريات كثيرة. في أي منطقة فاز بلقب الدوري أول مرة؟",
+  "a": "ألولا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ash_Ketchum"
+  ],
+  "fact": "Ash first became a league champion in Alola"
+ },
+ {
+  "q": "في 2008 عينت وزارة الخارجية اليابانية أول «سفير للأنمي». أي شخصية كانت؟",
+  "a": "دورايمون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Doraemon"
+  ],
+  "fact": "Doraemon was appointed the first anime ambassador in 2008"
+ },
+ {
+  "q": "كثيرون يظنون بيكاتشو فأراً. أي حيوان استوحت المصممة شكله منه؟",
+  "a": "سنجاب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pikachu"
+  ],
+  "fact": "the designer based it on a squirrel"
+ },
+ {
+  "q": "في اليابان مطار اسمه «كثبان توتوري» ومعه اسم شخصية أنمي، لأن مؤلفها من تلك المحافظة. من الشخصية؟",
+  "a": "المحقق كونان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tottori_Airport"
+  ],
+  "fact": "nicknamed Tottori Sand Dunes Conan Airport after Detective Conan by Gosho Aoyama"
+ },
+ {
+  "q": "أي أنمي يُعرض منذ 1969 ويحمل رقم غينيس كأطول مسلسل كرتوني؟",
+  "a": "سازاي سان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sazae-san"
+  ],
+  "fact": "Guinness record for the longest-running animated television series"
+ },
+ {
+  "q": "عُرض فيلم «قبر اليراعات» الحزين في السينما مع فيلم آخر مرح بتذكرة واحدة. ما هو؟",
+  "a": "جاري توتورو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies"
+  ],
+  "fact": "released as a double feature with My Neighbor Totoro"
+ },
+ {
+  "q": "من أين جاءت لمؤلف «هجوم العمالقة» فكرة وحوش لا يمكن التفاهم معها؟",
+  "a": "زبون سكران أمسكه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Attack_on_Titan"
+  ],
+  "fact": "idea from a drunk customer who grabbed him at an internet cafe"
+ },
+ {
+  "q": "كلب ذكي جداً يعيش مع طاقم كاوبوي بيبوب (Cowboy Bebop) في الفضاء. ما سلالته؟",
+  "a": "كورغي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cowboy_Bebop"
+  ],
+  "fact": "Ein is a genetically engineered Pembroke Welsh Corgi"
+ },
+ {
+  "q": "في مدينة كاماكورا يتجمع السياح لتصوير مكان ظهر في سلام دانك. ما هو؟",
+  "a": "تقاطع قطار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Slam_Dunk_(manga)"
+  ],
+  "fact": "the Kamakurakokomae No. 1 railroad crossing"
+ }
+]

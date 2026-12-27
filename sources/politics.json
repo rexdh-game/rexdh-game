@@ -1,43 +1,11 @@
 [
  {
-  "q": "ما عاصمة كازاخستان التي تغيّر اسمها إلى «نور سلطان» عام 2019، ثم استعادت اسمها السابق عام 2022؟",
-  "a": "أستانا",
-  "src": [
-   "https://en.wikipedia.org/wiki/Astana"
-  ],
-  "fact": "Renamed Nur-Sultan in March 2019; reverted to Astana in September 2022."
- },
- {
-  "q": "ما الدولة الصغيرة، غير الفاتيكان، التي تحيط بها إيطاليا من كل الجهات؟",
-  "a": "سان مارينو",
-  "src": [
-   "https://en.wikipedia.org/wiki/San_Marino"
-  ],
-  "fact": "San Marino is an enclave completely surrounded by Italy."
- },
- {
-  "q": "فازت الرياض عام 2023 باستضافة إكسبو 2030 بعد منافسة روما ومدينة من كوريا الجنوبية. ما هذه المدينة؟",
-  "a": "بوسان",
-  "src": [
-   "https://en.wikipedia.org/wiki/Expo_2030"
-  ],
-  "fact": "On 28 Nov 2023 Riyadh won with 119 votes over Busan (29) and Rome (17)."
- },
- {
   "q": "في أي مدينة وُقّع ميثاق تأسيس مجلس التعاون لدول الخليج العربية عام 1981؟",
   "a": "أبوظبي",
   "src": [
    "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council"
   ],
   "fact": "The GCC Charter was signed on 25 May 1981 in Abu Dhabi."
- },
- {
-  "q": "ما المنتجع الرئاسي الأمريكي الذي حملت اسمه الاتفاقيات الموقّعة بين مصر وإسرائيل عام 1978؟",
-  "a": "كامب ديفيد",
-  "src": [
-   "https://en.wikipedia.org/wiki/Camp_David"
-  ],
-  "fact": "Camp David is the country retreat of the US president; the Camp David Accords date from 1978."
  },
  {
   "q": "ما الاسم الرسمي منذ عام 2012 للبرج الذي يسمّيه الناس «بيغ بن» في لندن؟",
@@ -48,28 +16,708 @@
   "fact": "The tower was renamed Elizabeth Tower in 2012 for the Diamond Jubilee of Queen Elizabeth II."
  },
  {
-  "q": "من السياسي الأمريكي مؤلف مذكرات Hillbilly Elegy التي صارت فيلماً عام 2020، ثم أصبح نائباً للرئيس في يناير 2025؟",
-  "a": "جيه دي فانس",
-  "src": [
-   "https://en.wikipedia.org/wiki/Hillbilly_Elegy",
-   "https://en.wikipedia.org/wiki/JD_Vance"
-  ],
-  "fact": "Hillbilly Elegy is a 2016 memoir by JD Vance, adapted into a 2020 film directed by Ron Howard."
- },
- {
-  "q": "أي مهندس فرنسي شهير شارك في بناء الهيكل المعدني داخل تمثال الحرية في نيويورك؟",
-  "a": "غوستاف إيفل",
-  "src": [
-   "https://en.wikipedia.org/wiki/Statue_of_Liberty"
-  ],
-  "fact": "The statue was designed by sculptor Bartholdi and its metal framework was built by Gustave Eiffel."
- },
- {
   "q": "ما الدولة التي لها حدود برية مع النرويج ومع كوريا الشمالية في الوقت نفسه؟",
   "a": "روسيا",
   "src": [
    "https://en.wikipedia.org/wiki/Geography_of_Russia"
   ],
   "fact": "Russia borders 14 countries by land, including Norway and North Korea."
+ },
+ {
+  "q": "قبل أن يحكم أمريكا كان نجماً في أفلام هوليوود. من هو الرئيس الأمريكي؟",
+  "a": "رونالد ريغان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ronald_Reagan"
+  ],
+  "fact": "Well-known Hollywood film actor before becoming president."
+ },
+ {
+  "q": "رئيس أمريكي رفض إطلاق النار على دب في رحلة صيد، فسُمّيت دمية «التيدي بير» على لقبه. من هو؟",
+  "a": "ثيودور روزفلت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Teddy_bear"
+  ],
+  "fact": "Named after Theodore 'Teddy' Roosevelt after a 1902 bear-hunting trip."
+ },
+ {
+  "q": "القط «لاري» يعيش في مقر رئاسة الوزراء البريطانية بوظيفة رسمية منذ 2011. ما وظيفته؟",
+  "a": "صيد الفئران",
+  "src": [
+   "https://en.wikipedia.org/wiki/Larry_(cat)"
+  ],
+  "fact": "Chief Mouser to the Cabinet Office since 2011."
+ },
+ {
+  "q": "للأمم المتحدة ست لغات رسمية، خمس منها من سنواتها الأولى. ما اللغة التي أُضيفت أخيراً عام 1973؟",
+  "a": "العربية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Official_languages_of_the_United_Nations"
+  ],
+  "fact": "Arabic was added as an official language in 1973."
+ },
+ {
+  "q": "عام 1971 فتحت مباريات رياضة واحدة الباب لعودة العلاقات بين أمريكا والصين. ما الرياضة؟",
+  "a": "تنس الطاولة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ping-pong_diplomacy"
+  ],
+  "fact": "Exchange of table tennis players in 1971 paved the way for Nixon's 1972 visit."
+ },
+ {
+  "q": "أي طائرة لسلاح الجو الأمريكي يركبها الرئيس تأخذ فوراً نداءً لاسلكياً خاصاً. ما هو؟",
+  "a": "إير فورس ون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Air_Force_One"
+  ],
+  "fact": "Call sign for any US Air Force aircraft carrying the president."
+ },
+ {
+  "q": "في انتخابات دول كثيرة يغمس الناخب إصبعه في حبر يصعب مسحه. لماذا؟",
+  "a": "منع التصويت مرتين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Electoral_stain"
+  ],
+  "fact": "Electoral ink is a marker to prevent double voting."
+ },
+ {
+  "q": "في قصة شهيرة من الأمم المتحدة عام 1960، قيل إن الزعيم السوفيتي خروتشوف ضرب الطاولة غاضباً بماذا؟",
+  "a": "حذائه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shoe-banging_incident"
+  ],
+  "fact": "Khrushchev was alleged to have pounded his shoe on his desk on 12 October 1960."
+ },
+ {
+  "q": "حرس بابا الفاتيكان بملابسهم الملونة الشهيرة يجب أن يكونوا من جنسية دولة واحدة. ما هي؟",
+  "a": "سويسرا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Swiss_Guard"
+  ],
+  "fact": "Candidates must be unmarried Swiss Catholic males aged 19-30."
+ },
+ {
+  "q": "مملكة بوتان الصغيرة تقيس نجاح حكومتها بمؤشر غير مألوف بدل الاكتفاء بالناتج المحلي. ماذا يقيس؟",
+  "a": "السعادة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gross_National_Happiness"
+  ],
+  "fact": "Gross National Happiness is the guiding philosophy of Bhutan's government."
+ },
+ {
+  "q": "عام 1989 ارتبك مسؤول في مؤتمر صحفي وأعطى إجابة خاطئة، فتدفق الناس وفُتح في الليلة نفسها. ما هو؟",
+  "a": "جدار برلين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Günter_Schabowski"
+  ],
+  "fact": "Schabowski's mistaken press-conference answer in November 1989 led to the opening of the Berlin Wall."
+ },
+ {
+  "q": "أشهر رمز للسلام واللاعنف في القرن العشرين، والغريب أنه لم يفز بجائزة نوبل للسلام أبداً. من هو؟",
+  "a": "غاندي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nobel_Peace_Prize"
+  ],
+  "fact": "Gandhi is the most discussed omission of the Nobel Peace Prize."
+ },
+ {
+  "q": "فضيحة أسقطت الرئيس نيكسون، واسمها في الأصل اسم مجمع مبانٍ في واشنطن. ما هي؟",
+  "a": "ووترغيت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Watergate_scandal",
+   "https://en.wikipedia.org/wiki/Watergate_complex"
+  ],
+  "fact": "Named after the Watergate complex, whose DNC offices were burgled in 1972."
+ },
+ {
+  "q": "أي قارة خصصتها معاهدة دولية للعلم والسلام، ومنعت فيها أي نشاط عسكري؟",
+  "a": "القارة القطبية الجنوبية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Antarctic_Treaty_System"
+  ],
+  "fact": "Sets Antarctica aside as a scientific preserve and bans military activity."
+ },
+ {
+  "q": "زعيم سوفيتي سابق ظهر عام 1997 في إعلان تلفزيوني لمطاعم بيتزا هت! من هو؟",
+  "a": "ميخائيل غورباتشوف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+  ],
+  "fact": "Appeared in a Pizza Hut commercial in 1997."
+ },
+ {
+  "q": "بطل فيلم «ترميناتور» أرنولد شوارزنيغر صار حاكماً لولاية أمريكية من 2003 إلى 2011. ما هي؟",
+  "a": "كاليفورنيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+  ],
+  "fact": "38th governor of California, 2003-2011."
+ },
+ {
+  "q": "رئيس وزراء باكستان من 2018 إلى 2022 كان قبل السياسة نجماً عالمياً في أي رياضة؟",
+  "a": "الكريكيت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Imran_Khan"
+  ],
+  "fact": "Imran Khan, prime minister 2018-2022, is a former cricketer who captained Pakistan."
+ },
+ {
+  "q": "ما العبارة الدبلوماسية التي تُقال رسمياً لدبلوماسي أجنبي عندما يُطلب منه مغادرة البلد؟",
+  "a": "شخص غير مرغوب فيه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Persona_non_grata"
+  ],
+  "fact": "Persona non grata: a diplomat the host country asks to be recalled."
+ },
+ {
+  "q": "كل سنة قبل عيد الشكر يصدر الرئيس الأمريكي «عفواً رئاسياً» طريفاً عن حيوان. ما هو؟",
+  "a": "الديك الرومي",
+  "src": [
+   "https://en.wikipedia.org/wiki/National_Thanksgiving_Turkey_Presentation"
+  ],
+  "fact": "The president issues a ceremonial pardon to a turkey."
+ },
+ {
+  "q": "عام 1997 غيّرت ولاية تكساس قانونها لتسمح لبعض الناخبين بالتصويت من مكان غريب جداً. أين؟",
+  "a": "الفضاء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Voting_in_space"
+  ],
+  "fact": "1997 Texas law let astronauts vote from space; David Wolf voted from Mir."
+ },
+ {
+  "q": "تُعرف قوات حفظ السلام التابعة للأمم المتحدة بلون خوذاتها وقبعاتها. ما اللون؟",
+  "a": "الأزرق",
+  "src": [
+   "https://en.wikipedia.org/wiki/United_Nations_peacekeeping"
+  ],
+  "fact": "Known as Blue Helmets or Blue Berets."
+ },
+ {
+  "q": "منتجع رئاسي أمريكي سمّاه أيزنهاور على اسم أبيه وحفيده، ثم اشتهر باتفاقيات مصر وإسرائيل. ما اسمه؟",
+  "a": "كامب ديفيد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Camp_David"
+  ],
+  "fact": "Renamed in 1953 by Eisenhower after his father and grandson, both named David."
+ },
+ {
+  "q": "عاصمة في آسيا الوسطى تحمل رقم غينيس لكثرة تغيير اسمها، وكان اسمها «نور سلطان» حتى 2022. ما هي؟",
+  "a": "أستانا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Astana"
+  ],
+  "fact": "Named Nur-Sultan 2019-2022; Guinness record for the capital with the most name changes."
+ },
+ {
+  "q": "من العربي الوحيد الذي تولى الأمانة العامة للأمم المتحدة في القرن العشرين؟",
+  "a": "بطرس بطرس غالي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Boutros_Boutros-Ghali"
+  ],
+  "fact": "Egyptian diplomat, UN Secretary-General 1992-1996."
+ },
+ {
+  "q": "دولة في أمريكا الوسطى ألغت جيشها عام 1948، وصارت إحدى ثكناته متحفاً وطنياً. ما هي؟",
+  "a": "كوستاريكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Military_of_Costa_Rica"
+  ],
+  "fact": "Army abolished 1 December 1948; the Bellavista barracks house the National Museum."
+ },
+ {
+  "q": "أكلة تُباع للناخبين عند مراكز الاقتراع في أستراليا حتى سمّوها «... الديمقراطية». ما هي؟",
+  "a": "النقانق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Democracy_sausage"
+  ],
+  "fact": "Democracy sausage: sausage in bread sold at Australian polling places."
+ },
+ {
+  "q": "الرئيس الأمريكي جيمي كارتر كان قبل السياسة مزارعاً. بأي محصول اشتهر؟",
+  "a": "الفول السوداني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jimmy_Carter"
+  ],
+  "fact": "Returned from the navy to run his family's peanut farm."
+ },
+ {
+  "q": "النشيد الرسمي للاتحاد الأوروبي مأخوذ من السيمفونية التاسعة. من الموسيقار صاحبها؟",
+  "a": "بيتهوفن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Anthem_of_Europe"
+  ],
+  "fact": "Ode to Joy, from Beethoven's 9th Symphony."
+ },
+ {
+  "q": "خصوم الرئيس أندرو جاكسون شبّهوه بحيوان للسخرية منه، فصار لاحقاً رمزاً للحزب الديمقراطي. ما هو؟",
+  "a": "الحمار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)"
+  ],
+  "fact": "Jackson's enemies twisted his name to 'jackass'; the donkey became the party's mascot."
+ },
+ {
+  "q": "من الرئيس الأمريكي الوحيد الذي فاز بالرئاسة أربع مرات؟",
+  "a": "فرانكلين روزفلت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+  ],
+  "fact": "The only US president to have served more than two terms; elected four times."
+ },
+ {
+  "q": "الحقيبة التي ترافق الرئيس الأمريكي لإصدار أمر الضربة النووية لها لقب رياضي. ما هو؟",
+  "a": "كرة القدم (Football)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nuclear_football"
+  ],
+  "fact": "The Presidential Emergency Satchel is nicknamed the nuclear football."
+ },
+ {
+  "q": "عام 1814 دخلت جيوش دولة أجنبية واشنطن وأحرقت البيت الأبيض. ما الدولة؟",
+  "a": "بريطانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Burning_of_Washington"
+  ],
+  "fact": "British forces burned the White House on 24 August 1814."
+ },
+ {
+  "q": "مكتب «ريزولوت» الشهير في البيت الأبيض هدية من الملكة فيكتوريا. من خشب ماذا صُنع؟",
+  "a": "سفينة استكشاف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Resolute_desk"
+  ],
+  "fact": "Built from the oak timbers of the British Arctic exploration ship HMS Resolute."
+ },
+ {
+  "q": "في غامبيا ينتخبون الرئيس بدون أوراق. ماذا يُسقط الناخب في برميل مرشحه فيرنّ جرس؟",
+  "a": "كرة زجاجية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Elections_in_the_Gambia"
+  ],
+  "fact": "Voters drop marbles in drums; a bell rings as the marble falls."
+ },
+ {
+  "q": "المسافة بين مقاعد الحكومة والمعارضة في مجلس العموم البريطاني يُقال إنها تساوي طول ماذا؟",
+  "a": "سيفين",
+  "src": [
+   "https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom"
+  ],
+  "fact": "13 feet, said to be equivalent to two swords' length."
+ },
+ {
+  "q": "زعيم ألقى أطول خطاب أمام الجمعية العامة للأمم المتحدة: أربع ساعات ونصف عام 1960! من هو؟",
+  "a": "فيدل كاسترو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fidel_Castro"
+  ],
+  "fact": "Longest speech ever before the UN General Assembly, about four and a half hours."
+ },
+ {
+  "q": "مملكة أفريقية غيّر ملكها اسمها عام 2018، ومن الأسباب أن الناس كانوا يخلطون بينها وبين سويسرا. ما اسمها الجديد؟",
+  "a": "إسواتيني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Eswatini"
+  ],
+  "fact": "Swaziland renamed Eswatini in 2018, partly to prevent confusion with Switzerland."
+ },
+ {
+  "q": "دولة آسيوية يتناوب على عرشها تسعة سلاطين وحكام، لكل واحد خمس سنوات. ما هي؟",
+  "a": "ماليزيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Yang_di-Pertuan_Agong"
+  ],
+  "fact": "King of Malaysia elected for five years by and from nine state rulers."
+ },
+ {
+  "q": "دولة أوروبية بقيت 541 يوماً تتفاوض على تشكيل حكومتها بعد انتخابات 2010. ما هي؟",
+  "a": "بلجيكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/2010–2011_Belgian_government_formation"
+  ],
+  "fact": "541 days of negotiations until December 2011."
+ },
+ {
+  "q": "عام 2018 عيّنت بريطانيا مسؤولاً وزارياً لمشكلة نفسية واجتماعية، في سابقة عالمية. ما المشكلة؟",
+  "a": "الوحدة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Loneliness"
+  ],
+  "fact": "In 2018 Britain became the first country to appoint a ministerial lead for loneliness."
+ },
+ {
+  "q": "رئيس الوزراء البريطاني تشرشل فاز بجائزة نوبل، لكن ليس للسلام. في أي مجال؟",
+  "a": "الأدب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Winston_Churchill"
+  ],
+  "fact": "Nobel Prize in Literature, 1953."
+ },
+ {
+  "q": "طفلة عمرها 11 سنة كتبت رسالة إلى لينكولن قبل انتخابه تنصحه بتغيير شكله، فسمع كلامها. بماذا نصحته؟",
+  "a": "إطالة اللحية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Grace_Bedell"
+  ],
+  "fact": "Grace Bedell, 11, encouraged Abraham Lincoln to grow a beard."
+ },
+ {
+  "q": "ثلاثة من أول خمسة رؤساء لأمريكا ماتوا في اليوم نفسه من السنة، وهو يوم وطني. ما التاريخ؟",
+  "a": "4 يوليو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Independence_Day_(United_States)"
+  ],
+  "fact": "Adams and Jefferson died on 4 July 1826, Monroe on 4 July 1831."
+ },
+ {
+  "q": "لماذا لا يغنّي لاعبو منتخب إسبانيا مع نشيدهم الوطني؟",
+  "a": "ليس له كلمات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Marcha_Real"
+  ],
+  "fact": "One of the few national anthems with no official lyrics."
+ },
+ {
+  "q": "ما آخر دولة انضمت إلى جامعة الدول العربية (عام 1993)؟",
+  "a": "جزر القمر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League"
+  ],
+  "fact": "Comoros joined on 20 November 1993, the latest enlargement."
+ },
+ {
+  "q": "أُعلن اتحاد الإمارات في ديسمبر 1971 بست إمارات. ما الإمارة السابعة التي انضمت في فبراير 1972؟",
+  "a": "رأس الخيمة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
+  ],
+  "fact": "Joined the UAE on 10 February 1972."
+ },
+ {
+  "q": "بند «الهجوم على عضو هجوم على الجميع» في حلف الناتو فُعّل مرة واحدة حتى 2025. بعد أي حدث؟",
+  "a": "هجمات 11 سبتمبر",
+  "src": [
+   "https://en.wikipedia.org/wiki/NATO"
+  ],
+  "fact": "Article 5 was invoked for the first and only time after the September 11 attacks."
+ },
+ {
+  "q": "عام 1989 دفع السوفييت ثمن بضاعة شركة مشروبات غازية بغواصات وسفن حربية قديمة! ما الشركة؟",
+  "a": "بيبسي",
+  "src": [
+   "https://en.wikipedia.org/wiki/PepsiCo"
+  ],
+  "fact": "In 1989 PepsiCo bartered for 17 old submarines, a frigate, a cruiser and a destroyer."
+ },
+ {
+  "q": "قبل أن تصبح المستشارة الألمانية أنجيلا ميركل سياسية، كانت عالمة بشهادة دكتوراه. في أي علم؟",
+  "a": "الكيمياء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Angela_Merkel"
+  ],
+  "fact": "Doctorate in quantum chemistry, 1986."
+ },
+ {
+  "q": "مصطلحا «اليمين» و«اليسار» في السياسة جاءا من أماكن جلوس النواب في ثورة أي دولة؟",
+  "a": "فرنسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Left–right_politics"
+  ],
+  "fact": "Originated in the seating of the French National Assembly during the Revolution."
+ },
+ {
+  "q": "كلمة «فيتو» لاتينية قديمة استخدمها الرومان في السياسة. ماذا تعني حرفياً؟",
+  "a": "أنا أمنع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Veto"
+  ],
+  "fact": "Latin for 'I forbid'."
+ },
+ {
+  "q": "منصة عسكرية مهجورة في البحر قرب إنجلترا أعلنتها عائلة «دولة مستقلة» عام 1967. ما اسمها؟",
+  "a": "سيلاند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Principality_of_Sealand"
+  ],
+  "fact": "Declared on HM Fort Roughs by Paddy Roy Bates, 2 September 1967."
+ },
+ {
+  "q": "دولة أوروبية انقسمت سلمياً إلى دولتين عام 1993، فسمّوا ذلك «الطلاق المخملي». ما اسمها قبل الانقسام؟",
+  "a": "تشيكوسلوفاكيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+  ],
+  "fact": "The Velvet Divorce."
+ },
+ {
+  "q": "عاصمة أفريقية تحمل اسم رئيس أمريكي (جيمس مونرو). ما هي؟",
+  "a": "مونروفيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Monrovia"
+  ],
+  "fact": "Liberia's capital, named for US President James Monroe."
+ },
+ {
+  "q": "رئاسة أمريكا عام 2000 حُسمت بفارق 537 صوتاً فقط في ولاية واحدة. ما هي؟",
+  "a": "فلوريدا",
+  "src": [
+   "https://en.wikipedia.org/wiki/2000_United_States_presidential_election_recount_in_Florida"
+  ],
+  "fact": "Florida settled in Bush's favour by 537 votes."
+ },
+ {
+  "q": "في الحرب العالمية الثانية تدرّبت الأميرة إليزابيث، الملكة لاحقاً، على مهنة لم تتوقعها. ما هي؟",
+  "a": "ميكانيكية سيارات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Elizabeth_II"
+  ],
+  "fact": "Trained as a driver and mechanic in the Auxiliary Territorial Service."
+ },
+ {
+  "q": "في انتخابات بلدية ساو باولو 1959 حصد حيوان من حديقة الحيوان نحو 100 ألف صوت احتجاجاً. ما هو؟",
+  "a": "وحيد القرن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cacareco"
+  ],
+  "fact": "Cacareco the rhinoceros won about 100,000 protest votes."
+ },
+ {
+  "q": "الوحيد الذي حكم أمريكا دون أن يُنتخب رئيساً ولا نائباً للرئيس. من هو؟",
+  "a": "جيرالد فورد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gerald_Ford"
+  ],
+  "fact": "Only person to serve as president without winning an election for president or vice president."
+ },
+ {
+  "q": "«الهاتف الأحمر» بين موسكو وواشنطن لم يكن هاتفاً أصلاً! ما الجهاز الذي بدأ به الخط الساخن عام 1963؟",
+  "a": "طابعة برقية (تلتايب)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Moscow–Washington_hotline"
+  ],
+  "fact": "Never a telephone line; the first implementation used Teletype equipment."
+ },
+ {
+  "q": "خريطة العالم في شعار الأمم المتحدة مرسومة من زاوية غريبة. ما النقطة التي في وسطها؟",
+  "a": "القطب الشمالي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Flag_of_the_United_Nations"
+  ],
+  "fact": "Azimuthal equidistant projection centred on the North Pole."
+ },
+ {
+  "q": "رئيس مجلس اللوردات البريطاني لا يجلس على كرسي عادي، بل على مقعد كبير محشو بماذا؟",
+  "a": "الصوف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Woolsack"
+  ],
+  "fact": "The Woolsack is the wool-stuffed seat of the Lord Speaker."
+ },
+ {
+  "q": "عندما يذهب ملك بريطانيا لافتتاح البرلمان، يُحتجز شخص «رهينة» رمزية في القصر حتى يعود. من يكون؟",
+  "a": "عضو في البرلمان",
+  "src": [
+   "https://en.wikipedia.org/wiki/State_Opening_of_Parliament"
+  ],
+  "fact": "An MP is ceremonially held hostage at Buckingham Palace until the monarch returns."
+ },
+ {
+  "q": "دولة خرج جيشها عام 1866 بثمانين جندياً وعاد بواحد وثمانين، لأنهم كسبوا صديقاً! ما هي؟",
+  "a": "ليختنشتاين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Liechtenstein"
+  ],
+  "fact": "Army of 80 men in 1866 numbered 81 on return, joined by an Italian liaison."
+ },
+ {
+  "q": "رئيس فرنسا يحمل تلقائياً لقب «أمير» في دولة أخرى يتقاسمه مع أسقف إسباني. ما هي الدولة؟",
+  "a": "أندورا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Co-Princes_of_Andorra"
+  ],
+  "fact": "Co-princes are the president of France and the bishop of Urgell."
+ },
+ {
+  "q": "جمهورية أوروبية صغيرة لها رئيسان في وقت واحد، ويتغيران كل ستة أشهر. ما هي؟",
+  "a": "سان مارينو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Captains_Regent"
+  ],
+  "fact": "Two Captains Regent serve six-month terms."
+ },
+ {
+  "q": "دولة تنازعت مع كندا على جزيرة قطبية صغيرة، فكان كل طرف يترك فيها علماً وزجاجة هدية للآخر. ما هي؟",
+  "a": "الدنمارك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Whisky_War"
+  ],
+  "fact": "The amicable Whisky War over Hans Island ended in 2022."
+ },
+ {
+  "q": "جورج واشنطن لم يسكن البيت الأبيض أبداً. من أول رئيس أمريكي سكنه؟",
+  "a": "جون آدامز",
+  "src": [
+   "https://en.wikipedia.org/wiki/John_Adams"
+  ],
+  "fact": "First president to reside in the White House."
+ },
+ {
+  "q": "قبل ترامب، رئيس واحد فقط رجع للبيت الأبيض بعد أن خسره، فكان الرئيس 22 والرئيس 24. من هو؟",
+  "a": "غروفر كليفلاند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Grover_Cleveland"
+  ],
+  "fact": "First US president to serve nonconsecutive terms (22nd and 24th)."
+ },
+ {
+  "q": "اختصار «بريك» لم يبتكره سياسي، بل خبير في بنك استثماري أمريكي عام 2001. ما البنك؟",
+  "a": "غولدمان ساكس",
+  "src": [
+   "https://en.wikipedia.org/wiki/BRICS"
+  ],
+  "fact": "Coined in 2001 by Jim O'Neill of Goldman Sachs."
+ },
+ {
+  "q": "كاتب مسرحي معارض صار آخر رئيس لتشيكوسلوفاكيا وأول رئيس للتشيك. من هو؟",
+  "a": "فاتسلاف هافيل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Václav_Havel"
+  ],
+  "fact": "Playwright and dissident, last president of Czechoslovakia and first of the Czech Republic."
+ },
+ {
+  "q": "سيميون الثاني كان ملكاً وهو طفل، ثم رجع بعد عقود وفاز برئاسة الوزراء بالانتخاب عام 2001. في أي دولة؟",
+  "a": "بلغاريا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha"
+  ],
+  "fact": "Tsar of Bulgaria 1943-46, prime minister 2001-05."
+ },
+ {
+  "q": "رئيس وزراء بولندا عام 1919، بادريفسكي، كان نجماً عالمياً يملأ المسارح. ماذا كان يعمل؟",
+  "a": "عازف بيانو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ignacy_Jan_Paderewski"
+  ],
+  "fact": "World-famous pianist who became prime minister of Poland in 1919."
+ },
+ {
+  "q": "لقب «المرأة الحديدية» لتاتشر لم يأتِ من البريطانيين، بل من صحفي من أي دولة؟",
+  "a": "الاتحاد السوفيتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Margaret_Thatcher"
+  ],
+  "fact": "A Soviet journalist dubbed her the Iron Lady."
+ },
+ {
+  "q": "تعطيل التصويت في مجلس الشيوخ الأمريكي بخطاب لا ينتهي له اسم مأخوذ من كلمة تعني القرصان الناهب. ما هو؟",
+  "a": "فيليبستر (Filibuster)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Filibuster"
+  ],
+  "fact": "From Dutch vrijbuiter, 'freebooter', a pillaging adventurer."
+ },
+ {
+  "q": "التلاعب برسم الدوائر الانتخابية اسمه Gerrymandering، لأن دائرة رُسمت عام 1812 بشكل حيوان. ما هو؟",
+  "a": "السلمندر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gerrymandering"
+  ],
+  "fact": "Portmanteau of Gerry and salamander."
+ },
+ {
+  "q": "كلمة Candidate (مرشح) أصلها لون الثوب الذي لبسه مرشحو روما القديمة. ما اللون؟",
+  "a": "الأبيض",
+  "src": [
+   "https://en.wikipedia.org/wiki/Candidate"
+  ],
+  "fact": "From candidus: candidates wore the bleached white toga candida."
+ },
+ {
+  "q": "في أثينا القديمة كانوا يصوّتون على نفي سياسي عشر سنوات بكتابة اسمه على ماذا؟",
+  "a": "قطع فخار مكسور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ostracism"
+  ],
+  "fact": "Ostracism derives from ostraka, pottery sherds used as voting tokens."
+ },
+ {
+  "q": "وكيل أراضٍ في أيرلندا قاطعه الناس كلهم عام 1880، فصار اسمه كلمة إنجليزية معناها «المقاطعة». ما اسمه؟",
+  "a": "بويكوت (Boycott)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Charles_Boycott"
+  ],
+  "fact": "Captain Charles Boycott's ostracism gave English the word boycott."
+ },
+ {
+  "q": "رئيس أمريكي رفع الجريدة ضاحكاً في صورة شهيرة، لأن عنوانها أعلن خسارته وهو الفائز! من هو؟",
+  "a": "هاري ترومان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dewey_Defeats_Truman"
+  ],
+  "fact": "Truman holding the erroneous Chicago Daily Tribune headline, November 1948."
+ },
+ {
+  "q": "من الأمين العام للأمم المتحدة الذي مات في تحطم طائرة عام 1961 ومُنح نوبل للسلام بعد وفاته؟",
+  "a": "داغ همرشولد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dag_Hammarskjöld"
+  ],
+  "fact": "Died in a plane crash in 1961; only posthumous recipient of the Nobel Peace Prize."
+ },
+ {
+  "q": "دبلوماسي مصري لُقّب بـ«الباشا» كان أول أمين عام لجامعة الدول العربية. من هو؟",
+  "a": "عبد الرحمن عزام",
+  "src": [
+   "https://en.wikipedia.org/wiki/Abdul_Rahman_Hassan_Azzam"
+  ],
+  "fact": "Azzam Pasha, first Secretary-General of the Arab League, 1945-1952."
+ },
+ {
+  "q": "أول امرأة في العالم تصبح رئيسة وزراء كانت من سريلانكا عام 1960. ما اسم عائلتها؟",
+  "a": "باندرانايكه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sirimavo_Bandaranaike"
+  ],
+  "fact": "Sirimavo Bandaranaike became the world's first female prime minister in 1960."
+ },
+ {
+  "q": "ما أول دولة في العالم أعطت كل النساء حق التصويت في الانتخابات البرلمانية (1893)؟",
+  "a": "نيوزيلندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand"
+  ],
+  "fact": "First nation in which all women had the right to vote in parliamentary elections."
+ },
+ {
+  "q": "مات حيوان في حقل بطاطس عام 1859، فكادت الحرب تشتعل بين أمريكا وبريطانيا على جزيرة حدودية! ما هذا الحيوان؟",
+  "a": "خنزير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+  ],
+  "fact": "The 1859 US-UK confrontation over the San Juan Islands was triggered by the shooting of a pig that was eating potatoes."
+ },
+ {
+  "q": "أرض مقر الأمم المتحدة في نيويورك اشتراها ملياردير وتبرع بها. من أي عائلة شهيرة؟",
+  "a": "روكفلر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+  ],
+  "fact": "Land purchase funded by John D. Rockefeller Jr."
+ },
+ {
+  "q": "سفينة حربية أمريكية التقى على متنها الملك عبدالعزيز بالرئيس روزفلت عام 1945. ما اسمها؟",
+  "a": "كوينسي (Quincy)",
+  "src": [
+   "https://en.wikipedia.org/wiki/USS_Quincy_(CA-71)"
+  ],
+  "fact": "Roosevelt and King Abdulaziz met aboard USS Quincy on 14 February 1945."
+ },
+ {
+  "q": "قبل تمثال الحرية، اقترح مصممه تمثالاً لفلاحة عربية تحمل مشعلاً عند مدخل ممر مائي شهير. ما هو؟",
+  "a": "قناة السويس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+  ],
+  "fact": "Bartholdi proposed a torch-bearing fellah for the northern entrance to the Suez Canal."
  }
 ]

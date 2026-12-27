@@ -1,51 +1,11 @@
 [
  {
-  "q": "من سجّل هدف إسبانيا الوحيد في نهائي مونديال 2026 أمام الأرجنتين في الوقت الإضافي؟",
-  "a": "فيران توريس",
-  "src": [
-   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final"
-  ],
-  "fact": "Ferran Torres 106', from a Nico Williams header"
- },
- {
-  "q": "من فاز بجائزة أفضل لاعب شاب في مونديال 2026؟",
-  "a": "باو كوبارسي",
-  "src": [
-   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
-  ],
-  "fact": "Pau Cubarsi won the Young Player Award"
- },
- {
-  "q": "من الحارس الذي فاز بالقفاز الذهبي في مونديال 2026؟",
-  "a": "أوناي سيمون",
-  "src": [
-   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
-  ],
-  "fact": "Unai Simon won the Golden Glove"
- },
- {
-  "q": "من ظل 12 عاماً الهداف التاريخي لكأس العالم برصيد 16 هدفاً، حتى تجاوزه ميسي ومبابي في مونديال 2026؟",
-  "a": "ميروسلاف كلوزه",
-  "src": [
-   "https://en.wikipedia.org/wiki/Miroslav_Klose"
-  ],
-  "fact": "Record holder with 16 goals for twelve years until Messi and Mbappe in 2026"
- },
- {
   "q": "سجّل كريستيانو رونالدو هاتريك في مباراة انتهت 3-3 في مونديال 2018، آخرها من ركلة حرة. ضد أي منتخب؟",
   "a": "إسبانيا",
   "src": [
    "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_B"
   ],
   "fact": "Ronaldo hat-trick in Portugal 3-3 Spain"
- },
- {
-  "q": "من كان صاحب الرقم القياسي لأكثر عدد مباريات في كأس العالم (25 مباراة) قبل أن يتجاوزه ميسي؟",
-  "a": "لوثار ماتيوس",
-  "src": [
-   "https://en.wikipedia.org/wiki/Lothar_Matthäus"
-  ],
-  "fact": "Then-record 25 World Cup matches, since eclipsed by Messi"
  },
  {
   "q": "ما أصغر بلد في التاريخ، سكاناً ومساحة، يتأهل إلى كأس العالم (حتى مونديال 2026)؟",
@@ -88,22 +48,6 @@
   "fact": "Winning penalty from Achraf Hakimi via a panenka"
  },
  {
-  "q": "من سجّل هدف فرنسا المبكر في الدقيقة الخامسة ضد المغرب في نصف نهائي مونديال 2022؟",
-  "a": "ثيو هيرنانديز",
-  "src": [
-   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
-  ],
-  "fact": "Theo Hernandez volley in the fifth minute; Kolo Muani added the second at 79'"
- },
- {
-  "q": "من سجّل أول هدف في مونديال قطر 2022؟",
-  "a": "إينر فالنسيا (الإكوادور)",
-  "src": [
-   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_A"
-  ],
-  "fact": "Enner Valencia penalty in the 16th minute of the opening match"
- },
- {
   "q": "ترك مانويل نوير مرماه ليهاجم في مونديال 2018، فسجّل كوري في المرمى الخالي وودّعت ألمانيا البطولة. من هو؟",
   "a": "سون هيونغ مين",
   "src": [
@@ -136,37 +80,645 @@
   "fact": "Petit added the third goal in second-half injury time"
  },
  {
-  "q": "من اللاعب التونسي الذي سجّل هدف الفوز على فرنسا في مونديال 2022؟",
-  "a": "وهبي الخزري",
+  "q": "من المهاجم الذي أبعد الكرة بيده عن خط المرمى في الدقيقة الأخيرة، فحرم غانا من نصف نهائي مونديال 2010؟",
+  "a": "لويس سواريز",
   "src": [
-   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_D"
+   "https://en.wikipedia.org/wiki/Luis_Suárez_(footballer,_born_1987)"
   ],
-  "fact": "Wahbi Khazri 58', Tunisia 1-0 France"
+  "fact": "Goal-line handball v Ghana at the 2010 World Cup"
  },
  {
-  "q": "ما المنتخبان اللذان لعبا افتتاح مونديال 2010، ثم تكررت المواجهة نفسها في افتتاح مونديال 2026؟",
-  "a": "المكسيك وجنوب أفريقيا",
+  "q": "مدافع إيطالي أنزل قميصه عن كتفه في مونديال 2014 ليُري الحكم آثار أسنان مهاجم أوروغواي! من هو؟",
+  "a": "جورجيو كيليني",
   "src": [
-   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_A",
-   "https://www.pbs.org/newshour/world/mexico-hosts-south-africa-in-opening-match-as-world-cup-begins",
-   "https://africa.espn.com/football/story/_/id/49033183/mexico-south-africa-2026-world-cup-azetca-opening-game"
+   "https://en.wikipedia.org/wiki/Giorgio_Chiellini"
   ],
-  "fact": "Mexico beat South Africa 2-0 in the 2026 opener at Estadio Azteca; their previous meeting was the 1-1 draw in the 2010 opening match."
+  "fact": "Bitten on the left shoulder by the Uruguay striker at the 2014 World Cup"
  },
  {
-  "q": "من أول لاعب في التاريخ سجّل هاتريك في نهائي كأس العالم؟",
-  "a": "جيف هيرست (إنجلترا 1966)",
+  "q": "ماذا ألبس أمير قطر ليونيل ميسي قبل أن يرفع كأس العالم 2022؟",
+  "a": "البشت",
   "src": [
-   "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final"
+   "https://en.wikipedia.org/wiki/Bisht_(clothing)"
   ],
-  "fact": "Hurst's hat-trick, the first in a World Cup final"
+  "fact": "The Emir of Qatar placed a bisht on Messi before he was handed the trophy"
  },
  {
-  "q": "غابت إيطاليا عن المونديال للمرة الثالثة على التوالي في 2026. من أقصاها بركلات الترجيح في الملحق؟",
-  "a": "البوسنة والهرسك",
+  "q": "كيف احتفلت السعودية رسمياً في اليوم التالي لفوزها على الأرجنتين في مونديال 2022؟",
+  "a": "إجازة رسمية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team"
+  ],
+  "fact": "The Saudi King declared a holiday after the win"
+ },
+ {
+  "q": "ملعب 974 في مونديال قطر 2022 صُمم ليُفكك بعد البطولة. ما الأشياء التي بُني منها؟",
+  "a": "حاويات الشحن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Stadium_974"
+  ],
+  "fact": "Built with 974 recycled shipping containers"
+ },
+ {
+  "q": "«بول» كان أشهر محلل في مونديال 2010، توقّع نتائج مباريات ألمانيا والنهائي كلها صح! ماذا كان بول؟",
+  "a": "أخطبوط",
+  "src": [
+   "https://en.wikipedia.org/wiki/Paul_the_Octopus"
+  ],
+  "fact": "The octopus picked all Germany matches and the final correctly in 2010"
+ },
+ {
+  "q": "ما اسم البوق البلاستيكي الذي أزعج مشاهدي مونديال جنوب أفريقيا بصوت يشبه خلية النحل؟",
+  "a": "الفوفوزيلا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vuvuzela"
+  ],
+  "fact": "Horn that drew worldwide attention at the 2010 World Cup"
+ },
+ {
+  "q": "قبل كل مباراة في مونديال 1998 كان الفرنسي لوران بلان يقبّل شيئاً جلباً للحظ. ما هو؟",
+  "a": "رأس الحارس بارتيز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fabien_Barthez"
+  ],
+  "fact": "Laurent Blanc kissed Barthez's shaved head before every match"
+ },
+ {
+  "q": "أداة صغيرة استعملها الحكام في المونديال أول مرة عام 2014، ويختفي أثرها بعد دقائق. ما هي؟",
+  "a": "بخاخ الرغوة",
+  "src": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+  ],
+  "fact": "Vanishing spray for free kicks used for the first time at a World Cup finals"
+ },
+ {
+  "q": "كره البرازيليون لون قميص منتخبهم بعد خسارة مونديال 1950 على أرضهم، فتركوه واختاروا الأصفر. ماذا كان اللون القديم؟",
+  "a": "الأبيض",
+  "src": [
+   "https://en.wikipedia.org/wiki/Brazil_national_football_team"
+  ],
+  "fact": "The 1950 defeat ended white as the default uniform; yellow shirts debuted after"
+ },
+ {
+  "q": "سجّل هدف إيطاليا في نهائي مونديال 2006، ثم تلقى أشهر نطحة في تاريخ كرة القدم. من هو؟",
+  "a": "ماركو ماتيراتزي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Marco_Materazzi"
+  ],
+  "fact": "Scored Italy's equaliser in the 2006 final and was headbutted by Zidane"
+ },
+ {
+  "q": "أوصل إيطاليا إلى نهائي مونديال 1994، ثم أطاح بركلة الترجيح الأخيرة فوق العارضة. من هو؟",
+  "a": "روبرتو باجيو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Roberto_Baggio"
+  ],
+  "fact": "Put Italy's last penalty over the bar in the 1994 final shoot-out"
+ },
+ {
+  "q": "أنهى المباراة بتسعة لاعبين فقط، ومع ذلك هزم الأرجنتين حاملة اللقب في افتتاح مونديال 1990! أي منتخب؟",
+  "a": "الكاميرون",
+  "src": [
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup"
+  ],
+  "fact": "Cameroon beat Argentina 1-0 despite ending with nine men"
+ },
+ {
+  "q": "في أول مباراة مونديال بتاريخه هزم فرنسا بطلة العالم في افتتاح 2002، ورقص لاعبوه حول قميص على الأرض. من؟",
+  "a": "السنغال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Senegal_national_football_team",
+   "https://en.wikipedia.org/wiki/Papa_Bouba_Diop"
+  ],
+  "fact": "Senegal beat France on debut in 2002; players danced around Papa Bouba Diop's shirt"
+ },
+ {
+  "q": "عادة جماهيرية انتشرت في العالم بعد مونديال المكسيك 1986: يقف المشجعون ويجلسون بالتتابع. ما اسمها؟",
+  "a": "الموجة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wave_(audience)"
+  ],
+  "fact": "1986 World Cup broadcasts brought the wave to a global audience, hence Mexican wave"
+ },
+ {
+  "q": "في مونديال 2010 لعب شقيقان ضد بعضهما لأول مرة: أحدهما مع ألمانيا والآخر مع غانا. ما اسم عائلتهما؟",
+  "a": "بواتينغ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kevin-Prince_Boateng"
+  ],
+  "fact": "Jerome (Germany) and Kevin-Prince (Ghana), first brothers on opposing World Cup teams"
+ },
+ {
+  "q": "لماذا جعلوا كرة مونديال 1970 بالأبيض والأسود، وهو الشكل الذي نرسمه لكرة القدم حتى اليوم؟",
+  "a": "لتظهر بوضوح في التلفزيون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Adidas_Telstar"
+  ],
+  "fact": "The pattern aided visibility on black and white television"
+ },
+ {
+  "q": "أي قطعة ملابس لبسها مدرب إنجلترا ساوثغيت في مونديال 2018، فقلّده المشجعون وقفزت مبيعاتها؟",
+  "a": "الصديري",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gareth_Southgate"
+  ],
+  "fact": "Fans dressed in waistcoats in tribute; Marks & Spencer reported a 35% increase"
+ },
+ {
+  "q": "ما الذي رآه الحكم كين أستون في الشارع فأوحى له بفكرة البطاقة الصفراء والحمراء؟",
+  "a": "إشارة المرور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ken_Aston"
+  ],
+  "fact": "Stopping at a traffic light gave him the colour-coding idea; cards first used in 1970"
+ },
+ {
+  "q": "كم كانت النتيجة بعد 29 دقيقة فقط من مباراة ألمانيا والبرازيل الشهيرة في نصف نهائي مونديال 2014؟",
+  "a": "5-0 لألمانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)"
+  ],
+  "fact": "Germany led 5-0 within 29 minutes, four goals in six minutes"
+ },
+ {
+  "q": "في ركلات الترجيح ضد الأرجنتين بمونديال 2006، ماذا كان الحارس الألماني ليمان يُخرج من جوربه قبل كل ركلة؟",
+  "a": "ورقة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jens_Lehmann"
+  ],
+  "fact": "Kept a sheet of paper with Argentine penalty tendencies in his right sock"
+ },
+ {
+  "q": "مهاجم أفريقي عمره 38 سنة خطف الأضواء في مونديال 1990 برقصته عند الراية الركنية. من هو؟",
+  "a": "روجيه ميلا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Roger_Milla"
+  ],
+  "fact": "Four goals in 1990, each celebrated with a dance around the corner flag"
+ },
+ {
+  "q": "أخفى مسؤول إيطالي كأس العالم عن النازيين تحت سريره طوال الحرب العالمية الثانية. في أي شيء وضعها؟",
+  "a": "علبة أحذية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jules_Rimet_Trophy"
+  ],
+  "fact": "Ottorino Barassi hid the trophy in a shoe-box under his bed"
+ },
+ {
+  "q": "اختلف المنتخبان على شيء في نهائي أول مونديال عام 1930، فلُعب كل شوط بواحد مختلف. ما هو؟",
+  "a": "الكرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+  ],
+  "fact": "Because of a dispute a different ball was used in each half, one chosen by each team"
+ },
+ {
+  "q": "في «معجزة برن» عام 1954 لعبت ألمانيا على أرض موحلة بأحذية تتبدّل مساميرها. أي شركة صنعتها؟",
+  "a": "أديداس",
+  "src": [
+   "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final"
+  ],
+  "fact": "German boots supplied by Adidas had exchangeable screw-in studs"
+ },
+ {
+  "q": "منتخب عربي كان سيشارك في أول مونديال عام 1930، لكن عاصفة أخّرته ففاتته السفينة! من هو؟",
+  "a": "مصر",
+  "src": [
+   "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+  ],
+  "fact": "Egypt was delayed by a storm in the Mediterranean and the ship had departed"
+ },
+ {
+  "q": "تقدّم على البرتغال 3-0 في ربع نهائي مونديال 1966، ثم خسر 5-3 بأربعة أهداف من أوزيبيو. أي منتخب؟",
+  "a": "كوريا الشمالية",
+  "src": [
+   "https://en.wikipedia.org/wiki/North_Korea_national_football_team"
+  ],
+  "fact": "Led 3-0, then Eusebio scored four in a 5-3 Portugal win"
+ },
+ {
+  "q": "خرجت إيطاليا مبكراً من مونديال 1966، فاستقبلت الجماهير الغاضبة حافلة المنتخب في المطار برمي ماذا؟",
+  "a": "الطماطم الفاسدة",
   "src": [
    "https://en.wikipedia.org/wiki/Italy_national_football_team"
   ],
-  "fact": "Lost to Bosnia and Herzegovina on penalties on 31 March 2026"
+  "fact": "Fans threw fruit and rotten tomatoes at their bus at the airport"
+ },
+ {
+  "q": "قبل مونديال 1970 احتُجز قائد إنجلترا بوبي مور في كولومبيا بتهمة سرقة لم تثبت. ماذا اتُّهم بسرقته؟",
+  "a": "سوار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bobby_Moore"
+  ],
+  "fact": "Accused of stealing a bracelet from a Bogota jeweller"
+ },
+ {
+  "q": "أسطورة ألماني خُلع كتفه في نصف نهائي مونديال 1970 وانتهت التبديلات، فأكمل اللعب ويده مربوطة. من هو؟",
+  "a": "فرانز بيكنباور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Franz_Beckenbauer"
+  ],
+  "fact": "Dislocated his shoulder v Italy and stayed on with his arm in a sling"
+ },
+ {
+  "q": "تأخرت بداية نهائي مونديال 1974 لأن العمال نسوا إعادة شيء إلى الملعب بعد حفل الختام. ما هو؟",
+  "a": "رايات الركنيات",
+  "src": [
+   "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final"
+  ],
+  "fact": "Ground staff had removed the corner flags and forgot to put them back"
+ },
+ {
+  "q": "من أول منتخب أفريقي وعربي يفوز بمباراة في كأس العالم، وكان ذلك على المكسيك 3-1 عام 1978؟",
+  "a": "تونس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tunisia_national_football_team"
+  ],
+  "fact": "First African and Arab team to win a World Cup match, 3-1 v Mexico in 1978"
+ },
+ {
+  "q": "في مونديال 1982 نزل رئيس اتحاد كرة عربي من المدرجات إلى الملعب، فألغى الحكم هدفاً لفرنسا! أي منتخب كان يلعب؟",
+  "a": "الكويت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fahad_Al-Ahmed_Al-Jaber_Al-Sabah"
+  ],
+  "fact": "Sheikh Fahad stepped onto the field v France in 1982 and the goal was cancelled"
+ },
+ {
+  "q": "تُلعب آخر مباراتين في كل مجموعة بالوقت نفسه بسبب ظلم تعرّض له منتخب عربي في مونديال 1982. من هو؟",
+  "a": "الجزائر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Disgrace_of_Gijón"
+  ],
+  "fact": "West Germany v Austria result eliminated Algeria; final group games now start simultaneously"
+ },
+ {
+  "q": "من الحارس الذي رفع كأس العالم قائداً وعمره 40 سنة، فصار أكبر لاعب يفوز بالبطولة؟",
+  "a": "دينو زوف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dino_Zoff"
+  ],
+  "fact": "Oldest ever World Cup winner, captain of Italy in 1982 aged 40"
+ },
+ {
+  "q": "بصق عليه الهولندي ريكارد مرتين في مونديال 1990، ومع ذلك طُرد الاثنان معاً! من المهاجم الألماني؟",
+  "a": "رودي فولر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rudi_Völler"
+  ],
+  "fact": "Both sent off after Rijkaard spat on him twice in 1990"
+ },
+ {
+  "q": "في حفل افتتاح مونديال 1994 سددت مغنية شهيرة الكرة خارج المرمى من مسافة قريبة، والمرمى انكسر رغم ذلك! من هي؟",
+  "a": "ديانا روس",
+  "src": [
+   "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+  ],
+  "fact": "Ross kicked wide but the goalposts collapsed anyway as part of the stunt"
+ },
+ {
+  "q": "من البرازيلي الذي احتفل بهدفه في مونديال 1994 كأنه يهز طفلاً بين ذراعيه، بعد أيام من ولادة ابنه؟",
+  "a": "بيبيتو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bebeto"
+  ],
+  "fact": "Rocked an imaginary baby after scoring v the Netherlands"
+ },
+ {
+  "q": "أي منتخب صبغ لاعبوه كلهم شعرهم بالأشقر في مونديال 1998 احتفالاً بالتأهل، وحلق مدربهم رأسه؟",
+  "a": "رومانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Anghel_Iordănescu"
+  ],
+  "fact": "Players dyed their hair blonde for the match v Tunisia and the coach shaved his head"
+ },
+ {
+  "q": "طُرد بيكهام في مونديال 1998 بسبب ركلة خفيفة على لاعب أرجنتيني بالغ في السقوط، وصار اليوم مدرباً مشهوراً. من هو؟",
+  "a": "دييغو سيميوني",
+  "src": [
+   "https://en.wikipedia.org/wiki/David_Beckham"
+  ],
+  "fact": "Kicked Simeone, who later admitted over-reacting to get him sent off"
+ },
+ {
+  "q": "نجم حلق رأسه في مونديال 2002 وترك خصلة غريبة في المقدمة، ليشغل الصحافة عن إصابة ساقه. من هو؟",
+  "a": "رونالدو البرازيلي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+  ],
+  "fact": "The haircut was a deliberate distraction from a leg injury"
+ },
+ {
+  "q": "نجم برازيلي ضربته الكرة في فخذه أمام تركيا بمونديال 2002، فسقط ممسكاً وجهه وغرّمه الفيفا على التمثيل. من هو؟",
+  "a": "ريفالدو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rivaldo"
+  ],
+  "fact": "Fined by FIFA after clutching his face when the ball struck his thigh"
+ },
+ {
+  "q": "أشهر خطأ للحكم الإنجليزي غراهام بول: كم بطاقة صفراء أعطى الكرواتي شيمونيتش في مباراة واحدة بمونديال 2006؟",
+  "a": "ثلاث بطاقات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Graham_Poll"
+  ],
+  "fact": "Cautioned Simunic three times before sending him off in Croatia v Australia"
+ },
+ {
+  "q": "هدف إنجليزي في مرمى ألمانيا بمونديال 2010 عبر الخط بوضوح ولم يُحتسب، فعجّل باعتماد تقنية خط المرمى. من سدده؟",
+  "a": "فرانك لامبارد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Goal-line_technology"
+  ],
+  "fact": "Lampard's disallowed goal v Germany in 2010 changed Blatter's stance"
+ },
+ {
+  "q": "من المنتخب الوحيد الذي لم يخسر أي مباراة في مونديال 2010، ومع ذلك خرج من دور المجموعات؟",
+  "a": "نيوزيلندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/New_Zealand_men's_national_football_team"
+  ],
+  "fact": "Only unbeaten side in 2010 with three draws, yet eliminated"
+ },
+ {
+  "q": "حارس هولندي أدخله فان غال في الدقيقة 120 بمونديال 2014 من أجل ركلات الترجيح فقط، فصد ركلتين! من هو؟",
+  "a": "تيم كرول",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tim_Krul"
+  ],
+  "fact": "120th-minute substitute v Costa Rica, saved two penalties"
+ },
+ {
+  "q": "تعادلت اليابان والسنغال في كل شيء بمجموعتهما في مونديال 2018، فتأهلت اليابان بسبب ماذا؟",
+  "a": "بطاقات صفراء أقل",
+  "src": [
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_H"
+  ],
+  "fact": "Fair play rule used for the first time: Japan had fewer yellow cards"
+ },
+ {
+  "q": "مدرب آيسلندا في مونديال 2018 كانت له مهنة ثانية بعيدة عن الكرة، فهو يعالج الناس في بلدته. ما مهنته؟",
+  "a": "طبيب أسنان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Heimir_Hallgrímsson"
+  ],
+  "fact": "Icelandic manager who worked as a dentist in Heimaey"
+ },
+ {
+  "q": "سجّل الكاميروني أبو بكر هدف الفوز على البرازيل في مونديال 2022، ثم طُرد فوراً وصافحه الحكم مبتسماً. لماذا طُرد؟",
+  "a": "خلع قميصه",
+  "src": [
+   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_G"
+  ],
+  "fact": "Removed his shirt, receiving a second yellow card"
+ },
+ {
+  "q": "اسم كرة مونديال قطر 2022 «الرحلة»، لكن نصف النهائي والنهائي لُعبا بكرة لها اسم آخر. ما هو؟",
+  "a": "الحلم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Adidas_Al_Rihla"
+  ],
+  "fact": "Al Hilm (The Dream) replaced Al Rihla for the semi-finals and final"
+ },
+ {
+  "q": "كان هيكتور كاسترو يُلقب بـ«المانكو»، وسجّل آخر أهداف نهائي مونديال 1930. ماذا كان ينقصه؟",
+  "a": "يده اليمنى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Héctor_Castro"
+  ],
+  "fact": "Lost his right forearm to an electric saw at 13; scored Uruguay's fourth goal in the final"
+ },
+ {
+  "q": "سدد الإيطالي مياتزا ركلة جزاء في نصف نهائي 1938 وهو يمسك بيده اليسرى شيئاً انقطع مطاطه. ما هو؟",
+  "a": "سرواله",
+  "src": [
+   "https://en.wikipedia.org/wiki/Giuseppe_Meazza"
+  ],
+  "fact": "His shorts fell as the elastic ripped; he held them with his left hand and scored v Brazil"
+ },
+ {
+  "q": "في حر 40 درجة لعبت النمسا وسويسرا أغزر مباراة أهداف في تاريخ المونديال عام 1954. كم هدفاً سُجّل فيها؟",
+  "a": "12 هدفاً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Austria_v_Switzerland_(1954_FIFA_World_Cup)"
+  ],
+  "fact": "Austria 7-5 Switzerland in 40 C heat"
+ },
+ {
+  "q": "دخل كلب ملعب مباراة البرازيل وإنجلترا في مونديال 1962 وبلّل قميص غريفز. أي نجم برازيلي يُروى أنه أخذه إلى بيته؟",
+  "a": "غارينشا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jimmy_Greaves",
+   "https://en.wikipedia.org/wiki/Garrincha"
+  ],
+  "fact": "Garrincha found it so amusing that he reportedly took the dog home"
+ },
+ {
+  "q": "رفض ملعب ويمبلي استضافة مباراة الأوروغواي وفرنسا في مونديال 1966 لأنه محجوز لحدث آخر. ما هو؟",
+  "a": "سباق كلاب",
+  "src": [
+   "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+  ],
+  "fact": "Wembley's owner refused to cancel regular greyhound racing, so the game moved to White City"
+ },
+ {
+  "q": "يسمونه «الحكم الروسي» الذي احتسب هدف هيرست الجدلي في نهائي 1966، لكنه من بلد آخر سُمّي ملعبه الوطني باسمه. ما هو؟",
+  "a": "أذربيجان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tofiq_Bahramov"
+  ],
+  "fact": "The linesman was Azerbaijani; the national stadium in Baku was renamed after him"
+ },
+ {
+  "q": "أي دولتين دخلتا حرباً حقيقية عام 1969 تزامنت مع شغب مبارياتهما في تصفيات المونديال؟",
+  "a": "السلفادور وهندوراس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Football_War"
+  ],
+  "fact": "The 1969 Football War coincided with rioting during 1970 qualifiers"
+ },
+ {
+  "q": "ركض لاعب من الحائط وركل الكرة بعيداً قبل أن تنفذ البرازيل ركلتها الحرة! لأي منتخب كان يلعب في مونديال 1974؟",
+  "a": "زائير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mwepu_Ilunga"
+  ],
+  "fact": "Zaire's Ilunga ran out of the wall and kicked the free kick away"
+ },
+ {
+  "q": "في مونديال 1974 لبس كرويف قميصاً بخطين بدل ثلاثة خطوط أديداس، لأنه متعاقد مع شركة منافسة. ما هي؟",
+  "a": "بوما",
+  "src": [
+   "https://en.wikipedia.org/wiki/Johan_Cruyff"
+  ],
+  "fact": "Wore two stripes instead of Adidas' three because of his separate Puma deal"
+ },
+ {
+  "q": "حضرت فرنسا والمجر بقمصان بيضاء في مونديال 1978، فلعبت فرنسا بقميص مخطط بالأخضر. من أين جاؤوا به؟",
+  "a": "نادٍ محلي",
+  "src": [
+   "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+  ],
+  "fact": "France wore green and white striped shirts of local club Atletico Kimberley"
+ },
+ {
+  "q": "كادت هولندا تنسحب من نهائي 1978 قبل بدايته، لأن الأرجنتين اعترضت على شيء في معصم أحد لاعبيها. ما هو؟",
+  "a": "جبيرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final"
+  ],
+  "fact": "Argentina questioned the plaster cast on Rene van de Kerkhof's wrist"
+ },
+ {
+  "q": "سجّل زيكو برأسه في مرمى السويد من ركنية بمونديال 1978، والكرة صحيحة تماماً، لكن الهدف أُلغي. لماذا؟",
+  "a": "الحكم أنهى المباراة",
+  "src": [
+   "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+  ],
+  "fact": "Referee Clive Thomas blew for time before Zico's header went in"
+ },
+ {
+  "q": "طُرد باتيستا لاعب الأوروغواي أمام اسكتلندا في مونديال 1986، وهو أسرع طرد في تاريخ البطولة. بعد كم؟",
+  "a": "56 ثانية",
+  "src": [
+   "https://en.wikipedia.org/wiki/José_Batista"
+  ],
+  "fact": "Red card after 56 seconds v Scotland in 1986, a World Cup record"
+ },
+ {
+  "q": "القمصان الزرقاء التي لبستها الأرجنتين يوم هدف «يد الرب» جُهزت على عجل قبل أيام. من أين جاؤوا بها؟",
+  "a": "متاجر مكسيكو سيتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"
+  ],
+  "fact": "A staff member scoured Mexico City shops three days before the match; badges and numbers were added"
+ },
+ {
+  "q": "ما الذي ميّز ملعب بونتياك سيلفردوم في مونديال 1994 عن كل ملاعب المونديالات قبله؟",
+  "a": "ملعب مغطى بالكامل",
+  "src": [
+   "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+  ],
+  "fact": "The first indoor stadium used in a World Cup"
+ },
+ {
+  "q": "من الروسي الذي سجّل خمسة أهداف في مباراة واحدة بمونديال 1994 رغم خروج منتخبه من المجموعات؟",
+  "a": "أوليغ سالينكو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Oleg_Salenko"
+  ],
+  "fact": "Five goals in Russia's 6-1 win v Cameroon on 28 June 1994"
+ },
+ {
+  "q": "من سجّل أول «هدف ذهبي» في تاريخ كأس العالم، وأقصى به باراغواي عام 1998؟",
+  "a": "لوران بلان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Laurent_Blanc"
+  ],
+  "fact": "First golden goal in World Cup history v Paraguay, 28 June 1998"
+ },
+ {
+  "q": "أقصى الكوري آن جونغ هوان إيطاليا من مونديال 2002 وهو يلعب لنادي بيروجيا الإيطالي. ماذا كان رد رئيس ناديه؟",
+  "a": "أعلن طرده",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ahn_Jung-hwan"
+  ],
+  "fact": "Perugia's president said Ahn would never play for the club again"
+ },
+ {
+  "q": "من المنتخب الذي خرج من مونديال 2006 دون أن تهتز شباكه بأي هدف في الوقت الأصلي أو الإضافي؟",
+  "a": "سويسرا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Switzerland_national_football_team"
+  ],
+  "fact": "Only team eliminated without conceding a single goal"
+ },
+ {
+  "q": "بعد هدفه في نهائي 2010 كشف إنييستا قميصاً داخلياً كتب عليه تحية لصديق لاعب رحل قبلها بعام. من هو الصديق؟",
+  "a": "داني خاركي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dani_Jarque"
+  ],
+  "fact": "Iniesta's undershirt honoured his friend Dani Jarque of Espanyol"
+ },
+ {
+  "q": "تصدى حارس آيسلندا هالدورسون لركلة جزاء ميسي في مونديال 2018. ما مهنته الأخرى بعيداً عن الملاعب؟",
+  "a": "مخرج أفلام",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hannes_Þór_Halldórsson"
+  ],
+  "fact": "Worked as a film director, including Iceland's 2012 Eurovision video"
+ },
+ {
+  "q": "في مونديال 2018 سُجّل 12 هدفاً من نوع محرج، وهو ضعف الرقم القياسي السابق. أي نوع؟",
+  "a": "أهداف عكسية",
+  "src": [
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "fact": "Twelve own goals, doubling the record of six set in 1998"
+ },
+ {
+  "q": "مدرب صربي قاد خمسة منتخبات مختلفة في خمسة مونديالات متتالية، منها المكسيك ونيجيريا والصين. من هو؟",
+  "a": "بورا ميلوتينوفيتش",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bora_Milutinović"
+  ],
+  "fact": "Managed at five editions of the World Cup, tied for the record"
+ },
+ {
+  "q": "من الذي اختار بنفسه لاعبي منتخب رومانيا لمونديال 1930، وأقنع أصحاب أعمالهم بمنحهم إجازة؟",
+  "a": "ملك رومانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+  ],
+  "fact": "King Carol II selected the squad personally and negotiated with employers"
+ },
+ {
+  "q": "في نهائي مونديال 2010 تلقى لاعب إسباني ركلة «كونغ فو» في صدره من دي يونغ، ونجا الهولندي من الطرد! من الإسباني؟",
+  "a": "تشابي ألونسو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nigel_de_Jong"
+  ],
+  "fact": "De Jong kicked Xabi Alonso in the chest; referee Webb later said he would have sent him off"
+ },
+ {
+  "q": "رفض قائد الأرجنتين راتين الخروج بعد طرده أمام إنجلترا عام 1966، وجلس محتجاً على شيء يخص الملكة. ما هو؟",
+  "a": "سجادتها الحمراء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Antonio_Rattín"
+  ],
+  "fact": "Sat on the red carpet reserved for the Queen"
+ },
+ {
+  "q": "من اللاعب الوحيد الذي خاض نهائي المونديال مع منتخبين مختلفين: الأرجنتين 1930 ثم إيطاليا 1934؟",
+  "a": "لويس مونتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Luis_Monti"
+  ],
+  "fact": "Played two World Cup finals with two different national teams"
+ },
+ {
+  "q": "سجّل الكولومبي ماركوس كول في مرمى الأسطورة ياشين عام 1962 هدفاً لم يتكرر في مونديالات الرجال. من أين سدده؟",
+  "a": "من الركنية مباشرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Marcos_Coll"
+  ],
+  "fact": "First and only goal direct from a corner (Olympic goal) at a men's World Cup"
+ },
+ {
+  "q": "حمّلت البرازيل حارسها باربوسا خسارة 1950، وبعد 13 سنة أهدوه شيئاً من ملعب ماراكانا فأخذه وأحرقه. ما هو؟",
+  "a": "خشبات المرمى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Moacir_Barbosa_Nascimento"
+  ],
+  "fact": "Given the old wooden Maracana goalposts in 1963, which he took home and burned"
+ },
+ {
+  "q": "لم يكن مقرراً أن تستضيف المكسيك مونديال 1986. أي دولة اختيرت أولاً ثم اعتذرت لأسباب مالية؟",
+  "a": "كولومبيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
+  ],
+  "fact": "Colombia was originally chosen but withdrew largely for economic reasons"
  }
 ]

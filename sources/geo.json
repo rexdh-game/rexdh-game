@@ -1,0 +1,731 @@
+[
+ {
+  "q": "دولة عربية فيها أهرامات أكثر من ضعف عدد أهرامات مصر، ما هي؟",
+  "a": "السودان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nubian_pyramids"
+  ],
+  "fact": "About 255 Nubian pyramids in Sudan, more than double the number in Egypt."
+ },
+ {
+  "q": "ما أكبر دولة في العالم مساحةً ليس فيها أي نهر دائم الجريان؟",
+  "a": "السعودية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Saudi_Arabia"
+  ],
+  "fact": "Largest country in the world without permanent rivers."
+ },
+ {
+  "q": "أي دولة أوروبية يقع نحو ربع أرضها تحت مستوى البحر؟",
+  "a": "هولندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Netherlands"
+  ],
+  "fact": "About 26% of its area is below sea level."
+ },
+ {
+  "q": "دولة تمتد على عرض خمس مناطق زمنية، ومع ذلك كل مدنها تمشي على ساعة واحدة. ما هي؟",
+  "a": "الصين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Time_in_China"
+  ],
+  "fact": "Single standard time UTC+8 although the country spans five geographical time zones."
+ },
+ {
+  "q": "سفن صيد صدئة واقفة وسط الصحراء، لأن البحيرة التي كانت تحتها جفّت بعد تحويل أنهارها للزراعة. ما اسمها؟",
+  "a": "بحر آرال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Aral_Sea",
+   "https://en.wikipedia.org/wiki/Moynaq"
+  ],
+  "fact": "Aral Sea shrank after its rivers were diverted for irrigation; ship graveyard at Moynaq."
+ },
+ {
+  "q": "سمّاها المكتشف إريك الأحمر باسم أخضر جذّاب ليغري الناس بالسكن فيها، مع أنها مغطاة بالجليد. ما هي؟",
+  "a": "غرينلاند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Greenland"
+  ],
+  "fact": "Erik the Red named it Greenland so that people would be attracted there."
+ },
+ {
+  "q": "دولة كاملة مساحتها أصغر من حديقة سنترال بارك في نيويورك، وساحلها أقصر ساحل لدولة تطل على البحر. ما هي؟",
+  "a": "موناكو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Monaco",
+   "https://en.wikipedia.org/wiki/Central_Park"
+  ],
+  "fact": "Monaco 2.08 km2 vs Central Park 843 acres (3.41 km2); shortest national coastline 3.83 km."
+ },
+ {
+  "q": "دولة لم تكتفِ بعاصمة واحدة، فعندها ثلاث: للحكومة وللبرلمان وللقضاء. ما هي؟",
+  "a": "جنوب أفريقيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/South_Africa"
+  ],
+  "fact": "Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)."
+ },
+ {
+  "q": "أي مدينة آسيوية ضخمة تغرق أرضها تدريجياً، فقررت دولتها عام 2022 بناء عاصمة جديدة في جزيرة أخرى؟",
+  "a": "جاكرتا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jakarta"
+  ],
+  "fact": "Sinking metropolis; in 2022 Indonesia began the legal process of moving the capital to Nusantara (Borneo)."
+ },
+ {
+  "q": "مكان في كاليفورنيا سُجّلت فيه أعلى حرارة للهواء على الأرض (56.7 مئوية)، وصخوره تتحرك وحدها! ما اسمه؟",
+  "a": "وادي الموت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Death_Valley"
+  ],
+  "fact": "56.7 C at Furnace Creek in 1913; the sailing stones move on Racetrack Playa."
+ },
+ {
+  "q": "منطقة في تركيا مشهورة بالمناطيد وبصخور طويلة مدبّبة يسمّونها «مداخن الجنيات». ما اسمها؟",
+  "a": "كابادوكيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cappadocia"
+  ],
+  "fact": "Known for fairy chimneys and balloon trips."
+ },
+ {
+  "q": "عام 2010 غيّرت الصين اسم عمود صخري شاهق في إحدى حدائقها إلى اسم فيلم أمريكي شهير. ما الفيلم؟",
+  "a": "أفاتار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+  ],
+  "fact": "Southern Sky Column officially renamed Avatar Hallelujah Mountain in January 2010."
+ },
+ {
+  "q": "بحيرة هيلير (Hillier) في أستراليا تبدو من الطائرة كأنها حليب بالفراولة. ما لون مائها؟",
+  "a": "وردي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lake_Hillier"
+  ],
+  "fact": "Particularly notable for its pink colour."
+ },
+ {
+  "q": "ما المدينة المغربية الجبلية التي طُليت بيوتها وأزقتها بالأزرق وتُلقّب بـ«الجوهرة الزرقاء»؟",
+  "a": "شفشاون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chefchaouen"
+  ],
+  "fact": "Nickname The Blue Pearl; blue-painted streets of the medina."
+ },
+ {
+  "q": "نهر من أطول أنهار العالم، ومع ذلك لا يوجد أي جسر يعبر عرضه كاملاً. ما هو؟",
+  "a": "الأمازون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Amazon_River"
+  ],
+  "fact": "There are no bridges across the entire width of the river."
+ },
+ {
+  "q": "أعلى نقطة طبيعية في هذه الدولة ترتفع نحو مترين ونصف فقط، فهي أخفض دولة في العالم. ما هي؟",
+  "a": "المالديف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Maldives"
+  ],
+  "fact": "World's lowest-lying country; highest natural point about 2.4 m."
+ },
+ {
+  "q": "دولة عربية اسمها تصغير لكلمة تعني حصناً أو قلعة قرب الماء. ما هي؟",
+  "a": "الكويت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kuwait"
+  ],
+  "fact": "Name is the diminutive of kut, fortress built near water."
+ },
+ {
+  "q": "تماثيل ضخمة يعرفها الناس برؤوسها، والمفاجأة أن لها أجساماً كاملة وبعضها مدفون للأكتاف. في أي جزيرة هي؟",
+  "a": "جزيرة الفصح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Moai"
+  ],
+  "fact": "Moai are whole-body statues; many are buried to their shoulders on Easter Island."
+ },
+ {
+  "q": "حديقة أمريكية تُعد أول حديقة وطنية في العالم، ويقع تحتها بركان عملاق. ما اسمها؟",
+  "a": "يلوستون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+  ],
+  "fact": "Widely held to be the first national park in the world; caldera of a supervolcano."
+ },
+ {
+  "q": "جزيرة عربية فيها شجرة غريبة شكلها مثل المظلة، وإذا جُرحت نزل منها سائل أحمر كالدم. ما الجزيرة؟",
+  "a": "سقطرى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dracaena_cinnabari"
+  ],
+  "fact": "Dragon blood tree with red sap, native to the Socotra archipelago."
+ },
+ {
+  "q": "«حزام النار» حلقة هائلة من البراكين والزلازل، حول أي محيط تدور؟",
+  "a": "المحيط الهادئ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ring_of_Fire"
+  ],
+  "fact": "Belt of volcanoes and earthquakes around much of the Pacific Ocean rim."
+ },
+ {
+  "q": "قرية أويمياكون (Oymyakon) أبرد مكان يسكنه الناس على الأرض. في أي منطقة شاسعة تقع؟",
+  "a": "سيبيريا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Oymyakon",
+   "https://en.wikipedia.org/wiki/Siberia"
+  ],
+  "fact": "Coldest permanently inhabited settlement, in the Sakha Republic (Siberia), Russia."
+ },
+ {
+  "q": "أرخبيل سعودي في البحر الأحمر قبالة جازان، كان محطة للسفن وقاعدة بحرية منذ زمن الرومان. ما اسمه؟",
+  "a": "جزر فرسان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Farasan_Islands"
+  ],
+  "fact": "Saudi archipelago off Jazan; stopping-off point and at times a naval base since Roman times."
+ },
+ {
+  "q": "صحراء جافة لدرجة أن العلماء يجرّبون فيها رحلات المريخ، وتقع أساساً في تشيلي. ما اسمها؟",
+  "a": "صحراء أتاكاما",
+  "src": [
+   "https://en.wikipedia.org/wiki/Atacama_Desert"
+  ],
+  "fact": "Driest nonpolar desert; used as an experimentation site for Mars expedition simulations."
+ },
+ {
+  "q": "شلالات «أنخل» في فنزويلا، الأعلى في العالم، سُمّيت على رجل اسمه جيمي أنجل. ماذا كانت مهنته؟",
+  "a": "طيار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Angel_Falls"
+  ],
+  "fact": "Named after Jimmie Angel, a US aviator, first to fly over the falls (1933)."
+ },
+ {
+  "q": "اسم «جزر الكناري» يُرجَّح أنه لم يأتِ من طائر الكناري، بل من كلمة لاتينية تعني حيواناً آخر. ما هو؟",
+  "a": "الكلاب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Canary_Islands"
+  ],
+  "fact": "Likely from Latin Canariae Insulae, Islands of the Dogs."
+ },
+ {
+  "q": "اسم دولة الأرجنتين مأخوذ من الكلمة اللاتينية لأي معدن؟",
+  "a": "الفضة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Argentina"
+  ],
+  "fact": "From Latin argentum, silver."
+ },
+ {
+  "q": "سمّاها أهلها «الدخان الذي يرعد» لأن رذاذها وصوتها يصلان من بعيد. ما هذه الشلالات الأفريقية؟",
+  "a": "شلالات فيكتوريا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Victoria_Falls"
+  ],
+  "fact": "Mosi-oa-Tunya, The Smoke That Thunders."
+ },
+ {
+  "q": "دولة آسيوية اسمها يعني «مدينة الأسد»، مع أن الأسود لم تعش في منطقتها أصلاً. ما هي؟",
+  "a": "سنغافورة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Names_of_Singapore"
+  ],
+  "fact": "Singapura means Lion City in Sanskrit; lions are not native to Southeast Asia."
+ },
+ {
+  "q": "مياهها أكثر من مياه البحيرات العظمى الخمس مجتمعة، وهي أعمق بحيرة في العالم. ما اسمها؟",
+  "a": "بحيرة بايكال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lake_Baikal"
+  ],
+  "fact": "Deepest lake; holds 22-23% of the world's fresh surface water, more than all Great Lakes combined."
+ },
+ {
+  "q": "أي دولة أوروبية تملك أكثر من 260 ألف جزيرة، ومعظمها بلا سكان؟",
+  "a": "السويد",
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_islands"
+  ],
+  "fact": "Sweden: 267,570 islands, most uninhabited."
+ },
+ {
+  "q": "الأولى في عدد المناطق الزمنية (12) ليست روسيا ولا أمريكا، بل دولة أوروبية بفضل أراضيها وراء البحار. ما هي؟",
+  "a": "فرنسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Time_in_France"
+  ],
+  "fact": "France uses 12 time zones with its overseas territories, more than any other country."
+ },
+ {
+  "q": "ما البحر الوحيد في العالم الذي لا يلامس أي يابسة، لأن حدوده تيارات مائية؟",
+  "a": "بحر سارغاسو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sargasso_Sea"
+  ],
+  "fact": "The only named sea without land boundaries, bounded by four currents."
+ },
+ {
+  "q": "جبل في هاواي يُعد الأطول في العالم إذا قسته من قاعدته في قاع المحيط. ما اسمه؟",
+  "a": "ماونا كيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mauna_Kea"
+  ],
+  "fact": "Some authorities label it the tallest mountain from its underwater base."
+ },
+ {
+  "q": "الكلمة الإنجليزية Serendipity (الصدفة السعيدة) أصلها «سرنديب»، وهو اسم قديم لأي دولة؟",
+  "a": "سريلانكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Serendipity",
+   "https://en.wikipedia.org/wiki/Names_of_Sri_Lanka"
+  ],
+  "fact": "Coined by Walpole from The Three Princes of Serendip; Serendip is an old name of Sri Lanka."
+ },
+ {
+  "q": "جبل شهير سُمّي على مسّاح بريطاني اعترض على التسمية لأن أهل المنطقة لا يستطيعون نطق اسمه. ما الجبل؟",
+  "a": "إفرست",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mount_Everest"
+  ],
+  "fact": "George Everest opposed the honour, saying the name could not be written in Hindi nor pronounced by natives of India."
+ },
+ {
+  "q": "دولة خسرت ساحلها لصالح تشيلي قبل أكثر من قرن، ومع ذلك ما زالت تحتفظ بقوات بحرية! ما هي؟",
+  "a": "بوليفيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bolivian_Navy"
+  ],
+  "fact": "Landlocked Bolivia keeps a navy of about 5,000 personnel (2018)."
+ },
+ {
+  "q": "دولة ليس لها أي جار بري، وعرضها من الشرق إلى الغرب أكبر من قطر القمر! ما هي؟",
+  "a": "أستراليا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Geography_of_Australia",
+   "https://en.wikipedia.org/wiki/Moon"
+  ],
+  "fact": "Australia nearly 4,000 km east to west; the Moon's diameter is 3,474 km."
+ },
+ {
+  "q": "جزيرتان بينهما كيلومترات قليلة وفرق التوقيت بينهما 21 ساعة! لأي دولتين تتبع جزيرتا ديوميد؟",
+  "a": "روسيا وأمريكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Diomede_Islands"
+  ],
+  "fact": "Big Diomede (Russia) is 21 hours ahead of Little Diomede (US), 20 in summer."
+ },
+ {
+  "q": "مدينة أمريكية عكس مهندسوها اتجاه جريان نهرها بالكامل عام 1900. ما المدينة؟",
+  "a": "شيكاغو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chicago_River"
+  ],
+  "fact": "In 1900 the flow of the main stem and South Branch was completely reversed."
+ },
+ {
+  "q": "وصل البرتغاليون إلى نهر أفريقي مليء بالروبيان فسمّوه «نهر الروبيان»، ومنه جاء اسم أي دولة؟",
+  "a": "الكاميرون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cameroon"
+  ],
+  "fact": "From Portuguese Rio dos Camaroes, river of shrimps."
+ },
+ {
+  "q": "في أي دولة يوجد أكبر كهف في العالم «سون دونغ» (Son Doong)، وبداخله نهر يجري؟",
+  "a": "فيتنام",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hang_Sơn_Đoòng"
+  ],
+  "fact": "World's largest natural cave, with an internal river, in Quang Tri province, Vietnam."
+ },
+ {
+  "q": "دولة واحدة يتكلم أهلها أكثر من 800 لغة، وهو أعلى رقم في العالم. ما هي؟",
+  "a": "بابوا غينيا الجديدة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+   "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea"
+  ],
+  "fact": "839 languages, the most of any country."
+ },
+ {
+  "q": "أرخبيل نرويجي قريب من القطب الشمالي فيه «قبو يوم القيامة» الذي يحفظ بذور محاصيل العالم. ما اسمه؟",
+  "a": "سفالبارد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
+  ],
+  "fact": "Seed bank on Spitsbergen, Svalbard, Norway."
+ },
+ {
+  "q": "أي ولاية أمريكية هي الأقصى شمالاً وغرباً، وحسابياً الأقصى شرقاً أيضاً؟",
+  "a": "ألاسكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alaska"
+  ],
+  "fact": "Northernmost, westernmost and (longitudinally) easternmost; the Aleutians cross the 180th meridian."
+ },
+ {
+  "q": "بلدة كوبر بيدي (Coober Pedy) في أستراليا يعيش كثير من أهلها في بيوت تحت الأرض. ما السبب؟",
+  "a": "شدة الحر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Coober_Pedy"
+  ],
+  "fact": "Dugout homes are built because of the scorching daytime heat."
+ },
+ {
+  "q": "فوهة الوعبة الضخمة قرب الطائف ظنّها الناس أثر سقوط نيزك. ما الذي كوّنها فعلاً؟",
+  "a": "انفجار بركاني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Al_Wahbah_crater"
+  ],
+  "fact": "Long thought a meteorite crater; it is a volcanic crater."
+ },
+ {
+  "q": "«عين الصحراء» دوائر صخرية هائلة تشبه العين وتُرى من الفضاء. في أي دولة عربية تقع؟",
+  "a": "موريتانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Richat_Structure"
+  ],
+  "fact": "Eye of the Sahara/Africa on the Adrar Plateau, Mauritania, photographed from the ISS."
+ },
+ {
+  "q": "«تلال الشوكولاتة» أكثر من ألف تلة متشابهة يتحول عشبها إلى البني في موسم الجفاف. في أي دولة؟",
+  "a": "الفلبين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chocolate_Hills"
+  ],
+  "fact": "Geological formation in Bohol, Philippines; grass turns brown in the dry season."
+ },
+ {
+  "q": "جزء من سلطنة عُمان يطل على مضيق هرمز، وتفصله أراضي الإمارات عن بقية بلده. ما اسمه؟",
+  "a": "مسندم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Musandam_Governorate",
+   "https://en.wikipedia.org/wiki/Musandam_Peninsula"
+  ],
+  "fact": "Omani exclave separated from the rest of Oman by the UAE."
+ },
+ {
+  "q": "قطعة من روسيا معزولة عنها تماماً، محصورة بين بولندا وليتوانيا وبحر البلطيق. ما اسمها؟",
+  "a": "كالينينغراد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kaliningrad_Oblast"
+  ],
+  "fact": "Russian exclave on the Baltic Sea between Lithuania and Poland."
+ },
+ {
+  "q": "النهر الذي تمر عليه إشبيلية وقرطبة ينطقه الإسبان Guadalquivir، وأصله اسم عربي. ما هو؟",
+  "a": "الوادي الكبير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Guadalquivir"
+  ],
+  "fact": "From Arabic al-wadi al-kabir."
+ },
+ {
+  "q": "عاصمة آسيوية اسمها الرسمي الكامل 168 حرفاً، وهو أطول اسم مكان في غينيس. بأي اسم قصير نعرفها؟",
+  "a": "بانكوك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bangkok"
+  ],
+  "fact": "Ceremonial name listed in Guinness as the world's longest place name at 168 letters."
+ },
+ {
+  "q": "غابات الأمازون تتغذى على غبار يعبر المحيط الأطلسي كل سنة. من أي صحراء يأتي؟",
+  "a": "الصحراء الكبرى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bodélé_Depression"
+  ],
+  "fact": "Dust from the Bodele Depression in the Sahara crosses the Atlantic and feeds the Amazon rainforest."
+ },
+ {
+  "q": "جزيرة تتبع الهند يمنع القانون الاقتراب منها، لأن قبيلتها المعزولة تستقبل الغرباء بالسهام. ما اسمها؟",
+  "a": "سنتينل الشمالية",
+  "src": [
+   "https://en.wikipedia.org/wiki/North_Sentinel_Island"
+  ],
+  "fact": "Home of the Sentinelese; approaching closer than 5 nautical miles is prohibited."
+ },
+ {
+  "q": "شعب «الأوروس» يعيش على جزر عائمة يصنعها بنفسه من القصب. فوق أي بحيرة في أمريكا الجنوبية؟",
+  "a": "بحيرة تيتيكاكا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lake_Titicaca",
+   "https://en.wikipedia.org/wiki/Uru_people"
+  ],
+  "fact": "The Uros live on floating reed islands on Lake Titicaca."
+ },
+ {
+  "q": "جزيرة كاريبية صغيرة ربحت الملايين مع طفرة الذكاء الاصطناعي، لأن نطاق ‎.ai‎ على الإنترنت يخصها. ما هي؟",
+  "a": "أنغويلا",
+  "src": [
+   "https://en.wikipedia.org/wiki/.ai"
+  ],
+  "fact": ".ai is the country-code domain of Anguilla."
+ },
+ {
+  "q": "حفرة غاز اشتعلت لعقود ويسمّونها «باب الجحيم». في أي دولة تقع؟",
+  "a": "تركمانستان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+  ],
+  "fact": "Darvaza gas crater, known as Door to Hell, in Turkmenistan."
+ },
+ {
+  "q": "كان اسمه «رأس العواصف»، ثم غيّره ملك البرتغال إلى اسم متفائل. ما اسمه اليوم؟",
+  "a": "رأس الرجاء الصالح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cape_of_Good_Hope"
+  ],
+  "fact": "Dias named it Cape of Storms; John II of Portugal renamed it."
+ },
+ {
+  "q": "ما الدولة الوحيدة في العالم التي تقع أراضيها في أنصاف الكرة الأربعة: الشمالي والجنوبي والشرقي والغربي؟",
+  "a": "كيريباتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Geography_of_Kiribati"
+  ],
+  "fact": "The only country whose land lies in all four hemispheres."
+ },
+ {
+  "q": "دولة آسيوية لا تطل على بحر مفتوح، وكل الدول المجاورة لها كذلك! ما هي؟",
+  "a": "أوزبكستان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Uzbekistan"
+  ],
+  "fact": "One of two doubly landlocked countries, with Liechtenstein."
+ },
+ {
+  "q": "ما النهر الكبير الوحيد الذي يعبر خط الاستواء مرتين؟",
+  "a": "نهر الكونغو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Congo_River"
+  ],
+  "fact": "The only major river to cross the equator twice."
+ },
+ {
+  "q": "نهر «تونلي ساب» يعكس اتجاه جريانه كل سنة مع موسم الأمطار. في أي دولة آسيوية يجري؟",
+  "a": "كمبوديا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tonlé_Sap"
+  ],
+  "fact": "The Tonle Sap river reverses its flow each monsoon, Cambodia."
+ },
+ {
+  "q": "أبعد نقطة في المحيط عن أي يابسة سُمّيت على قبطان في رواية لجول فيرن. ما اسمها؟",
+  "a": "نقطة نيمو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+  ],
+  "fact": "Point Nemo, the oceanic pole of inaccessibility, in the South Pacific."
+ },
+ {
+  "q": "جبل في الإكوادور ليس الأعلى عن سطح البحر، لكن قمته أبعد نقطة عن مركز الأرض. ما اسمه؟",
+  "a": "تشيمبورازو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chimborazo"
+  ],
+  "fact": "Its summit is the farthest point from Earth's centre because of the equatorial bulge (Ecuador)."
+ },
+ {
+  "q": "في بلدة «بارله» تتداخل الحدود بين البيوت، فتعرف من رقم البيت في أي بلد أنت. بين أي دولتين؟",
+  "a": "بلجيكا وهولندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Baarle-Nassau",
+   "https://en.wikipedia.org/wiki/Baarle-Hertog"
+  ],
+  "fact": "Baarle-Hertog (Belgium) and Baarle-Nassau (Netherlands); house numbers show the country."
+ },
+ {
+  "q": "منخفض في عفر بإثيوبيا يُعد أحرّ مكان على الأرض بمتوسط الحرارة طوال السنة. ما اسمه؟",
+  "a": "منخفض الدناكل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Danakil_Depression"
+  ],
+  "fact": "Hottest place on Earth in year-round average temperature."
+ },
+ {
+  "q": "خليج في كندا يرتفع فيه المد نحو 16 متراً، الأعلى في العالم. ما اسمه؟",
+  "a": "خليج فندي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+  ],
+  "fact": "Highest tidal range in the world, about 16 m."
+ },
+ {
+  "q": "«العاصفة الأبدية» برق يضرب ليالي كثيرة كل سنة فوق بحيرة واحدة في فنزويلا. ما اسم البحيرة؟",
+  "a": "ماراكايبو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Catatumbo_lightning"
+  ],
+  "fact": "Catatumbo lightning, the Everlasting Storm, over Lake Maracaibo."
+ },
+ {
+  "q": "بحيرة حمراء في تنزانيا مياهها قلوية لدرجة أنها تكلّس أجسام الحيوانات الميتة فتبدو كالتماثيل. ما اسمها؟",
+  "a": "بحيرة النطرون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lake_Natron"
+  ],
+  "fact": "Its water chemistry calcifies the bodies of animals that die in it."
+ },
+ {
+  "q": "أكبر مسطح ملحي في العالم، يتحول بعد المطر إلى مرآة هائلة تعكس السماء. ما اسمه؟",
+  "a": "سالار دي أويوني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  ],
+  "fact": "Largest salt flat; after rain it becomes the world's largest mirror (Bolivia)."
+ },
+ {
+  "q": "أي مدينة أمريكية كبرى تدخل منها كندا بالاتجاه جنوباً لا شمالاً؟",
+  "a": "ديترويت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Detroit"
+  ],
+  "fact": "The only major city on the border from which one travels south into Canada."
+ },
+ {
+  "q": "من أخطر الممرات البحرية، يفصل أمريكا الجنوبية عن القطب الجنوبي ويحمل اسم قرصان إنجليزي. ما هو؟",
+  "a": "ممر دريك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Drake_Passage"
+  ],
+  "fact": "Named after the English privateer Francis Drake; one of the most treacherous voyages."
+ },
+ {
+  "q": "جمهورية صغيرة جداً في المحيط الهادئ ليست لها أي عاصمة رسمية. ما هي؟",
+  "a": "ناورو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nauru"
+  ],
+  "fact": "Nauru has no official capital; Yaren is the seat of parliament."
+ },
+ {
+  "q": "نهر «كانيو كريستالس» الملقب بـ«قوس قزح السائل» يتلوّن قاعه بخمسة ألوان. في أي دولة؟",
+  "a": "كولومبيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Caño_Cristales"
+  ],
+  "fact": "River of Five Colors / Liquid Rainbow, Colombia."
+ },
+ {
+  "q": "«الثقب الأزرق العظيم» دائرة زرقاء داكنة وسط الشعاب يعشقها الغواصون. قبالة سواحل أي دولة؟",
+  "a": "بليز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Blue_Hole"
+  ],
+  "fact": "Marine sinkhole at Lighthouse Reef, off Belize."
+ },
+ {
+  "q": "قرية إماراتية داخل أرض عُمانية (مدحاء)، وهذه الأرض نفسها داخل الإمارات! ما اسم القرية؟",
+  "a": "النحوة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Madha"
+  ],
+  "fact": "Nahwa (Sharjah) is a counter-enclave inside Omani Madha, itself surrounded by the UAE."
+ },
+ {
+  "q": "أطول حدود برية لفرنسا مع دولة أخرى ليست مع إسبانيا ولا بلجيكا، بل مع أي دولة؟",
+  "a": "البرازيل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Brazil–France_border"
+  ],
+  "fact": "730 km via French Guiana, the longest border France shares."
+ },
+ {
+  "q": "دولة نام أهلها ليلة الخميس 29 ديسمبر 2011 واستيقظوا يوم السبت، فاختفى يوم الجمعة. ما هي؟",
+  "a": "ساموا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Time_in_Samoa"
+  ],
+  "fact": "Samoa skipped Friday 30 December 2011 by moving across the date line."
+ },
+ {
+  "q": "أي دولة أفريقية يعود اسمها إلى تاجر عربي اسمه موسى بن بيق؟",
+  "a": "موزمبيق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mozambique"
+  ],
+  "fact": "Derived from Musa ibn Bique, an Arab trader on the Island of Mozambique."
+ },
+ {
+  "q": "انفجاره عام 1883 أعلى صوت معروف في التاريخ، وسُمع على بُعد 4800 كيلومتر. ما اسم البركان؟",
+  "a": "كراكاتوا",
+  "src": [
+   "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+  ],
+  "fact": "Loudest known sound in history; heard 4,800 km away."
+ },
+ {
+  "q": "أبعد جزيرة مأهولة عن بقية البشر، لا مطار فيها، وأقرب سفر إليها أيام بالبحر من جنوب أفريقيا. ما اسمها؟",
+  "a": "تريستان دا كونا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tristan_da_Cunha"
+  ],
+  "fact": "Considered the most remote inhabited place; reached by ship from Cape Town."
+ },
+ {
+  "q": "بعد انفصالها عن أفريقيا، بقيت مدغشقر ملتصقة بأي بلد حالي حتى نحو 90 مليون سنة مضت؟",
+  "a": "الهند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Madagascar"
+  ],
+  "fact": "Split from the Indian subcontinent about 90 million years ago."
+ },
+ {
+  "q": "جزيرة يابانية مهجورة تشبه السفينة الحربية من بعيد، وظهرت في فيلم جيمس بوند Skyfall. ما اسمها؟",
+  "a": "هاشيما",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hashima_Island"
+  ],
+  "fact": "Battleship Island; external shots used in Skyfall (2012)."
+ },
+ {
+  "q": "40 ألف عمود صخري سداسي في أيرلندا الشمالية، تقول الأسطورة إن عملاقاً بناها. ما اسم المكان؟",
+  "a": "ممر العمالقة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Giant's_Causeway"
+  ],
+  "fact": "About 40,000 interlocking basalt columns; legend of the giant Finn McCool."
+ },
+ {
+  "q": "جزيرة «سرتسي» خرجت من البحر فجأة بانفجار بركاني عام 1963. قبالة سواحل أي دولة؟",
+  "a": "أيسلندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Surtsey"
+  ],
+  "fact": "Volcanic island off Iceland that emerged in the eruption that began in 1963."
+ },
+ {
+  "q": "بحيرة طولها 250 كيلومتراً مدفونة تحت جليد القارة القطبية الجنوبية، وتحمل اسم محطة روسية. ما اسمها؟",
+  "a": "بحيرة فوستوك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lake_Vostok"
+  ],
+  "fact": "Antarctica's largest known subglacial lake, 250 km long."
+ },
+ {
+  "q": "«صخور النفط» بلدة كاملة بشوارع وبيوت مبنية فوق البحر حول منصات النفط. في أي دولة؟",
+  "a": "أذربيجان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Neft_Daşları"
+  ],
+  "fact": "Neft Daslari (Oil Rocks), offshore settlement in the Caspian, Azerbaijan."
+ },
+ {
+  "q": "أخفض نقطة في قارة أفريقيا بحيرة مالحة اسمها «عسل». في أي دولة عربية تقع؟",
+  "a": "جيبوتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)"
+  ],
+  "fact": "155 m below sea level, the lowest point on land in Africa."
+ },
+ {
+  "q": "نهر أوروبي واحد تطل عليه أربع عواصم: فيينا وبراتيسلافا وبودابست وبلغراد. ما اسمه؟",
+  "a": "الدانوب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Danube"
+  ],
+  "fact": "Passes through four capitals: Vienna, Bratislava, Budapest and Belgrade."
+ }
+]

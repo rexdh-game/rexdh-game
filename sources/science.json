@@ -1,0 +1,722 @@
+[
+ {
+  "q": "كوكب بطيء جداً: يكمل دورته حول الشمس قبل أن يكمل دورة واحدة حول نفسه! ما هو؟",
+  "a": "الزهرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Venus"
+  ],
+  "fact": "Venus's sidereal day (243 Earth days) lasts longer than its year (224.7)"
+ },
+ {
+  "q": "كوكب عملاق أخف من الماء، يعني لو لقينا بحراً يسعه لطفا فوقه! ما هو؟",
+  "a": "زحل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Saturn"
+  ],
+  "fact": "Saturn is the only planet of the Solar System less dense than water"
+ },
+ {
+  "q": "أصغر عظمة في جسمك أصغر من حبة الأرز. في أي عضو تختبئ؟",
+  "a": "الأذن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Stapes"
+  ],
+  "fact": "The stapes in the middle ear is the smallest bone, about 2-3 mm"
+ },
+ {
+  "q": "ذابت قطعة حلوى في جيب مهندس كان واقفاً بجانب رادار، فخطر له اختراع نستخدمه في المطبخ. ما هو؟",
+  "a": "الميكروويف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Microwave_oven"
+  ],
+  "fact": "Percy Spencer noticed radar microwaves melting a candy bar in his pocket"
+ },
+ {
+  "q": "رجع عالم من إجازته فوجد العفن في أطباق مختبره، فاكتشف دواءً أنقذ الملايين. ما هو؟",
+  "a": "البنسلين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alexander_Fleming"
+  ],
+  "fact": "Fleming returned from holiday on 3 September 1928 and found the mould that led to penicillin"
+ },
+ {
+  "q": "أراد كيميائي صنع صمغ خارق فطلع معه صمغ ضعيف. أي منتج مكتبي مشهور وُلد من هذا الفشل؟",
+  "a": "الورق اللاصق للملاحظات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Post-it_note"
+  ],
+  "fact": "Spencer Silver tried to make a super-strong adhesive and got the low-tack one used in Post-it notes"
+ },
+ {
+  "q": "رجع مهندس سويسري من الصيد فوجد بذوراً شائكة عالقة بملابسه وفرو كلبه، فاستوحى منها اختراعاً في الأحذية والحقائب. ما هو؟",
+  "a": "اللاصق الشوكي (فيلكرو)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hook-and-loop_fastener"
+  ],
+  "fact": "George de Mestral was inspired by burdock burs stuck to his clothes and dog"
+ },
+ {
+  "q": "نسي طفل عمره 11 سنة كوب عصير وفيه عود خشب خارج البيت في ليلة باردة. ماذا اخترع بالصدفة؟",
+  "a": "الآيس كريم على عود",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ice_pop"
+  ],
+  "fact": "Frank Epperson said he made the first ice pop at 11 after leaving a drink with a stick on the porch overnight"
+ },
+ {
+  "q": "تبرّع شخص بجزء كبير من عضو داخلي، وبعد فترة عاد العضو ونما لحجمه! ما هذا العضو؟",
+  "a": "الكبد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Liver_regeneration"
+  ],
+  "fact": "The liver is the only visceral organ with the capacity to regenerate"
+ },
+ {
+  "q": "أي عضو في جسمك لا يشعر بالألم أبداً لأنه بلا مستقبلات ألم، مع أنه المسؤول عن إحساسك بالألم؟",
+  "a": "الدماغ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Brain"
+  ],
+  "fact": "The brain does not contain pain receptors"
+ },
+ {
+  "q": "لما تصيبك الحازوقة (الزغطة)، أي عضلة في جسمك تنقبض فجأة بدون إذنك؟",
+  "a": "الحجاب الحاجز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hiccup"
+  ],
+  "fact": "A hiccup is an involuntary contraction of the diaphragm"
+ },
+ {
+  "q": "الألماس له «أخ فقير» من نفس العنصر تماماً، وتكتب به كل يوم في المدرسة. ما هو؟",
+  "a": "الغرافيت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Graphite"
+  ],
+  "fact": "Graphite is a form of carbon used in pencils"
+ },
+ {
+  "q": "تمثال الحرية لم يكن أخضر يوم افتتاحه! غطاؤه المعدني تغيّر لونه مع الزمن. ما هذا المعدن؟",
+  "a": "النحاس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+  ],
+  "fact": "Originally dull copper colour; a green patina from oxidation of the copper skin spread after 1900"
+ },
+ {
+  "q": "ما الأداة القديمة التي يكسر طرفها حاجز الصوت، وفرقعتها انفجار صوتي صغير؟",
+  "a": "السوط",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bullwhip"
+  ],
+  "fact": "Part of the whip exceeds the speed of sound, creating a small sonic boom"
+ },
+ {
+  "q": "البقعة الحمراء العظيمة على كوكب المشتري أكبر من الأرض. ما هي في الحقيقة؟",
+  "a": "عاصفة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Red_Spot"
+  ],
+  "fact": "The Great Red Spot is the largest anticyclonic storm in the Solar System"
+ },
+ {
+  "q": "ما الحيوان الذي وضعه الفيزيائي شرودنغر في صندوق خيالي، فصار حياً وميتاً في نفس الوقت؟",
+  "a": "قطة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Schr%C3%B6dinger's_cat"
+  ],
+  "fact": "A thought experiment in which a cat in a closed box is simultaneously alive and dead"
+ },
+ {
+  "q": "لو انطفأت الشمس فجأة، بعد كم دقيقة تقريباً سنلاحظ ذلك على الأرض؟",
+  "a": "8 دقائق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sunlight"
+  ],
+  "fact": "Sunlight takes about 8.3 minutes to reach Earth"
+ },
+ {
+  "q": "وقت الزكام يصير الأكل بلا طعم، مع أن لسانك سليم! أي حاسة تعطلت؟",
+  "a": "الشم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Olfaction"
+  ],
+  "fact": "Retronasal smell plays the biggest role in flavour"
+ },
+ {
+  "q": "عينك «تخدعك» كل لحظة: كيف تصل الصورة إلى الشبكية قبل أن يصححها الدماغ؟",
+  "a": "مقلوبة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Visual_system"
+  ],
+  "fact": "The cornea and lens project an inverted image onto the retina"
+ },
+ {
+  "q": "قبل أن تحمل اسمه أشهر جائزة في العالم، جمع ألفرد نوبل ثروته من اختراع متفجر. ما هو؟",
+  "a": "الديناميت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alfred_Nobel"
+  ],
+  "fact": "Nobel is known for inventing dynamite and bequeathing his fortune to the Nobel Prizes"
+ },
+ {
+  "q": "«الثلج الجاف» الذي يصنع الضباب في المسارح ليس ماءً أبداً. أي غاز مجمّد هو؟",
+  "a": "ثاني أكسيد الكربون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dry_ice"
+  ],
+  "fact": "Dry ice is solid carbon dioxide, also used in theatre fog machines"
+ },
+ {
+  "q": "ما الشيء الذي تراه على المسامير القديمة، وهو نفسه سبب لون المريخ الأحمر؟",
+  "a": "الصدأ",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mars"
+  ],
+  "fact": "The red-orange appearance of Mars is caused by iron(III) oxide (rust)"
+ },
+ {
+  "q": "سؤال فيه فخ: ما أقرب نجم إلى الأرض؟",
+  "a": "الشمس",
+  "src": [
+   "https://en.wikipedia.org/wiki/List_of_nearest_stars"
+  ],
+  "fact": "The list and maps of the nearest stars are centred on the Sun, the star at zero distance"
+ },
+ {
+  "q": "صاح أرخميدس «وجدتها!» وركض من الفرحة كما تقول القصة. أين كان لحظة الاكتشاف؟",
+  "a": "في حوض الاستحمام",
+  "src": [
+   "https://en.wikipedia.org/wiki/Archimedes"
+  ],
+  "fact": "Archimedes allegedly noticed the water level rising while stepping into a bath"
+ },
+ {
+  "q": "اخترع الناس الطعام المعلّب، وظلوا عشرات السنين يفتحونه بالمطرقة والإزميل! ما الأداة التي تأخر اختراعها؟",
+  "a": "فتاحة العلب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Can_opener"
+  ],
+  "fact": "There was a gap of decades between the can and the can opener; early cans said to use a chisel and hammer"
+ },
+ {
+  "q": "من صاحبة اليد التي ظهرت في صورة الأشعة الشهيرة لمكتشفها رونتغن، وقالت: «رأيت موتي!»؟",
+  "a": "زوجته",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+  ],
+  "fact": "Röntgen took a radiograph of his wife Anna Bertha's hand; she exclaimed \"I have seen my death!\""
+ },
+ {
+  "q": "أي فاكهة مشهورة فيها إشعاع طفيف جداً، حتى إن العلماء جعلوها وحدة طريفة لقياس الإشعاع؟",
+  "a": "الموز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
+  ],
+  "fact": "Bananas contain potassium-40; the banana equivalent dose is an informal radiation unit"
+ },
+ {
+  "q": "أرسلت ناسا مع مركبتي فوياجر رسالة للكائنات الفضائية فيها أصوات وصور من الأرض. على ماذا سجّلتها؟",
+  "a": "أسطوانة ذهبية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+  ],
+  "fact": "Two identical golden phonograph records are aboard the Voyager spacecraft"
+ },
+ {
+  "q": "هرّب رائد الفضاء جون يونغ شيئاً في مركبته عام 1965، فحقق الكونغرس في الموضوع! ماذا هرّب؟",
+  "a": "ساندويتش",
+  "src": [
+   "https://en.wikipedia.org/wiki/John_Young_(astronaut)"
+  ],
+  "fact": "Young smuggled a corned beef sandwich aboard Gemini 3, prompting a House committee hearing"
+ },
+ {
+  "q": "أصلب مادة في جسمك ليست العظم! ما هي؟",
+  "a": "مينا الأسنان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tooth_enamel"
+  ],
+  "fact": "Enamel is the hardest substance in the human body"
+ },
+ {
+  "q": "كوكب مائل كأنه نائم على جنبه، ويدور حول الشمس بهذه الوضعية! ما هو؟",
+  "a": "أورانوس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Uranus"
+  ],
+  "fact": "Uranus has an axial tilt of about 82-98 degrees, giving it a sideways rotation"
+ },
+ {
+  "q": "جزء من جسمك لا يصله الدم، ويأخذ الأكسجين من الدموع والهواء. ما هو؟",
+  "a": "قرنية العين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cornea"
+  ],
+  "fact": "The healthy cornea has no blood vessels; oxygen dissolves in tears and diffuses through it"
+ },
+ {
+  "q": "غاز اكتشفه العلماء في ضوء الشمس قبل أن يجدوه على الأرض، واليوم ننفخ به البالونات. ما هو؟",
+  "a": "الهيليوم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Helium"
+  ],
+  "fact": "Helium was first detected as a yellow spectral line in sunlight during the 1868 eclipse"
+ },
+ {
+  "q": "غاز استخدمه الناس قديماً في الحفلات للضحك، ثم صار مخدراً عند أطباء الأسنان. ما اسمه العلمي؟",
+  "a": "أكسيد النيتروز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nitrous_oxide"
+  ],
+  "fact": "Laughing gas (nitrous oxide) is used in surgery and dentistry"
+ },
+ {
+  "q": "عام 1961 كان الطبيب الوحيد في محطة بالقطب الجنوبي، فأجرى لنفسه عملية جراحية! ماذا استأصل؟",
+  "a": "الزائدة الدودية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Leonid_Rogozov"
+  ],
+  "fact": "Leonid Rogozov performed an auto-appendectomy at Novolazarevskaya Station, Antarctica"
+ },
+ {
+  "q": "معدن صلب على الطاولة، لكن لو أمسكته بيدك يذوب من حرارة جسمك! ما اسمه؟",
+  "a": "الغاليوم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gallium"
+  ],
+  "fact": "Gallium melts in a person's hands at body temperature"
+ },
+ {
+  "q": "كانت مهنة صانعي القبعات قديماً تصيبهم بالرعشة وتقلّب العقل، حتى صار الناس يضربون بهم المثل. ما المعدن السبب؟",
+  "a": "الزئبق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Erethism"
+  ],
+  "fact": "Mad hatter disease (erethism) derives from mercury poisoning"
+ },
+ {
+  "q": "يُحكى أن نابليون الثالث خصّ به كبار ضيوفه وأعطى الباقين أدوات من ذهب، واليوم نلف به الساندويتش. ما هذا المعدن؟",
+  "a": "الألمنيوم",
+  "src": [
+   "https://en.wikipedia.org/wiki/History_of_aluminium"
+  ],
+  "fact": "Napoleon III is reputed to have given the most honoured guests aluminium utensils while others got gold"
+ },
+ {
+  "q": "يعلو صوت سيارة الإسعاف حدّةً وهي تقترب، ثم يغلظ لما تبتعد. ما اسم هذه الظاهرة؟",
+  "a": "تأثير دوبلر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Doppler_effect"
+  ],
+  "fact": "A siren sounds higher in pitch when approaching than when receding because of the Doppler effect"
+ },
+ {
+  "q": "ما نوع الكهرباء الذي حاربه إديسون وأنصاره وصعقوا به حيوانات ليخوّفوا الناس، ثم صار في كل بيت؟",
+  "a": "التيار المتردد",
+  "src": [
+   "https://en.wikipedia.org/wiki/War_of_the_currents"
+  ],
+  "fact": "Harold Brown publicly killed animals with help from Edison Electric to show alternating current was dangerous"
+ },
+ {
+  "q": "أي عالم فلك شهير يُعرض إصبعه الحقيقي في متحف بمدينة فلورنسا الإيطالية؟",
+  "a": "غاليليو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  ],
+  "fact": "One of Galileo's fingers is on exhibition at the Museo Galileo in Florence"
+ },
+ {
+  "q": "أوراق ماري كوري، وحتى دفاتر طبخها، محفوظة في صناديق رصاص حتى بعد وفاتها بعقود. لماذا؟",
+  "a": "لأنها مشعّة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Marie_Curie"
+  ],
+  "fact": "Curie's papers and cookbooks are radioactive and kept in lead-lined boxes"
+ },
+ {
+  "q": "تقول القصة إن هذا العالم تظاهر بالجنون خوفاً من الحاكم بأمر الله، وكتب خلال حبسه أشهر كتاب عن البصريات. من هو؟",
+  "a": "ابن الهيثم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ibn_al-Haytham"
+  ],
+  "fact": "Legend says Alhazen feigned madness, was kept under house arrest and wrote the Book of Optics"
+ },
+ {
+  "q": "حسب الرواية، طار عباس بن فرناس ثم تأذى عند الهبوط لأنه نسي جزءاً تستخدمه الطيور. ما هو؟",
+  "a": "الذيل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"
+  ],
+  "fact": "He was hurt on landing because he had not provided himself with a tail, as birds use"
+ },
+ {
+  "q": "أراد الرازي أن يختار أنظف مكان لبناء مستشفى، فعلّق شيئاً في أنحاء المدينة وراقبه. ماذا علّق؟",
+  "a": "قطع لحم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi"
+  ],
+  "fact": "Al-Razi suggested hanging fresh meat around the city and building where it took longest to rot"
+ },
+ {
+  "q": "انكسر مفتاح تشغيل المحرك في مركبة أبولو 11 على القمر، وأنقذ باز ألدرن الموقف بشيء من جيبه. ما هو؟",
+  "a": "قلم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "fact": "The tip of a felt-tip pen was used to activate the damaged circuit breaker for the ascent engine"
+ },
+ {
+  "q": "من صاحب فكرة اسم «بلوتو» لما اكتُشف عام 1930؟",
+  "a": "طفلة عمرها 11 سنة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pluto"
+  ],
+  "fact": "The name was suggested by Venetia Burney, an eleven-year-old schoolgirl in Oxford"
+ },
+ {
+  "q": "لو سقطت في ثقب أسود سيتمدد جسمك طويلاً ورفيعاً. على اسم أي أكلة سمّى العلماء هذا المصير؟",
+  "a": "السباغيتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Spaghettification"
+  ],
+  "fact": "Spaghettification is the stretching of objects into long thin shapes in strong gravity"
+ },
+ {
+  "q": "مرض أرعب البحارة وقتل منهم أعداداً هائلة، وعلاجه كان مجرد ليمون وخضار! ما هو؟",
+  "a": "الأسقربوط",
+  "src": [
+   "https://en.wikipedia.org/wiki/Scurvy"
+  ],
+  "fact": "Scurvy killed large numbers of sailors through lack of fruit and vegetables containing vitamin C"
+ },
+ {
+  "q": "طلب الطبيب سيملفيس من زملائه عام 1847 عادة بسيطة قبل توليد النساء، فرفضها كثير منهم. ما هي؟",
+  "a": "غسل اليدين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+  ],
+  "fact": "In 1847 he proposed hand washing with chlorinated lime in Vienna's obstetrical clinic"
+ },
+ {
+  "q": "حرارة الفلفل ليست طعماً، بل مادة تخدع أعصابك وتوهمها بالاحتراق. ما اسم المادة؟",
+  "a": "الكابسيسين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Capsaicin"
+  ],
+  "fact": "Capsaicin produces a sensation of burning in any tissue it touches"
+ },
+ {
+  "q": "يعطيك الطبيب حبة سكر بلا دواء، فتتحسن لأنك مقتنع أنها علاج! ما اسم هذا التأثير؟",
+  "a": "البلاسيبو (العلاج الوهمي)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Placebo"
+  ],
+  "fact": "Placebos such as sugar pills have no pharmaceutical effect but appear genuine to the recipient"
+ },
+ {
+  "q": "وُلد الكاتب مارك توين مع ظهور مذنّب، وتوقع أن يرحل مع عودته، ومات فعلاً حين عاد! ما المذنّب؟",
+  "a": "هالي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Halley's_Comet"
+  ],
+  "fact": "Twain was born two weeks after the 1835 perihelion and died the day after the 1910 perihelion"
+ },
+ {
+  "q": "كلمة «لقاح» بالإنجليزية (Vaccine) أصلها لاتيني مأخوذ من اسم حيوان كان وراء أول تطعيم. ما هو؟",
+  "a": "البقرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vaccine"
+  ],
+  "fact": "The term derives from Variolae vaccinae (smallpox of the cow), coined by Edward Jenner"
+ },
+ {
+  "q": "بدأ برول أوراق خشبية يلصق أذنه بطرفها ليسمع قلب مريضته. أي أداة طبية اخترع الفرنسي لينيك؟",
+  "a": "سماعة الطبيب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec"
+  ],
+  "fact": "Laennec invented the stethoscope in 1816"
+ },
+ {
+  "q": "ورق الفقاعات الذي نستمتع بطقطقته كان في الأصل محاولة فاشلة لصنع شيء للبيت. ما هو؟",
+  "a": "ورق جدران",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bubble_wrap"
+  ],
+  "fact": "Fielding and Chavannes were trying to create a three-dimensional plastic wallpaper"
+ },
+ {
+  "q": "واحد من أقوى السموم المعروفة، ومع ذلك يحقنه الناس في وجوههم لإخفاء التجاعيد! ما اسمه التجاري؟",
+  "a": "البوتوكس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Botulinum_toxin"
+  ],
+  "fact": "Botulinum toxin is extremely lethal but used diluted for medical and cosmetic purposes"
+ },
+ {
+  "q": "ضاعت مركبة «مارس كلايمت أوربيتر» عام 1999 بسبب غلطة مدرسية بين ناسا والشركة المصنّعة. ما الغلطة؟",
+  "a": "اختلاف وحدات القياس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+  ],
+  "fact": "Lost due to a mismatch between metric units (NASA) and US customary units (Lockheed Martin)"
+ },
+ {
+  "q": "عالم نفس شارك في اختراع جهاز كشف الكذب، وابتكر أيضاً بطلة خارقة معها حبل يجبرك على قول الصدق! من هي؟",
+  "a": "ووندر وومان",
+  "src": [
+   "https://en.wikipedia.org/wiki/William_Moulton_Marston"
+  ],
+  "fact": "Marston invented an early polygraph prototype and created Wonder Woman, with her Lasso of Truth"
+ },
+ {
+  "q": "عالم أرصاد سأل: هل يمكن لرفرفة حشرة صغيرة أن تسبب إعصاراً بعيداً؟ ما اسم الفكرة المشهورة؟",
+  "a": "تأثير الفراشة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Butterfly_effect"
+  ],
+  "fact": "Edward Lorenz's example of a tornado influenced by a distant butterfly flapping its wings"
+ },
+ {
+  "q": "رائحة الأرض المنعشة بعد أول مطر لها اسم علمي خاص. ما هو؟",
+  "a": "بتريكور (Petrichor)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Petrichor"
+  ],
+  "fact": "Petrichor is the earthy smell when rain falls on dry soil"
+ },
+ {
+  "q": "العظمة الوحيدة في جسمك التي لا تتصل بأي عظمة أخرى، وتساعدك على الكلام والبلع. ما اسمها؟",
+  "a": "العظم اللامي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hyoid_bone"
+  ],
+  "fact": "The hyoid is the only bone in the human body not connected to any other bone"
+ },
+ {
+  "q": "جمع الكيميائي هينيغ براند كميات كبيرة من البول أملاً أن يستخرج منها الذهب، فاكتشف عنصراً يتوهج. ما هو؟",
+  "a": "الفوسفور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Phosphorus"
+  ],
+  "fact": "Hennig Brand isolated white phosphorus from urine in 1669"
+ },
+ {
+  "q": "ظن عمال المناجم الألمان أن عفريتاً يفسد خاماتهم، فأخذ عنصر اشتهر بلونه الأزرق اسمه من ذلك العفريت. ما هو؟",
+  "a": "الكوبالت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cobalt"
+  ],
+  "fact": "The name comes from kobold, a goblin blamed by 16th-century German miners"
+ },
+ {
+  "q": "عنصران فقط سائلان في حرارة الغرفة العادية: الزئبق، وآخر لونه بني محمر ورائحته كريهة. ما هو؟",
+  "a": "البروم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bromine"
+  ],
+  "fact": "Bromine is a volatile red-brown liquid at room temperature"
+ },
+ {
+  "q": "لاحظ طالب تنزاني أن خليط الآيس كريم الساخن قد يتجمد قبل البارد، فسمّيت الظاهرة باسمه. ما هي؟",
+  "a": "تأثير مبيمبا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mpemba_effect"
+  ],
+  "fact": "The observation that hot liquids can freeze faster than colder ones, named after Erasto Mpemba"
+ },
+ {
+  "q": "لماذا «ترقص» قطرة الماء على مقلاة شديدة السخونة ولا تتبخر فوراً؟ ما اسم الظاهرة؟",
+  "a": "تأثير لايدنفروست",
+  "src": [
+   "https://en.wikipedia.org/wiki/Leidenfrost_effect"
+  ],
+  "fact": "Drops sprinkled on a pan above the Leidenfrost point skitter on a vapour layer"
+ },
+ {
+  "q": "لم يفز أينشتاين بجائزة نوبل عن النسبية كما يظن الكثير! ما الظاهرة التي فاز بفضل تفسيرها؟",
+  "a": "التأثير الكهروضوئي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Albert_Einstein"
+  ],
+  "fact": "Einstein received the Nobel Prize in Physics for his law of the photoelectric effect"
+ },
+ {
+  "q": "قضى نيوتن سنوات يبحث عن شيء أسطوري يحوّل المعادن إلى ذهب، وترك أبحاثه عنه بلا نشر. ما هو؟",
+  "a": "حجر الفلاسفة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Isaac_Newton's_occult_studies"
+  ],
+  "fact": "One main goal of Newton's unpublished alchemy may have been the philosopher's stone"
+ },
+ {
+  "q": "غفا الكيميائي كيكوليه وحلم بثعبان يعض ذيله، فعرف أن شكل هذا الجزيء حلقة. ما الجزيء؟",
+  "a": "البنزين العطري (Benzene)",
+  "src": [
+   "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+  ],
+  "fact": "Kekulé said he discovered the benzene ring after a day-dream of a snake seizing its own tail"
+ },
+ {
+  "q": "قمر في المجموعة الشمسية فيه أمطار وأنهار وبحيرات، لكنها من الميثان لا من الماء. ما هو؟",
+  "a": "تيتان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Titan_(moon)"
+  ],
+  "fact": "Titan has wind, rain, rivers, lakes and seas of liquid methane and ethane"
+ },
+ {
+  "q": "لم يصدقه الأطباء، فشرب باري مارشال بكتيريا ليثبت أنها سبب مرض شائع، ثم نال نوبل. ما المرض؟",
+  "a": "قرحة المعدة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Barry_Marshall"
+  ],
+  "fact": "Marshall drank a broth of H. pylori to show its role in peptic ulcers"
+ },
+ {
+  "q": "حلو ومالح وحامض ومر... ما الطعم الخامس الذي حدده عالم ياباني عام 1908؟",
+  "a": "أومامي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Umami"
+  ],
+  "fact": "Kikunae Ikeda identified umami as a distinct taste in 1908"
+ },
+ {
+  "q": "بعض الناس يرون لوناً لكل حرف أو يسمعون الألوان! ما اسم هذه الحالة؟",
+  "a": "الحس المرافق (Synesthesia)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Synesthesia"
+  ],
+  "fact": "A synesthete may associate letters and numbers with colours"
+ },
+ {
+  "q": "فصيلة دم نادرة جداً تخلو من كل مستضدات Rh. ما اللقب الثمين الذي أُطلق عليها؟",
+  "a": "الدم الذهبي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rh_blood_group_system"
+  ],
+  "fact": "Rh-null blood lacks all Rh antigens and has been called \"Golden Blood\""
+ },
+ {
+  "q": "كوكب عرف العلماء مكانه بالورقة والقلم والحساب قبل أن يروه بالتلسكوب! ما هو؟",
+  "a": "نبتون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Neptune"
+  ],
+  "fact": "Neptune's position was mathematically predicted by Adams and Le Verrier before it was observed"
+ },
+ {
+  "q": "سمع عالمان تشويشاً في هوائيّهما، فظنّا السبب أوساخ الحمام ونظفاه، لكنه بقي! ماذا كانا يلتقطان؟",
+  "a": "أثر الانفجار العظيم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+  ],
+  "fact": "Penzias and Wilson removed pigeons and their droppings from the antenna but the noise remained"
+ },
+ {
+  "q": "اكتشفها كيميائي بالصدفة عام 1938، واليوم تمنع البيض من الالتصاق بالمقلاة. ما اسمها التجاري؟",
+  "a": "التيفلون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Polytetrafluoroethylene"
+  ],
+  "fact": "PTFE (Teflon) was accidentally discovered in 1938 by Roy Plunkett"
+ },
+ {
+  "q": "مادة صلبة شبه شفافة، خفيفة لدرجة أن لقبها «الدخان المتجمد». ما اسمها؟",
+  "a": "الإيروجيل (Aerogel)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Aerogel"
+  ],
+  "fact": "Aerogel's nicknames include frozen smoke, solid smoke and solid air"
+ },
+ {
+  "q": "عزل عالمان مادة الغرافين الخارقة بأداة من أي مكتبة، ونالا نوبل عام 2010. ما هذه الأداة؟",
+  "a": "شريط لاصق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Graphene"
+  ],
+  "fact": "Geim and Novoselov isolated graphene using graphite and adhesive tape, and won the 2010 Nobel Prize"
+ },
+ {
+  "q": "الكون هائل، فأين الجميع؟ سؤال عن الكائنات الفضائية طرحه فيزيائي على الغداء، فصار مفارقة باسمه. من هو؟",
+  "a": "إنريكو فيرمي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fermi_paradox"
+  ],
+  "fact": "Enrico Fermi blurted out \"But where is everybody?\" during lunch at Los Alamos"
+ },
+ {
+  "q": "امرأة توفيت عام 1951، لكن خلاياها ما زالت تتكاثر في مختبرات العالم وأُخذت بلا علمها. من هي؟",
+  "a": "هنرييتا لاكس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Henrietta_Lacks"
+  ],
+  "fact": "Her cells, taken without her knowledge, became the immortal HeLa line"
+ },
+ {
+  "q": "عالمة خرجت من مختبرها «الصورة 51» الشهيرة التي كشفت شكل الـDNA، واشتهر غيرها بالاكتشاف. من هي؟",
+  "a": "روزاليند فرانكلين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Photo_51"
+  ],
+  "fact": "Photo 51 is an X-ray image of DNA made by Rosalind Franklin and Raymond Gosling"
+ },
+ {
+  "q": "أول إنسان خرج للسباحة في الفضاء، انتفخت بدلته فلم يقدر على الرجوع حتى فرّغ جزءاً من هوائها! من هو؟",
+  "a": "أليكسي ليونوف",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alexei_Leonov"
+  ],
+  "fact": "Leonov's suit inflated so he could not re-enter the airlock until he let some air out"
+ },
+ {
+  "q": "كان ويليام بيركن يحاول صنع دواء للملاريا، فخرج بواحدة من أوائل الصبغات الصناعية. ما لونها؟",
+  "a": "البنفسجي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mauveine"
+  ],
+  "fact": "Perkin discovered the purple dye mauveine in 1856 while trying to synthesise quinine"
+ },
+ {
+  "q": "أداة بسيطة معلقة بحبل طويل، يتغير اتجاه حركتها ببطء فتثبت لك أن الأرض تدور. ما اسمها؟",
+  "a": "بندول فوكو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Foucault_pendulum"
+  ],
+  "fact": "The Foucault pendulum demonstrates the Earth's rotation"
+ },
+ {
+  "q": "جزء من خلاياك له DNA خاص به، وترثه من أمك فقط لا من أبيك! ما هو؟",
+  "a": "الميتوكوندريا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mitochondrial_DNA"
+  ],
+  "fact": "Mitochondria and their DNA are passed from mother to offspring through the egg cell"
+ },
+ {
+  "q": "كانت عاملات مصانع الساعات يلعقن فرش الطلاء المضيء حتى مرضن. ما العنصر المشع الذي كان في الطلاء؟",
+  "a": "الراديوم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Radium_Girls"
+  ],
+  "fact": "Dial painters were told to point their brushes on their lips and ingested radium"
+ },
+ {
+  "q": "ما اسم الحالة التي ترى فيها الوجوه بوضوح لكن لا تعرف أصحابها، حتى لو كان وجهك في المرآة؟",
+  "a": "عمى الوجوه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Prosopagnosia"
+  ],
+  "fact": "Prosopagnosia impairs recognition of familiar faces, including one's own"
+ },
+ {
+  "q": "مهندس مسلم صمم ساعة ماء عجيبة على شكل فيل، ويلقبه البعض «أبو الروبوتات». من هو؟",
+  "a": "الجزري",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ismail_al-Jazari"
+  ],
+  "fact": "Al-Jazari made the elephant clock and has been described as the father of robotics"
+ }
+]

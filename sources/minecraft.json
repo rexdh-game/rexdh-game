@@ -8,14 +8,6 @@
   "fact": "minecraft.wiki (Creeper, history): it was supposed to be the pig, but Notch mixed the height and width values."
  },
  {
-  "q": "ماذا يحدث للمووشروم الأحمر (البقرة الفطرية) إذا ضربته صاعقة؟",
-  "a": "يتحوّل إلى مووشروم بني",
-  "src": [
-   "https://minecraft.wiki/w/Mooshroom"
-  ],
-  "fact": "A red mooshroom transforms into a brown mooshroom, and vice versa, when struck by lightning."
- },
- {
   "q": "أي وحش يجب أن يقتل الكريبر حتى يُسقط قرص موسيقى (Music Disc)؟",
   "a": "الهيكل العظمي (Skeleton) بسهمه",
   "src": [
@@ -42,72 +34,6 @@
    "https://minecraft.wiki/w/Elytra"
   ],
   "vis": "img/q/e04426915a7eaef4.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "الماغما كيوب (Magma Cube)",
-  "src": [
-   "https://minecraft.wiki/w/File:Magma_Cube_JE2_BE2.png",
-   "https://minecraft.wiki/w/Magma_Cube"
-  ],
-  "vis": "img/q/d98e81ddda5d88e8.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا الوحش؟",
-  "a": "البليز (Blaze)",
-  "src": [
-   "https://minecraft.wiki/w/File:Blaze_without_particles.gif",
-   "https://minecraft.wiki/w/Blaze"
-  ],
-  "vis": "img/q/4927bc31be5ba329.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "بقرة الفطر (Mooshroom)",
-  "src": [
-   "https://minecraft.wiki/w/File:Red_Mooshroom_JE5_BE3.png",
-   "https://minecraft.wiki/w/Mooshroom"
-  ],
-  "vis": "img/q/96f7abff1468088c.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "الهوغلين (Hoglin)",
-  "src": [
-   "https://minecraft.wiki/w/File:Hoglin_JE3.png",
-   "https://minecraft.wiki/w/Hoglin"
-  ],
-  "vis": "img/q/e703702c06e15507.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "الحبار المضيء (Glow Squid)",
-  "src": [
-   "https://minecraft.wiki/w/File:Glow_Squid_JE1.gif",
-   "https://minecraft.wiki/w/Glow_Squid"
-  ],
-  "vis": "img/q/e1395e98609ad90a.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "الإلدر غارديان (Elder Guardian)",
-  "src": [
-   "https://minecraft.wiki/w/File:Elder_Guardian_JE2_BE2.gif",
-   "https://minecraft.wiki/w/Elder_Guardian"
-  ],
-  "vis": "img/q/e14022028aa4474a.webp",
   "license": "Mojang asset via minecraft.wiki",
   "author": "Mojang Studios"
  },
@@ -244,17 +170,6 @@
   "author": "Mojang Studios"
  },
  {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "الهابي غاست (Happy Ghast)",
-  "src": [
-   "https://minecraft.wiki/w/File:Happy_Ghast_Harnessed_Render_JE1_BE1.png",
-   "https://minecraft.wiki/w/Happy_Ghast"
-  ],
-  "vis": "img/q/0fdb5adb968b5f39.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
   "q": "ما اسم هذا المخلوق البحري؟",
   "a": "النوتيلوس (Nautilus)",
   "src": [
@@ -262,50 +177,6 @@
    "https://minecraft.wiki/w/Nautilus"
   ],
   "vis": "img/q/6cb0a4cb60c8d75b.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا الوحش؟",
-  "a": "البريز (Breeze)",
-  "src": [
-   "https://minecraft.wiki/w/File:Breeze_BE1_JE2.webp",
-   "https://minecraft.wiki/w/Breeze"
-  ],
-  "vis": "img/q/bf53a31c62c24dd9.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق الصغير؟",
-  "a": "الشرغوف (Tadpole)",
-  "src": [
-   "https://minecraft.wiki/w/File:Tadpole_JE1.png",
-   "https://minecraft.wiki/w/Tadpole"
-  ],
-  "vis": "img/q/c6204bbae58b9724.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا المخلوق؟",
-  "a": "حصان الهيكل العظمي (Skeleton Horse)",
-  "src": [
-   "https://minecraft.wiki/w/File:Skeleton_Horse.png",
-   "https://minecraft.wiki/w/Skeleton_Horse"
-  ],
-  "vis": "img/q/4a53a464aab351b6.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذا الوحش؟",
-  "a": "الزوغلين (Zoglin)",
-  "src": [
-   "https://minecraft.wiki/w/File:Zoglin_JE1.png",
-   "https://minecraft.wiki/w/Zoglin"
-  ],
-  "vis": "img/q/92947c5353e574f4.webp",
   "license": "Mojang asset via minecraft.wiki",
   "author": "Mojang Studios"
  },
@@ -376,28 +247,6 @@
   "author": "Mojang Studios"
  },
  {
-  "q": "ما اسم هذا الغرض الذي تجده فقط في المدن القديمة (Ancient City)؟",
-  "a": "شظية الصدى (Echo Shard)",
-  "src": [
-   "https://minecraft.wiki/w/File:Echo_Shard_JE1_BE1.png",
-   "https://minecraft.wiki/w/Echo_Shard"
-  ],
-  "vis": "img/q/9a24f5226b2221df.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
-  "q": "ما اسم هذه البوصلة الخاصة؟",
-  "a": "بوصلة الاسترجاع (Recovery Compass)",
-  "src": [
-   "https://minecraft.wiki/w/File:Recovery_Compass_JE1_BE1.gif",
-   "https://minecraft.wiki/w/Recovery_Compass"
-  ],
-  "vis": "img/q/2fa3181a48506dba.webp",
-  "license": "Mojang asset via minecraft.wiki",
-  "author": "Mojang Studios"
- },
- {
   "q": "ما اسم هذا الغرض؟",
   "a": "شحنة الرياح (Wind Charge)",
   "src": [
@@ -440,5 +289,641 @@
   "vis": "img/q/f02d97c2374fbf03.webp",
   "license": "Mojang asset via minecraft.wiki",
   "author": "Mojang Studios"
+ },
+ {
+  "q": "ما الطعام الذي يقتل الببغاء فوراً إذا أطعمته إياه؟",
+  "a": "البسكويت (الكوكيز)",
+  "src": [
+   "https://minecraft.wiki/w/Parrot"
+  ],
+  "fact": "Feeding a cookie to a parrot kills it instantly."
+ },
+ {
+  "q": "ماذا يحدث لو سمّيت حيواناً \"Dinnerbone\" ببطاقة الاسم؟",
+  "a": "ينقلب رأساً على عقب",
+  "src": [
+   "https://minecraft.wiki/w/Name_Tag"
+  ],
+  "fact": "Mobs named Dinnerbone or Grumm render upside down."
+ },
+ {
+  "q": "ماذا يفعل القط المروّض أحياناً بعد ما تنام في السرير؟",
+  "a": "يجيب لك هدية (ريشة أو جلد أرنب)",
+  "src": [
+   "https://minecraft.wiki/w/Cat"
+  ],
+  "fact": "70% chance for a tamed cat to give a gift after the player sleeps."
+ },
+ {
+  "q": "ماذا تضع تحت خلية النحل لتجمع العسل بدون ما يهاجمك النحل؟",
+  "a": "نار المخيم (Campfire)",
+  "src": [
+   "https://minecraft.wiki/w/Bee"
+  ],
+  "fact": "Campfire under the hive keeps bees calm."
+ },
+ {
+  "q": "إلى ماذا يتحوّل القروي إذا ضربته صاعقة؟",
+  "a": "ساحرة (Witch)",
+  "src": [
+   "https://minecraft.wiki/w/Witch"
+  ],
+  "fact": "A villager struck by lightning becomes a witch."
+ },
+ {
+  "q": "ماذا يُسقط الماعز عندما ينطح بلوكاً صلباً؟",
+  "a": "قرن الماعز (Goat Horn)",
+  "src": [
+   "https://minecraft.wiki/w/Goat"
+  ],
+  "fact": "Goats drop a horn when ramming hard blocks."
+ },
+ {
+  "q": "ماذا تفعل بيضة التنين إذا ضربتها؟",
+  "a": "تنتقل لمكان قريب",
+  "src": [
+   "https://minecraft.wiki/w/Dragon_Egg"
+  ],
+  "fact": "It teleports to avoid being mined."
+ },
+ {
+  "q": "ما الذي يمنع بلوكات النحاس من التأكسد (الاخضرار)؟",
+  "a": "قرص العسل (الشمع)",
+  "src": [
+   "https://minecraft.wiki/w/Honeycomb"
+  ],
+  "fact": "Honeycomb waxes copper blocks to prevent oxidation."
+ },
+ {
+  "q": "من أي حيوان تأخذ القشور (Scutes) لصناعة درع الذئب؟",
+  "a": "الأرماديلو",
+  "src": [
+   "https://minecraft.wiki/w/Armadillo"
+  ],
+  "fact": "Armadillo is the only source of armadillo scutes (wolf armor)."
+ },
+ {
+  "q": "ما البلوك الشائك الذي يؤذيك إذا لمسته، لكن الجمل يأكله ويتكاثر به؟",
+  "a": "الصبار (Cactus)",
+  "src": [
+   "https://minecraft.wiki/w/Camel"
+  ],
+  "fact": "Camels breed with cactus."
+ },
+ {
+  "q": "ما الحيوان الذي يركبه الزومبي الصغير فيتكوّن وحش اسمه «جوكي»، وانفجرت السينمات بالصراخ عليه في فيلم ماين كرافت؟",
+  "a": "الدجاجة (Chicken Jockey)",
+  "src": [
+   "https://minecraft.wiki/w/Chicken_Jockey",
+   "https://minecraft.wiki/w/Music_Disc_Lava_Chicken"
+  ],
+  "fact": "Baby zombie riding a chicken = chicken jockey; film sensation referenced on the Lava Chicken page."
+ },
+ {
+  "q": "أي حيوان لو مات وتوتيم الخلود في فمه يستهلكه ويرجع حياً مثلك تماماً؟",
+  "a": "الثعلب (Fox)",
+  "src": [
+   "https://minecraft.wiki/w/Fox"
+  ],
+  "fact": "A fox killed while holding a totem consumes it and revives."
+ },
+ {
+  "q": "ما البلوك الذي يتغيّر شكله في ماين كرافت ويصير مثل علبة هدية في أيام الكريسماس؟",
+  "a": "الصندوق (Chest)",
+  "src": [
+   "https://minecraft.wiki/w/Chest"
+  ],
+  "fact": "Christmas chest texture appears around December 24-26."
+ },
+ {
+  "q": "ركبت السترايدر فوق اللافا، ماذا تعلّق على عصاك حتى توجّهه؟",
+  "a": "الفطر الملتوي (Warped Fungus)",
+  "src": [
+   "https://minecraft.wiki/w/Strider"
+  ],
+  "fact": "Striders are steered with a warped fungus on a stick."
+ },
+ {
+  "q": "ماذا يحدث لعقرب الساعة (Clock) إذا أخذتها معك إلى النذر؟",
+  "a": "يدور عشوائياً",
+  "src": [
+   "https://minecraft.wiki/w/Clock"
+  ],
+  "fact": "The clock spins randomly in dimensions without a daylight cycle."
+ },
+ {
+  "q": "كم مرة تقدر تأكل من الكيكة الواحدة قبل أن تخلص؟",
+  "a": "7 مرات",
+  "src": [
+   "https://minecraft.wiki/w/Cake"
+  ],
+  "fact": "A cake has seven slices."
+ },
+ {
+  "q": "طرق القوارب السريعة عند المحترفين: أي نوع من الجليد يجعل القارب ينطلق بأقصى سرعة؟",
+  "a": "الجليد الأزرق (Blue Ice)",
+  "src": [
+   "https://minecraft.wiki/w/Blue_Ice"
+  ],
+  "fact": "Blue ice is the fastest ice type for boats."
+ },
+ {
+  "q": "ما الوقود الذي تكفي حبة واحدة منه لصهر 100 غرض في الفرن؟",
+  "a": "دلو اللافا (Lava Bucket)",
+  "src": [
+   "https://minecraft.wiki/w/Smelting"
+  ],
+  "fact": "A lava bucket smelts 100 items; a coal block 80."
+ },
+ {
+  "q": "ما البلوك الذي يأكله الحصان، ولو سقطت عليه من فوق جبل يخفّف عنك 80% من ضرر السقوط؟",
+  "a": "رزمة القش (Hay Bale)",
+  "src": [
+   "https://minecraft.wiki/w/Hay_Bale"
+  ],
+  "fact": "Falling onto a hay bale reduces fall damage by 80%."
+ },
+ {
+  "q": "الجسم البنفسجي في الصورة يدخل في صناعة بلوك مهم لمن يعيش في النذر. ما هو؟",
+  "a": "مرساة الإحياء (Respawn Anchor)",
+  "src": [
+   "https://minecraft.wiki/w/Crying_Obsidian"
+  ],
+  "fact": "Crying obsidian is used to craft respawn anchors."
+ },
+ {
+  "q": "إذا امتلأ هذا البلوك بالماء، في أي عالم يجف فوراً بمجرد أن تضعه؟",
+  "a": "النذر (The Nether)",
+  "src": [
+   "https://minecraft.wiki/w/Sponge"
+  ],
+  "fact": "A wet sponge placed in the Nether dries out instantly."
+ },
+ {
+  "q": "ماذا تصنع بهذا الغرض إذا جمعته مع قواقع النوتيلوس؟",
+  "a": "الكوندويت (Conduit)",
+  "src": [
+   "https://minecraft.wiki/w/Heart_of_the_Sea"
+  ],
+  "fact": "Heart of the sea plus nautilus shells craft a conduit."
+ },
+ {
+  "q": "ما الاسم الأول لماين كرافت قبل ما يتغير اسمها؟",
+  "a": "Cave Game",
+  "src": [
+   "https://en.wikipedia.org/wiki/Development_of_Minecraft"
+  ],
+  "fact": "Early working name was Cave Game."
+ },
+ {
+  "q": "من أين جاءت أصوات الغاست في اللعبة؟",
+  "a": "من تسجيل قطة الملحن C418",
+  "src": [
+   "https://minecraft.wiki/w/Ghast"
+  ],
+  "fact": "C418 revealed ghast sounds are taken from his pet cat."
+ },
+ {
+  "q": "ما الاسم الذي يجعل الخروف يتلوّن بكل الألوان إذا سمّيته به؟",
+  "a": "jeb_",
+  "src": [
+   "https://minecraft.wiki/w/Name_Tag"
+  ],
+  "fact": "Naming a sheep jeb_ gives a rainbow effect."
+ },
+ {
+  "q": "ما المكوّن الذي يعكس تأثير الجرعة (مثلاً من سرعة إلى بطء)؟",
+  "a": "عين العنكبوت المخمّرة",
+  "src": [
+   "https://minecraft.wiki/w/Fermented_Spider_Eye"
+  ],
+  "fact": "It inverts the effect of the potion."
+ },
+ {
+  "q": "ما المكوّن الذي يحوّل الجرعة القابلة للرمي إلى سحابة باقية (Lingering)؟",
+  "a": "نفَس التنين",
+  "src": [
+   "https://minecraft.wiki/w/Dragon's_Breath"
+  ],
+  "fact": "Used solely to brew lingering potions."
+ },
+ {
+  "q": "ماذا يصبح الهيكل العظمي إذا علق في الثلج البودرة؟",
+  "a": "ستراي (Stray)",
+  "src": [
+   "https://minecraft.wiki/w/Stray"
+  ],
+  "fact": "A skeleton submerged in powder snow becomes a stray."
+ },
+ {
+  "q": "ما المخلوق الذي يأكل مكعبات الماغما الصغيرة فيُسقط Froglight؟",
+  "a": "الضفدع",
+  "src": [
+   "https://minecraft.wiki/w/Frog"
+  ],
+  "fact": "Froglights are created when frogs eat magma cubes."
+ },
+ {
+  "q": "مرة كل 10,000 مرة تقريباً يظهر اسم اللعبة مكتوباً بالغلط في الشاشة الرئيسية. كيف يُكتب؟",
+  "a": "Minceraft",
+  "src": [
+   "https://minecraft.wiki/w/Main_menu"
+  ],
+  "fact": "0.01% chance the title screen displays Minceraft."
+ },
+ {
+  "q": "بسبب كود منسوخ من البقرة، أي مخلوق بحري كان اللاعبون يقدرون يحلبونه بالدلو؟",
+  "a": "الحبار (Squid)",
+  "src": [
+   "https://minecraft.wiki/w/Squid"
+  ],
+  "fact": "Jeb based squid on cow code and forgot to remove milking."
+ },
+ {
+  "q": "ما النكتة التي ظل مطورو ماين كرافت يكتبونها في آخر قوائم التحديثات سنوات طويلة؟",
+  "a": "حذفنا هيروبراين (Removed Herobrine)",
+  "src": [
+   "https://minecraft.wiki/w/Herobrine"
+  ],
+  "fact": "\"Removed Herobrine\" was a running gag in changelogs."
+ },
+ {
+  "q": "الألاي يرقص جنب الجوك بوكس. ماذا تعطيه في هذه اللحظة لينقسم إلى اثنين؟",
+  "a": "شظية أميثيست (Amethyst Shard)",
+  "src": [
+   "https://minecraft.wiki/w/Allay"
+  ],
+  "fact": "An allay given an amethyst shard while dancing splits into two."
+ },
+ {
+  "q": "رميت لؤلؤة الإندر لتنتقل فطلع لك وحش صغير يهاجمك! ما هو؟",
+  "a": "الإندرمايت (Endermite)",
+  "src": [
+   "https://minecraft.wiki/w/Ender_Pearl"
+  ],
+  "fact": "5% chance to spawn an endermite when a pearl lands."
+ },
+ {
+  "q": "ما الزهرة التي تنبت مكان أي مخلوق يقتله الويذر، وتؤذيك إذا لمستها؟",
+  "a": "وردة الويذر (Wither Rose)",
+  "src": [
+   "https://minecraft.wiki/w/Wither_Rose"
+  ],
+  "fact": "Drops when a mob or player is killed by the wither."
+ },
+ {
+  "q": "ما الشجرة التي إذا وجدتها على السطح عرفت أن تحتك كهوفاً خضراء (Lush Caves)؟",
+  "a": "شجرة الأزاليا (Azalea)",
+  "src": [
+   "https://minecraft.wiki/w/Azalea_Tree"
+  ],
+  "fact": "Azalea trees generate above lush caves, marking them."
+ },
+ {
+  "q": "ما الإضاءة الزرقاء التي يخاف منها البيغلين ويبتعد عنها؟",
+  "a": "نار الأرواح (Soul Fire)",
+  "src": [
+   "https://minecraft.wiki/w/Piglin"
+  ],
+  "fact": "Piglins run from soul fire, soul torches, lanterns and campfires."
+ },
+ {
+  "q": "لابس ذهب كامل ومع ذلك هاجمك فوراً! ما حارس الباستيون الذي لا يهمه الذهب أبداً؟",
+  "a": "البيغلين بروت (Piglin Brute)",
+  "src": [
+   "https://minecraft.wiki/w/Piglin_Brute"
+  ],
+  "fact": "Unlike piglins, brutes do not barter or get distracted by gold."
+ },
+ {
+  "q": "ماذا تلبس لتمشي فوق الثلج البودرة (Powder Snow) بدون أن تغوص فيه؟",
+  "a": "حذاء جلد (Leather Boots)",
+  "src": [
+   "https://minecraft.wiki/w/Powder_Snow"
+  ],
+  "fact": "Leather boots allow powder snow to be walked on."
+ },
+ {
+  "q": "ما البلوك الناعم الذي تمشي عليه في المدينة القديمة فلا تسمعك حساسات السكالك؟",
+  "a": "الصوف (Wool)",
+  "src": [
+   "https://minecraft.wiki/w/Sculk_Sensor"
+  ],
+  "fact": "Wool prevents or blocks vibrations."
+ },
+ {
+  "q": "ما الشيء المفاجئ الذي قد يطلع من الباندا الصغيرة إذا عطست؟",
+  "a": "كرة سلايم (Slimeball)",
+  "src": [
+   "https://minecraft.wiki/w/Panda"
+  ],
+  "fact": "Baby pandas can drop a slimeball after they sneeze."
+ },
+ {
+  "q": "ما لقب القروي صاحب الرداء الأخضر الذي لا يتعلم أي مهنة مهما حاولت؟",
+  "a": "نتويت (Nitwit)",
+  "src": [
+   "https://minecraft.wiki/w/Villager",
+   "https://minecraft.wiki/w/Nitwit"
+  ],
+  "fact": "Green-robed villager with no profession."
+ },
+ {
+  "q": "ماذا تجد أحياناً إذا رفعت السجادة داخل بيت الثلج (Igloo)؟",
+  "a": "مختبر سري تحت الأرض",
+  "src": [
+   "https://minecraft.wiki/w/Igloo"
+  ],
+  "fact": "50% of igloos contain hidden labs under the carpet."
+ },
+ {
+  "q": "البوصلة تضيع في النذر. ما البلوك الذي تربطها به لتشير إليه حتى هناك؟",
+  "a": "حجر المغناطيس (Lodestone)",
+  "src": [
+   "https://minecraft.wiki/w/Lodestone"
+  ],
+  "fact": "Lodestones make compasses point toward them."
+ },
+ {
+  "q": "ما قرص الموسيقى المكسور الذي تسمع فيه شخصاً يلهث ويكح ثم ينقطع الصوت فجأة؟",
+  "a": "القرص 11",
+  "src": [
+   "https://minecraft.wiki/w/Music_Disc_11"
+  ],
+  "fact": "Disc 11: heavy breathing, coughing, running sounds; the disc looks broken."
+ },
+ {
+  "q": "ما البلوك الذي لو وضعته تحت الماء يصنع دوامة تسحبك أنت وقاربك للقاع؟",
+  "a": "بلوك الماغما (Magma Block)",
+  "src": [
+   "https://minecraft.wiki/w/Magma_Block"
+  ],
+  "fact": "Underwater magma blocks create bubble columns that pull entities down."
+ },
+ {
+  "q": "ما الوحش الذي يُسقط هذا البلوك دائماً عندما تقتله؟",
+  "a": "الواردن (Warden)",
+  "src": [
+   "https://minecraft.wiki/w/Sculk_Catalyst"
+  ],
+  "fact": "A warden drops a single sculk catalyst upon death."
+ },
+ {
+  "q": "ماذا تفعل بهذا البلوك المسكين حتى يصير كائناً حياً يطير؟",
+  "a": "تضعه في الماء",
+  "src": [
+   "https://minecraft.wiki/w/Dried_Ghast"
+  ],
+  "fact": "Placing it in water hydrates it until it becomes a ghastling."
+ },
+ {
+  "q": "ما البلوك اللزج الآخر الذي يرفض أن يلتصق بهذا البلوك، ويستغله مهندسو الريدستون؟",
+  "a": "بلوك العسل (Honey Block)",
+  "src": [
+   "https://minecraft.wiki/w/Slime_Block"
+  ],
+  "fact": "Slime blocks and honey blocks never stick to each other."
+ },
+ {
+  "q": "في أي طقس يظهر هذا المخلوق كفخ ينتظرك أن تقترب منه؟",
+  "a": "عاصفة رعدية",
+  "src": [
+   "https://minecraft.wiki/w/Skeleton_Horse"
+  ],
+  "fact": "Spawns from lightning strikes in thunderstorms as a skeleton trap."
+ },
+ {
+  "q": "هذا الغرض له استخدام واحد فقط: تصنع به شيئاً يدلّك على مكان موتك. ما هو؟",
+  "a": "بوصلة الاسترجاع (Recovery Compass)",
+  "src": [
+   "https://minecraft.wiki/w/Echo_Shard"
+  ],
+  "fact": "Echo shards are used solely to craft recovery compasses."
+ },
+ {
+  "q": "من أين تحصل على النواة الثقيلة (Heavy Core)؟",
+  "a": "من الخزنة المشؤومة (Ominous Vault) في غرف التحدي",
+  "src": [
+   "https://minecraft.wiki/w/Heavy_Core"
+  ],
+  "fact": "Only obtained from ominous vaults in trial chambers."
+ },
+ {
+  "q": "سمِّ الفينديكيتور «Johnny» فيهاجم الجميع بفأسه. هذه إشارة إلى أي فيلم رعب شهير؟",
+  "a": "The Shining",
+  "src": [
+   "https://minecraft.wiki/w/Vindicator"
+  ],
+  "fact": "Reference to the 1980 film The Shining."
+ },
+ {
+  "q": "في ماين كرافت أرنب أبيض قاتل بعيون حمراء. هو تحية لأي فيلم كوميدي بريطاني؟",
+  "a": "مونتي بايثون (Monty Python and the Holy Grail)",
+  "src": [
+   "https://minecraft.wiki/w/Killer_Bunny"
+  ],
+  "fact": "Reference to the Killer Rabbit of Caerbannog."
+ },
+ {
+  "q": "الآيرون غولم يمد وردة لأطفال القرية. هذه اللقطة مأخوذة من أي فيلم أنمي لميازاكي؟",
+  "a": "قلعة في السماء (Castle in the Sky)",
+  "src": [
+   "https://minecraft.wiki/w/Iron_Golem"
+  ],
+  "fact": "Reference to the ancient robots in Laputa: Castle in the Sky."
+ },
+ {
+  "q": "الإيفوكر يقول «وولولو» فيقلب الخروف الأزرق أحمر. هذه مزحة من أي لعبة استراتيجية؟",
+  "a": "Age of Empires",
+  "src": [
+   "https://minecraft.wiki/w/Evoker"
+  ],
+  "fact": "Reference to the priest unit from Age of Empires."
+ },
+ {
+  "q": "الحروف الغريبة على طاولة السحر لم تخترعها موجانغ، بل جاءت من سلسلة ألعاب قديمة. ما هي؟",
+  "a": "Commander Keen",
+  "src": [
+   "https://minecraft.wiki/w/Standard_Galactic_Alphabet"
+  ],
+  "fact": "Script created by Tom Hall for the Commander Keen games."
+ },
+ {
+  "q": "كاتب القصيدة التي تظهر بعد قتل التنين لم يوقّع عقداً يتنازل عنها. ماذا فعل بها عام 2022؟",
+  "a": "جعلها ملكاً عاماً للجميع",
+  "src": [
+   "https://minecraft.wiki/w/End_Poem"
+  ],
+  "fact": "Julian Gough released the End Poem into the public domain (CC0) on December 7, 2022."
+ },
+ {
+  "q": "ضاع أرنب صديقة أحد اللاعبين، فخلّده المطورون: أي أرنب تسمّيه بهذا الاسم يأخذ شكله. ما الاسم؟",
+  "a": "Toast",
+  "src": [
+   "https://minecraft.wiki/w/Toast",
+   "https://minecraft.wiki/w/Rabbit"
+  ],
+  "fact": "Naming a rabbit Toast gives it a memorial skin of a missing pet rabbit."
+ },
+ {
+  "q": "لماذا جعل المطورون فرصة ولادة الأكسولوتل النادر 1 من كل 1200 بالتحديد؟",
+  "a": "لأنه عدد الباقي منها في البرية تقريباً",
+  "src": [
+   "https://minecraft.wiki/w/Axolotl"
+  ],
+  "fact": "It was the approximate number of axolotls left in the wild at the time."
+ },
+ {
+  "q": "ما معنى كلمة «موجانغ» (Mojäng) في اللغة السويدية؟",
+  "a": "أداة أو شيء غريب (Gadget)",
+  "src": [
+   "https://minecraft.wiki/w/Mojang_Studios"
+  ],
+  "fact": "Mojäng Aktiebolag is Swedish for Gadget Ltd."
+ },
+ {
+  "q": "على طريقة «Steve?»، ما الاسم الذي اقترحه نوتش لتنين الإندر مع علامة استفهام؟",
+  "a": "Jean?",
+  "src": [
+   "https://minecraft.wiki/w/Ender_Dragon"
+  ],
+  "fact": "Notch suggested the ender dragon's name to be \"Jean?\"."
+ },
+ {
+  "q": "ما قرص الموسيقى الذي لا تجده جاهزاً، بل تصنعه من 9 شظايا مكسورة من المدن القديمة؟",
+  "a": "القرص 5",
+  "src": [
+   "https://minecraft.wiki/w/Music_Disc_5"
+  ],
+  "fact": "Crafted from nine disc fragments."
+ },
+ {
+  "q": "قديماً، بعد مشي 12.5 مليون بلوك تصل إلى جدار تضاريس مشوّه بسبب خلل. ما اسمه الشهير؟",
+  "a": "الأراضي البعيدة (Far Lands)",
+  "src": [
+   "https://minecraft.wiki/w/Far_Lands"
+  ],
+  "fact": "About 12.5 million blocks from spawn in old versions."
+ },
+ {
+  "q": "تكاثر غريب: ما الذي يجب أن يصيب الشلكر حتى يظهر شلكر جديد بجانبه؟",
+  "a": "قذيفة شلكر",
+  "src": [
+   "https://minecraft.wiki/w/Shulker"
+  ],
+  "fact": "A new shulker may spawn when a shulker is hit with a shulker bullet."
+ },
+ {
+  "q": "الإنجاز الساخر «Serious Dedication» تأخذه إذا ضيّعت سبيكة نذرايت على أداة لا أحد يهتم بها. ما هي؟",
+  "a": "المعزقة (Hoe)",
+  "src": [
+   "https://minecraft.wiki/w/Hoe",
+   "https://minecraft.wiki/w/Advancement"
+  ],
+  "fact": "Serious Dedication: upgrade a hoe with a netherite ingot."
+ },
+ {
+  "q": "في أي طور للقمر يكثر السلايم في المستنقعات أكثر من أي ليلة أخرى؟",
+  "a": "البدر (القمر الكامل)",
+  "src": [
+   "https://minecraft.wiki/w/Slime"
+  ],
+  "fact": "Slimes spawn most often in swamps on a full moon and never on a new moon."
+ },
+ {
+  "q": "ضع النوت بلوك (Note Block) فوق يقطينة، فتعزف صوت آلة شعبية للسكان الأصليين في أستراليا. ما هي؟",
+  "a": "الديدجيريدو (Didgeridoo)",
+  "src": [
+   "https://minecraft.wiki/w/Note_Block"
+  ],
+  "fact": "Pumpkin under a note block gives the didgeridoo."
+ },
+ {
+  "q": "كيف تحوّل الطين الموحل (Mud) إلى طين صلصال (Clay)؟",
+  "a": "تعلّق تحته دريبستون مدبباً",
+  "src": [
+   "https://minecraft.wiki/w/Mud"
+  ],
+  "fact": "Mud above a block with pointed dripstone underneath converts into clay."
+ },
+ {
+  "q": "التاجر المتجول يختفي بجرعة إخفاء إذا جاء الليل. ماذا يشرب الصبح ليظهر من جديد؟",
+  "a": "الحليب",
+  "src": [
+   "https://minecraft.wiki/w/Wandering_Trader"
+  ],
+  "fact": "They drink milk during the day to remove invisibility."
+ },
+ {
+  "q": "ما زهرة الحديقة الشاحبة التي تفتح «عينها» ليلاً وتغمضها نهاراً؟",
+  "a": "آيبلوسوم (Eyeblossom)",
+  "src": [
+   "https://minecraft.wiki/w/Eyeblossom"
+  ],
+  "fact": "Eyeblossoms close during the day and open at night."
+ },
+ {
+  "q": "أي مخلوق كان أول من ينتقل من لعبة ماين كرافت جانبية إلى اللعبة الأصلية، بعد فوزه بتصويت 2020؟",
+  "a": "الحبار المضيء (Glow Squid)",
+  "src": [
+   "https://minecraft.wiki/w/Glow_Squid"
+  ],
+  "fact": "Won the 2020 mob vote; first mob from a spin-off game added to the base game."
+ },
+ {
+  "q": "أين يجب أن تنقّب بالفرشاة لتجد هذه البيضة؟",
+  "a": "آثار المحيط الدافئ (Warm Ocean Ruins)",
+  "src": [
+   "https://minecraft.wiki/w/Sniffer"
+  ],
+  "fact": "Sniffer eggs are found in suspicious sand in warm ocean ruins."
+ },
+ {
+  "q": "هذا الوحش لا تجده في النذر عادة. كيف يتكوّن؟",
+  "a": "هوغلين يدخل العالم العادي",
+  "src": [
+   "https://minecraft.wiki/w/Zoglin"
+  ],
+  "fact": "A hoglin that enters the Overworld or the End turns into a zoglin."
+ },
+ {
+  "q": "تلميحة في نسخة بيدروك تكشف سر كلام الإندرمان الغريب. ما هو في الحقيقة؟",
+  "a": "إنجليزي معكوس",
+  "src": [
+   "https://minecraft.wiki/w/Enderman"
+  ],
+  "fact": "Loading tip: \"The Enderman language is actually English in reverse.\""
+ },
+ {
+  "q": "لبست إليترا عليها لعنة الربط (Curse of Binding) في وضع البقاء. ما الطريقة الوحيدة لنزعها؟",
+  "a": "أن تموت",
+  "src": [
+   "https://minecraft.wiki/w/Curse_of_Binding"
+  ],
+  "fact": "For the elytra the player must die to remove the item."
+ },
+ {
+  "q": "كسرت الإندر تشيست بدون سيلك تتش. ماذا يسقط لك بدل الصندوق؟",
+  "a": "8 بلوكات أوبسيديان",
+  "src": [
+   "https://minecraft.wiki/w/Ender_Chest"
+  ],
+  "fact": "It drops 8 obsidian without Silk Touch."
+ },
+ {
+  "q": "وجه ستيف مستوحى من شخصية لاعب في لعبة تصويب من التسعينات. ما هي؟",
+  "a": "Quake",
+  "src": [
+   "https://minecraft.wiki/w/Steve"
+  ],
+  "fact": "Notch: Steve's face was inspired by the Quake character skin."
+ },
+ {
+  "q": "ماذا يفعل الدولفين إذا أطعمته سمكاً نيئاً؟",
+  "a": "يقودك إلى حطام سفينة أو آثار غارقة",
+  "src": [
+   "https://minecraft.wiki/w/Dolphin"
+  ],
+  "fact": "Fed raw fish, dolphins swim to the nearest shipwreck or ocean ruins."
  }
 ]

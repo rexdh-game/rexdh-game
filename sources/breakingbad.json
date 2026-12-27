@@ -1,13 +1,5 @@
 [
  {
-  "q": "ما الاسم الأشهر الذي يُطلق في الشارع وفي الـDEA على الميث الأزرق الذي يصنعه والتر وجيسي؟",
-  "a": "Blue Sky (بلو سكاي)",
-  "src": [
-   "https://breakingbad.fandom.com/wiki/Blue_Sky"
-  ],
-  "fact": "Fandom: 'Blue Sky' (also Big Blue, Blue Magic) was the street name for Walt and Jesse's 99.1% pure blue crystal meth."
- },
- {
   "q": "ما اللون الذي تعشقه أخت سكايلر فتلبسه وتزيّن به بيتها في أغلب المسلسل؟",
   "a": "البنفسجي",
   "src": [
@@ -24,15 +16,6 @@
    "https://www.avclub.com/dean-norris-ama-breaking-bad-fans-mineral-collection"
   ],
   "fact": "Fandom: during his recovery Hank collects minerals; when boxes arrive Marie says 'They're rocks!' and Hank corrects her: they're minerals."
- },
- {
-  "q": "أين لفظ والتر وايت أنفاسه الأخيرة في الحلقة الأخيرة من المسلسل؟",
-  "a": "داخل معمل الميث في مقر عصابة النازيين الجدد",
-  "src": [
-   "https://breakingbad.fandom.com/wiki/Felina",
-   "https://theweek.com/articles/459455/breaking-bad-series-finale-recap-felina"
-  ],
-  "fact": "Fandom (Felina): wounded, Walt walks into Jack's meth lab at the compound, admires the equipment and collapses as police arrive."
  },
  {
   "q": "في الحلقة الأولى قال والتر لطلابه: \"الكيمياء تقنياً هي دراسة المادة، لكنني أفضّل أن أراها دراسة ...\". ما الكلمة؟",
@@ -182,15 +165,6 @@
   "fact": "In \"Fifty-One\" Jesse gives Walt a TAG Heuer Monaco watch as a birthday present."
  },
  {
-  "q": "ماذا صنع زملاء هانك من بقايا توكو سالامانكا وأهدوه له تذكاراً، ثم رماه هانك في النهر؟",
-  "a": "طقم أسنان توكو (Grill) داخل مكعب شفاف",
-  "src": [
-   "https://breakingbad.fandom.com/wiki/Bit_by_a_Dead_Bee",
-   "https://breakingbad.fandom.com/wiki/Breakage"
-  ],
-  "fact": "Hank's souvenir from Tuco is his dental grill encased in a lucite cube; Hank throws it into the Rio Grande."
- },
- {
   "q": "إذا جمعت عناوين أربع حلقات من الموسم الثاني (الأولى والرابعة والعاشرة والأخيرة)، فأي حدث تكشفه لك؟",
   "a": "سقوط طائرة بوينغ 737 فوق ألباكيركي",
   "src": [
@@ -249,12 +223,531 @@
   "fact": "Walt gives Skyler the lottery ticket containing the coordinates of where Hank and Steve were buried."
  },
  {
-  "q": "من الشخصية الرئيسية التي كان مخططاً أن تموت في نهاية الموسم الأول، لكن أداء الممثل أنقذها؟",
-  "a": "جيسي بينكمان",
+  "q": "غضب والتر لأن سكايلر لم تُدخله البيت، فرمى طعاماً كاملاً استقر على السطح! ما هو؟",
+  "a": "بيتزا",
   "src": [
-   "https://en.wikipedia.org/wiki/Breaking_Bad",
+   "https://breakingbad.fandom.com/wiki/Caballo_Sin_Nombre"
+  ],
+  "fact": "Walt throws an unsliced pizza onto his roof; done in one take"
+ },
+ {
+  "q": "سيارة والتر العائلية معروفة عند الناس كواحدة من أقبح السيارات. ما هي؟",
+  "a": "بونتياك أزتك (Pontiac Aztek)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Cat%27s_in_the_Bag..."
+  ],
+  "fact": "Walt drives a Pontiac Aztek"
+ },
+ {
+  "q": "بعد أن شُلّ هيكتور سالامانكا، ما الشيء الصغير على كرسيه الذي صار صوته الوحيد؟",
+  "a": "جرس",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Hector_Salamanca"
+  ],
+  "fact": "Hector communicates by ringing a bell on his wheelchair"
+ },
+ {
+  "q": "أين أخفى غوس معمله الضخم الذي عمل فيه والتر وجيسي؟",
+  "a": "تحت مغسلة ملابس صناعية",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Gustavo_Fring"
+  ],
+  "fact": "Superlab under Lavanderia Brillante industrial laundry"
+ },
+ {
+  "q": "طلب والتر من جيسي وعاءً بلاستيكياً لإذابة الجثة، فاستخدم شيئاً آخر وانهار السقف! ماذا استخدم؟",
+  "a": "حوض الاستحمام",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Emilio_Koyama"
+  ],
+  "fact": "Acid ate through Jesse's bathtub and floor"
+ },
+ {
+  "q": "في الموسم الأخير، داخل ماذا دفن والتر ملايينه في الصحراء؟",
+  "a": "براميل",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Heisenberg"
+  ],
+  "fact": "Walt buried his money in barrels at Tohajiilee"
+ },
+ {
+  "q": "ادّعى والتر أنه فقد ذاكرته ليبرر غيابه عند توكو. في أي مكان عام وجدوه يمشي بلا ملابس؟",
+  "a": "سوبرماركت",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Bit_by_a_Dead_Bee"
+  ],
+  "fact": "Walt found naked in a grocery store, claims fugue state"
+ },
+ {
+  "q": "في نهاية فيلم El Camino، إلى أي ولاية هرب جيسي ليبدأ حياة جديدة؟",
+  "a": "ألاسكا",
+  "src": [
    "https://breakingbad.fandom.com/wiki/Jesse_Pinkman"
   ],
-  "fact": "Gilligan originally planned for Jesse to die at the end of season one, but Aaron Paul's performance changed his mind."
+  "fact": "Jesse starts a new life in Haines, Alaska"
+ },
+ {
+  "q": "قال ساول لوالتر وهما هاربان إن أفضل ما يتمناه هو أن يدير فرعاً لمحل حلويات شهير في أوماها، وهذا ما حصل! ما المحل؟",
+  "a": "سينابون (Cinnabon)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Granite_State"
+  ],
+  "fact": "Saul's throwaway line about managing a Cinnabon in Omaha came true in Better Call Saul"
+ },
+ {
+  "q": "أي مخلوق صغير طارده والتر بجنون حلقة كاملة لأنه \"يلوّث\" المعمل؟",
+  "a": "ذبابة",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Fly"
+  ],
+  "fact": "Walt obsesses over a fly in the superlab"
+ },
+ {
+  "q": "خرج غوس من غرفة الانفجار بهدوء ونصف وجهه مفقود. ماذا فعل بيده قبل أن يسقط ميتاً؟",
+  "a": "عدّل ربطة عنقه",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Face_Off"
+  ],
+  "fact": "Gus adjusts his tie, then drops dead"
+ },
+ {
+  "q": "كيف مسح والتر وجيسي ومايك حاسوب غوس وهو داخل مبنى الشرطة دون أن يدخلوه؟",
+  "a": "بمغناطيس عملاق",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Live_Free_or_Die"
+  ],
+  "fact": "A junkyard electromagnet in a truck wiped Gus's laptop"
+ },
+ {
+  "q": "لكثرة ظهور صاحب هذه الصورة وهو يأكل، لقّبه الجمهور بـ\"ملك...\" ماذا؟",
+  "a": "الفطور",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Walter_White_Jr."
+  ],
+  "fact": "Fans call Walter Jr. \"the King of Breakfast\""
+ },
+ {
+  "q": "أُرسل الحارس الضخم هيول وزميله كوبي لنقل جبل من الأموال المكدّسة. ماذا فعلا أول ما رأياه؟",
+  "a": "استلقيا فوقه",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Patrick_Kuby"
+  ],
+  "fact": "Kuby and Huell lie down on the pile of cash"
+ },
+ {
+  "q": "حين انفجر والتر غضباً واستقال من مغسلة السيارات، ماذا سبّ في وجه مديره بوغدان؟",
+  "a": "حواجبه",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Bogdan_Wolynetz",
+   "https://breakingbad.fandom.com/wiki/Pilot"
+  ],
+  "fact": "\"...and your eyebrows!\""
+ },
+ {
+  "q": "ما المكوّن الذي كان جيسي يضيفه لطبخته ويعتبره \"توقيعه\"؟",
+  "a": "مسحوق الفلفل الحار (Chili P)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Jesse_Pinkman"
+  ],
+  "fact": "Jesse's signature meth contained chili powder"
+ },
+ {
+  "q": "احتفظ هانك بتذكار من توكو سالامانكا داخل مكعب شفاف، ثم رماه في النهر. ما هو؟",
+  "a": "طقم أسنانه (Grill)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Breakage",
+   "https://breakingbad.fandom.com/wiki/Bit_by_a_Dead_Bee"
+  ],
+  "fact": "Hank throws Tuco's encased grill into the river"
+ },
+ {
+  "q": "أغنية ختام المسلسل قديمة، لكن مبيعاتها انفجرت ليلة الحلقة الأخيرة وكأنها تتحدث عن بضاعة والتر. ما الأغنية؟",
+  "a": "Baby Blue",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Felina"
+  ],
+  "fact": "Badfinger's Baby Blue: >5,000 iTunes sales that night"
+ },
+ {
+  "q": "في آخر لقطة من الموسم الرابع، أي نبتة في حديقة والتر كشفت أنه هو من سمّم الطفل بروك؟",
+  "a": "زنبق الوادي",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Face_Off"
+  ],
+  "fact": "Camera closes in on Lily of the Valley by Walt's pool"
+ },
+ {
+  "q": "بحث جيسي عن سم الريسين في بيته بلا فائدة، لأن والتر كان يخبئه في غرفة نومه. أين بالضبط؟",
+  "a": "خلف مقبس الكهرباء",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Ricin",
+   "https://breakingbad.fandom.com/wiki/Walter_White"
+  ],
+  "fact": "Ricin hidden behind an electrical outlet"
+ },
+ {
+  "q": "ما وظيفة والد جين التي جعلت حزنه عليها يتسبب في كارثة هزّت المدينة؟",
+  "a": "مراقب جوي",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Donald_Margolis"
+  ],
+  "fact": "Donald Margolis is an air traffic controller"
+ },
+ {
+  "q": "شرب غوس من التكيلا المسمومة ليطمئن زعيم الكارتل. كيف نجا بعدها؟",
+  "a": "تقيّأ في الحمام",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Salud"
+  ],
+  "fact": "Gus calmly forces himself to vomit"
+ },
+ {
+  "q": "بأي أداة قتل غوس مساعده فيكتور أمام والتر وجيسي دون أن ينطق بكلمة؟",
+  "a": "مشرط الكراتين",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Box_Cutter"
+  ],
+  "fact": "Gus kills Victor with a box cutter"
+ },
+ {
+  "q": "في الحلقة الأخيرة، بأي شيء شغّل والتر الرشاش المخبأ في صندوق السيارة ليبيد عصابة جاك؟",
+  "a": "ريموت السيارة",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Felina"
+  ],
+  "fact": "Walt presses his car remote to activate the M60"
+ },
+ {
+  "q": "سرق المدمن سبوغ صرّافاً آلياً كاملاً إلى بيته. كيف انتهى به الأمر؟",
+  "a": "سحقت شريكته رأسه به",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Peekaboo",
+   "https://breakingbad.fandom.com/wiki/Spooge"
+  ],
+  "fact": "His partner pushes the ATM onto his head"
+ },
+ {
+  "q": "بأي شيء من بيت جيسي ثُبّت تاجر المخدرات كريزي-8 من رقبته إلى عمود القبو؟",
+  "a": "قفل دراجة",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Krazy-8"
+  ],
+  "fact": "Secured to a pole with Jesse's bike lock"
+ },
+ {
+  "q": "هرب تيد، مدير سكايلر، من رجال ساول، فأوقعه شيء في بيته سقطةً كادت تقتله. ما هو؟",
+  "a": "سجادة",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Crawl_Space"
+  ],
+  "fact": "Ted trips on his carpet"
+ },
+ {
+  "q": "سكيني بيت يبدو متشرداً، لكنه فاجأ الجميع في محل الآلات الموسيقية بعزف كلاسيكي. على أي آلة؟",
+  "a": "البيانو",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Skinny_Pete"
+  ],
+  "fact": "Actor Charles Baker is a classically trained pianist"
+ },
+ {
+  "q": "قتل تود الطفل درو شارب بعد سرقة القطار، ثم احتفظ في شقته بحيوان كان مع الطفل. ما هو؟",
+  "a": "عنكبوت تارانتولا",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Todd_Alquist",
+   "https://breakingbad.fandom.com/wiki/Drew_Sharp"
+  ],
+  "fact": "Todd kept the boy's tarantula"
+ },
+ {
+  "q": "أجبرت سكايلر والتر على إرجاع سيارة ابنه الرياضية إلى المعرض. ماذا فعل بها بدلاً من ذلك؟",
+  "a": "أشعل فيها النار",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Problem_Dog"
+  ],
+  "fact": "Walt joyrides the Challenger, lights its papers in the tank and blows it up"
+ },
+ {
+  "q": "علق والتر وجيسي في الصحراء، ولم يبقَ معهما إلا القليل من ماء الشرب. فيمَ صبّه جيسي كله؟",
+  "a": "على المولّد المشتعل",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/4_Days_Out"
+  ],
+  "fact": "Jesse douses the burning generator with their remaining drinking water"
+ },
+ {
+  "q": "بأي لعبة أطفال عادية استطاع مايك أن يقطع الكهرباء عن مستودع كامل؟",
+  "a": "بالونات هيليوم",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Mike_Ehrmantraut",
+   "https://breakingbad.fandom.com/wiki/Full_Measure"
+  ],
+  "fact": "Mylar helium balloons floated up to a power line"
+ },
+ {
+  "q": "في سهرة عند جيسي، راح بادجر يشرح بحماس قصة ألّفها لحلقة من مسلسل فضاء شهير. ما المسلسل؟",
+  "a": "ستار تريك (Star Trek)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Blood_Money"
+  ],
+  "fact": "Badger details his Star Trek fan script"
+ },
+ {
+  "q": "عربة الطبخ التي اشتراها جيسي من صديقه كومبو كانت مسروقة. من صاحبها الأصلي؟",
+  "a": "والدة كومبو",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Christian_Ortega"
+  ],
+  "fact": "The RV belonged to Combo's mother until he stole it and sold it to Jesse"
+ },
+ {
+  "q": "اختبأ والتر وجيسي داخل عربتهما وهانك على بابها. بأي حجة منعه \"أولد جو\" صاحب ساحة الخردة من الدخول؟",
+  "a": "العربة تُعدّ مسكناً",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Old_Joe",
+   "https://breakingbad.fandom.com/wiki/Sunset"
+  ],
+  "fact": "Parked RV is legally a domicile, needs a warrant"
+ },
+ {
+  "q": "حين اكتشف والتر أن المال الذي سينقذ عائلته اختفى، صرخ تحت أرضية البيت وبكى. كيف انتهت نوبته المرعبة؟",
+  "a": "بضحك هستيري",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Crawl_Space"
+  ],
+  "fact": "His crying turns into maniacal laughter"
+ },
+ {
+  "q": "كارثة الطائرتين في المسلسل تشبه تصادماً حقيقياً فوق كاليفورنيا. ما الغريب في اسم المراقب الجوي في الحادث الحقيقي؟",
+  "a": "اسمه والتر وايت",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Wayfarer_515"
+  ],
+  "fact": "The controller in the real Cerritos collision was named Walter White"
+ },
+ {
+  "q": "وهو يدحرج برميله في الصحراء بحلقة Ozymandias، مرّ والتر بشيء أضاعه في الحلقة الأولى من المسلسل. ما هو؟",
+  "a": "بنطاله",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Ozymandias"
+  ],
+  "fact": "Walt passes the pants that flew off the RV in the Pilot"
+ },
+ {
+  "q": "للوصول إلى الرجل الذي يخفي الناس بهويات جديدة، يجب أن تطلب منه قطعة معيّنة كلمةَ سر. ما هي؟",
+  "a": "فلتر غبار لمكنسة",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Ed_Galbraith"
+  ],
+  "fact": "Client asks for a dust filter for a Hoover Max Extract Pressure Pro Model 60"
+ },
+ {
+  "q": "حين خطف والتر ابنته هولي، قالت الطفلة كلمة لم تكن في النص فأبقاها المخرج وأبكت الجمهور. ما الكلمة؟",
+  "a": "ماما",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Ozymandias"
+  ],
+  "fact": "Baby improvised \"Mama\" looking at her mother on set"
+ },
+ {
+  "q": "تلطّخت ثياب والتر وجيسي بالدم، فأعطاهما مايك قميصين متطابقين عليهما صورة مغنٍ أمريكي. من هو؟",
+  "a": "كيني روجرز (Kenny Rogers)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Box_Cutter"
+  ],
+  "fact": "Matching Kenny Rogers T-shirts"
+ },
+ {
+  "q": "وُلدت شخصية مايك لأن ممثل ساول كان مشغولاً بتصوير مسلسل كوميدي آخر. ما هو؟",
+  "a": "How I Met Your Mother",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Mike_Ehrmantraut"
+  ],
+  "fact": "Odenkirk was committed to How I Met Your Mother"
+ },
+ {
+  "q": "تعابير وجه هيكتور المشلول استوحاها الممثل من قريبة له أصيبت بجلطة. من هي؟",
+  "a": "حماته",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Hector_Salamanca"
+  ],
+  "fact": "Mark Margolis based them on his mother-in-law"
+ },
+ {
+  "q": "كان مخططاً أن يُقتل صاحب هذه الصورة في الموسم الأول. ما الحدث في هوليوود الذي أنقذه؟",
+  "a": "إضراب الكتّاب",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Hank_Schrader"
+  ],
+  "fact": "The writers strike cut the season before Hank could be killed"
+ },
+ {
+  "q": "اعترفت ممثلة هذه الشخصية بأنها كذبت لتحصل على الدور. ماذا ادّعت أنها تجيد؟",
+  "a": "اللغة الألمانية",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Lydia_Rodarte-Quayle"
+  ],
+  "fact": "Laura Fraser says she lied about speaking German"
+ },
+ {
+  "q": "قبل بريكن باد، عمل المبتكر فينس جيليغان مع براين كرانستون في مسلسل غموض شهير. ما هو؟",
+  "a": "The X-Files",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Cancer_Man"
+  ],
+  "fact": "Gilligan first worked with Cranston on The X-Files"
+ },
+ {
+  "q": "ماكس، شريك غوس الذي قُتل عند المسبح، سُمّي على اسم الممثل الذي أدى شخصية أخرى في المسلسل. أي شخصية؟",
+  "a": "كريزي-8",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Maximino_Arciniega"
+  ],
+  "fact": "Named after Krazy-8's actor Maximino Arciniega"
+ },
+ {
+  "q": "مشاهد مطعم الدجاج صُوّرت في مطعم حقيقي في ألباكيركي صار مزاراً للجمهور. ما اسمه؟",
+  "a": "Twisters",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Los_Pollos_Hermanos"
+  ],
+  "fact": "Shot at a Twisters restaurant"
+ },
+ {
+  "q": "شاهد والتر وابنه تسجيل كاريوكي طريفاً للكيميائي القتيل غيل. ما الأغنية التي كان يغنيها؟",
+  "a": "Major Tom",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Gale_Boetticher"
+  ],
+  "fact": "Gale sings Peter Schilling's Major Tom (Coming Home)"
+ },
+ {
+  "q": "نغمة هاتف تود أغنية ثمانينات شهيرة تليق تماماً بتلميذ عند والتر. ما هي؟",
+  "a": "She Blinded Me with Science",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/To%27hajiilee"
+  ],
+  "fact": "Todd's ringtone is Thomas Dolby's song"
+ },
+ {
+  "q": "ماذا كُتب على لوحة سيارة جيسي في بداية المسلسل، على اسم لقبه في الشارع؟",
+  "a": "THE CAPN",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Pilot"
+  ],
+  "fact": "Jesse's licence plate reads THECAPN"
+ },
+ {
+  "q": "عنوان حلقة \"Fifty-One\" مأخوذ من عيد ميلاد والتر الحادي والخمسين. ما ترتيبها الطريف بين حلقات المسلسل؟",
+  "a": "الحلقة 50",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Fifty-One"
+  ],
+  "fact": "Despite the title it is the 50th episode"
+ },
+ {
+  "q": "اسم شركة \"غراي ماتر\" لعبة على لونين مخبأين في اسمَي مؤسسَيها. ما اللونان؟",
+  "a": "الأبيض والأسود",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Elliott_Schwartz"
+  ],
+  "fact": "White + Schwartz (black in German) = Gray"
+ },
+ {
+  "q": "أي برنامج تلفزيوني شهير أعاد تجربة انفجار مكتب توكو، وأثبت أن والتر كان سيموت معهم؟",
+  "a": "ميث باسترز (MythBusters)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Crazy_Handful_of_Nothin%27"
+  ],
+  "fact": "MythBusters special declared it busted"
+ },
+ {
+  "q": "هدوء صاحب هذه الصورة المرعب لم يأتِ صدفة. أي رياضة استعان بها الممثل ليتقنه؟",
+  "a": "اليوغا",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Gustavo_Fring"
+  ],
+  "fact": "Esposito used his yoga classes"
+ },
+ {
+  "q": "على رف كتب هانك ظهر مسلسل ويسترن سابق لممثلة هذه الشخصية. ما اسمه؟",
+  "a": "Deadwood",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Rabid_Dog"
+  ],
+  "fact": "Deadwood DVD set; Anna Gunn starred in it"
+ },
+ {
+  "q": "كوبي، رجل ساول الذي ساعد في تخويف تيد، يؤديه كوميدي أمريكي مشهور جداً. من هو؟",
+  "a": "بيل بير (Bill Burr)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Patrick_Kuby"
+  ],
+  "fact": "Kuby played by comedian Bill Burr"
+ },
+ {
+  "q": "جين ترسم الأوشام لغيرها. ما الأمر الغريب الذي لاحظه جيسي في جسدها هي؟",
+  "a": "لا وشم عليها",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Jane_Margolis"
+  ],
+  "fact": "A tattoo artist with no tattoos; she couldn't commit to one"
+ },
+ {
+  "q": "في أي مسلسل زومبي ظهر كيس من ميث والتر الأزرق كظهور خفي؟",
+  "a": "The Walking Dead",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Blue_Sky"
+  ],
+  "fact": "Blue Sky seen in Merle's stash in \"Bloodletting\""
+ },
+ {
+  "q": "في رحلته الأخيرة هارباً إلى نيوهامبشر، داخل أي مركبة أُخفي والتر؟",
+  "a": "صهريج غاز",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Ed_Galbraith"
+  ],
+  "fact": "Transported in the back of a propane tanker"
+ },
+ {
+  "q": "كان والتر يزيل شيئاً من الساندويتش لأسيره في القبو، وبعد أن قتله صار يفعلها لنفسه. ما هو؟",
+  "a": "أطراف الخبز",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Krazy-8",
+   "https://breakingbad.fandom.com/wiki/Walter_White"
+  ],
+  "fact": "Walt cuts the crusts off after killing Krazy-8"
+ },
+ {
+  "q": "لماذا تأخر ظهور أسماء الممثلين في حلقة Ozymandias حتى قرب منتصفها؟",
+  "a": "حفاظاً على وقع موت هانك",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Ozymandias"
+  ],
+  "fact": "Guild exemptions to delay credits to preserve Hank's final moments"
+ },
+ {
+  "q": "سرق والتر وجيسي وتود الميثيلامين من القطار دون أن يشعر أحد بنقص الوزن. بماذا عوّضوه في الخزان؟",
+  "a": "ماء",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Dead_Freight"
+  ],
+  "fact": "They pump water into the tanker to replace the weight"
+ },
+ {
+  "q": "في آخر يوم تصوير، وشم برايان كرانستون (والتر) شعار المسلسل على جسمه ليبقى معه للأبد. أين وشمه؟",
+  "a": "على إصبعه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bryan_Cranston"
+  ],
+  "fact": "Cranston's tattoo is the show's logo on his right ring finger, done on the last day of filming"
+ },
+ {
+  "q": "ماذا يعني بالعربية اسم مطعم الدجاج الذي يملكه غوس فرينغ؟",
+  "a": "إخوة الدجاج (Los Pollos Hermanos)",
+  "src": [
+   "https://breakingbad.fandom.com/wiki/Los_Pollos_Hermanos"
+  ],
+  "fact": "Los Pollos Hermanos is Spanish for The Chicken Brothers"
  }
 ]

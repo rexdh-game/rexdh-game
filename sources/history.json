@@ -1,0 +1,722 @@
+[
+ {
+  "q": "قائد قرطاجي فاجأ روما بعبور جبال الألب الثلجية ومعه أفيال الحرب. من هو؟",
+  "a": "هانيبعل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hannibal"
+  ],
+  "fact": "Hannibal crossed the Alps with war elephants."
+ },
+ {
+  "q": "عاشت ملكة مصرية في زمن أقرب إلى هبوط الإنسان على القمر من زمن بناء الهرم الأكبر! من هي؟",
+  "a": "كليوباترا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cleopatra"
+  ],
+  "fact": "Cleopatra died in 30 BC; the Great Pyramid was built about 2560 BC and the Moon landing was in 1969."
+ },
+ {
+  "q": "خوذ الفايكنغ في الأفلام فيها شيء لم يلبسوه في الحقيقة. ما هو؟",
+  "a": "القرون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Horned_helmet"
+  ],
+  "fact": "Horned Viking helmets are a modern popular image, not history."
+ },
+ {
+  "q": "عام 1922 اندلع شغب في شوارع نيويورك، لأن رجالاً لبسوا شيئاً بعد انتهاء موسم الصيف! ماذا لبسوا؟",
+  "a": "قبعات القش",
+  "src": [
+   "https://en.wikipedia.org/wiki/Straw_Hat_Riot"
+  ],
+  "fact": "The Straw Hat Riot of 1922 in New York City."
+ },
+ {
+  "q": "كتب المؤرخ هيرودوت أن المصريين القدماء كانوا يحلقون حواجبهم حزناً على موت حيوان في البيت. ما هو؟",
+  "a": "القط",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cultural_depictions_of_cats"
+  ],
+  "fact": "Herodotus: when a household cat died the family shaved their eyebrows."
+ },
+ {
+  "q": "عام 1518 أصاب مدينة ستراسبورغ «وباء» غريب: مئات الناس لا يستطيعون التوقف عن ماذا؟",
+  "a": "الرقص",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  ],
+  "fact": "Between 50 and 400 people danced for weeks."
+ },
+ {
+  "q": "مزارعون في الصين كانوا يحفرون بئراً عام 1974، فاكتشفوا آلاف الجنود تحت الأرض! من أي مادة صُنعوا؟",
+  "a": "الطين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Terracotta_Army"
+  ],
+  "fact": "The Terracotta Army was found by farmers digging a well."
+ },
+ {
+  "q": "بحث راعٍ بدوي قرب البحر الميت عن ماشيته، فوجد في كهف جراراً فخارية تخفي كنزاً تاريخياً. ماذا كان فيها؟",
+  "a": "مخطوطات قديمة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  ],
+  "fact": "The Dead Sea Scrolls were found in jars by Bedouin shepherds."
+ },
+ {
+  "q": "خرج من طنجة للحج وعمره 21 سنة، فأعجبه السفر ولم يستقر إلا بعد عشرات السنين. من هو؟",
+  "a": "ابن بطوطة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ibn_Battuta"
+  ],
+  "fact": "He left Tangier at twenty-one for the hajj."
+ },
+ {
+  "q": "سلسلة ضخمة منعت سفنه من دخول ميناء القسطنطينية، فنقل السفن ليلاً على اليابسة! من هو؟",
+  "a": "محمد الفاتح",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  ],
+  "fact": "Mehmed II had ships dragged overland into the Golden Horn."
+ },
+ {
+  "q": "سلاح من ليلة استعادة الرياض ما زال أثره ظاهراً في باب قصر المصمك. ما هو؟",
+  "a": "رمح",
+  "src": [
+   "https://ar.wikipedia.org/wiki/قصر_المصمك"
+  ],
+  "fact": "The spear tip from the 1902 battle is still in the fort's door."
+ },
+ {
+  "q": "نحتوا البتراء في الأردن، ونحتوا أيضاً مقابر الحِجر الضخمة في العلا. من هم؟",
+  "a": "الأنباط",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hegra_(Mada%27in_Salih)"
+  ],
+  "fact": "Hegra has more than 110 Nabataean tombs."
+ },
+ {
+  "q": "بنى المنصور مدينة بغداد بأسوار على شكل هندسي غير مألوف للمدن. ما الشكل؟",
+  "a": "دائرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Round_city_of_Baghdad"
+  ],
+  "fact": "Al-Mansur's Round City of Baghdad."
+ },
+ {
+  "q": "يُروى أن المغول رموا كتب بغداد في النهر حتى اسودّ ماؤه من الحبر. ما النهر؟",
+  "a": "دجلة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سقوط_بغداد_(1258)"
+  ],
+  "fact": "Books were thrown in the Tigris until it turned black with ink."
+ },
+ {
+  "q": "أي نوع من الحبوب كان الأزتك يستخدمونه نقوداً للشراء، ويصنعون منه مشروباً أيضاً؟",
+  "a": "الكاكاو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cocoa_bean"
+  ],
+  "fact": "Cocoa beans were a common currency in Mesoamerica."
+ },
+ {
+  "q": "نجا رجل ياباني من قنبلة هيروشيما، فعاد إلى مدينته ليجد القنبلة الثانية! ما مدينته؟",
+  "a": "ناغازاكي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+  ],
+  "fact": "Tsutomu Yamaguchi survived both atomic bombs."
+ },
+ {
+  "q": "بركان أوقف الزمن في مدينة رومانية، فوجدوا فيها المخابز ومطاعم الوجبات السريعة كما هي. ما اسمها؟",
+  "a": "بومبي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pompeii"
+  ],
+  "fact": "Bakeries and nearly 100 snack bars were preserved in Pompeii."
+ },
+ {
+  "q": "لبس أطباء الطاعون في أوروبا قناعاً غريباً محشواً بالأعشاب. كان يشبه رأس أي حيوان؟",
+  "a": "طائر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Plague_doctor_costume"
+  ],
+  "fact": "The plague doctor mask had a bird-like beak filled with herbs."
+ },
+ {
+  "q": "رفضت الأمريكية روزا باركس عام 1955 أن تترك شيئاً لرجل أبيض، فغيّرت التاريخ. ما هو؟",
+  "a": "مقعدها في الحافلة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rosa_Parks"
+  ],
+  "fact": "She refused to give up her bus seat in Montgomery."
+ },
+ {
+  "q": "عام 1773 رمى غاضبون في ميناء بوسطن حمولة سفن كاملة في البحر، فاقتربت الثورة الأمريكية. ماذا رموا؟",
+  "a": "الشاي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+  ],
+  "fact": "The Boston Tea Party."
+ },
+ {
+  "q": "جملة ظلمت ماري أنطوانيت، ولا دليل أنها قالتها: «إذا لم يجدوا خبزاً فليأكلوا...» ماذا؟",
+  "a": "الكعك (الجاتوه)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Let_them_eat_cake"
+  ],
+  "fact": "The phrase comes from Rousseau and is not proven to be hers."
+ },
+ {
+  "q": "يُروى أن حرب البسوس بين العرب استمرت أربعين سنة بسبب قتل حيوان. ما هو؟",
+  "a": "ناقة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Basus_War"
+  ],
+  "fact": "A forty-year war triggered by the killing of a camel."
+ },
+ {
+  "q": "امرأة من قصص العرب اشتهرت بحدة بصرها، حذّرت قومها من «شجر يمشي» فلم يصدقوها. من هي؟",
+  "a": "زرقاء اليمامة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/زرقاء_اليمامة"
+  ],
+  "fact": "The enemy hid behind cut trees."
+ },
+ {
+  "q": "سوق قديم قرب الطائف كان العرب يتنافسون فيه بالشعر، ثم أُعيد إحياؤه كمهرجان. ما اسمه؟",
+  "a": "سوق عكاظ",
+  "src": [
+   "https://ar.wikipedia.org/wiki/سوق_عكاظ"
+  ],
+  "fact": "About 40 km north of Taif, famous for poetry contests."
+ },
+ {
+  "q": "فرض القيصر الروسي بطرس الأكبر ضريبة على الرجال الذين يرفضون التخلي عن شيء. ما هو؟",
+  "a": "اللحية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Beard_tax"
+  ],
+  "fact": "Peter the Great's beard tax, with special beard tokens."
+ },
+ {
+  "q": "ملكة تدمر التي تحدّت روما ووصل حكمها إلى مصر. من هي؟",
+  "a": "زنوبيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Zenobia"
+  ],
+  "fact": "Zenobia of Palmyra conquered Egypt and broke with Rome."
+ },
+ {
+  "q": "اشترت أمريكا ألاسكا عام 1867، وسخر الناس من الصفقة وسمّوها حماقة! ممن اشترتها؟",
+  "a": "روسيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alaska_Purchase"
+  ],
+  "fact": "\"Seward's Folly\": the purchase from Russia."
+ },
+ {
+  "q": "خنجر توت عنخ آمون مصنوع من حديد نادر لم يأتِ من منجم. من أين جاء؟",
+  "a": "من نيزك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tutankhamun%27s_meteoric_iron_dagger"
+  ],
+  "fact": "High nickel content shows meteoritic origin."
+ },
+ {
+  "q": "أصدر الحاكم بأمر الله الفاطمي قراراً غريباً في مصر: منع أكلة شعبية خضراء. ما هي؟",
+  "a": "الملوخية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mulukhiyah"
+  ],
+  "fact": "He prohibited his subjects from eating mulukhiyah."
+ },
+ {
+  "q": "خليفة عباسي تروي القصة أنه جهّز جيشاً كبيراً لأن أسيرة استنجدت باسمه. من هو؟",
+  "a": "المعتصم",
+  "src": [
+   "https://ar.wikipedia.org/wiki/وامعتصماه"
+  ],
+  "fact": "The cry \"Wa Mu'tasimah\" and the campaign of Amorium."
+ },
+ {
+  "q": "ملك أفريقي مرّ بالقاهرة في طريقه للحج، ووزّع ذهباً كثيراً حتى نزل سعر الذهب! من هو؟",
+  "a": "منسا موسى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mansa_Musa"
+  ],
+  "fact": "His gifts lowered the value of gold in Egypt."
+ },
+ {
+  "q": "بئر نفط سعودية كادت تُهمل بعد فشل ما قبلها، ثم غيّرت البلد وسُمّيت «بئر الخير». أي بئر هي؟",
+  "a": "بئر الدمام 7",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dammam_No._7"
+  ],
+  "fact": "The \"Prosperity Well\", where commercial oil was first found."
+ },
+ {
+  "q": "مومياء ملك مصري سافرت بالطائرة إلى باريس عام 1976 للعلاج، واستُقبلت بتحية عسكرية! من هو؟",
+  "a": "رمسيس الثاني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ramesses_II"
+  ],
+  "fact": "His mummy was greeted at Le Bourget with full military honours."
+ },
+ {
+  "q": "لم يستخدم الإنكا كتابة على ورق، بل سجّلوا حساباتهم بأداة اسمها «كيبو». ممّ تتكوّن؟",
+  "a": "خيوط معقودة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Quipu"
+  ],
+  "fact": "Quipu are recording devices made of knotted cords."
+ },
+ {
+  "q": "في القرن 17 جُنّ الهولنديون بشراء زهرة حتى تجاوز سعر بصلتها ثمن بيت، ثم انهار السوق. ما الزهرة؟",
+  "a": "التوليب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tulip_mania"
+  ],
+  "fact": "One bulb was worth several times an average house."
+ },
+ {
+  "q": "عام 1919 انفجر خزان في بوسطن، فاجتاحت الشوارع موجة قاتلة من مادة حلوة لزجة. ما هي؟",
+  "a": "دبس السكر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+  ],
+  "fact": "The Great Molasses Flood."
+ },
+ {
+  "q": "إمبراطور روماني أحب حصانه لدرجة أنه أراد تعيينه في منصب «قنصل»، كما روى المؤرخون. من هو؟",
+  "a": "كاليغولا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Incitatus"
+  ],
+  "fact": "Suetonius: Caligula planned to make Incitatus a consul."
+ },
+ {
+  "q": "كلمة Tank (دبابة) كانت اسماً للتمويه في الحرب العالمية الأولى. ماذا كانت توحي أنهم يصنعون؟",
+  "a": "خزانات ماء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tank"
+  ],
+  "fact": "\"Water carrier\" was changed to \"tank\" to hide the project."
+ },
+ {
+  "q": "كتيبة أمريكية محاصرة عام 1918 وصلت رسالتها رغم إصابة حاملها «شير آمي» (Cher Ami). ما نوع هذا البطل؟",
+  "a": "حمامة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cher_Ami"
+  ],
+  "fact": "A homing pigeon linked with the Lost Battalion."
+ },
+ {
+  "q": "جندي في الجيش البولندي اسمه «فويتك» حمل صناديق الذخيرة وترقّى إلى عريف، ولم يكن بشراً! ما هو؟",
+  "a": "دب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+  ],
+  "fact": "Wojtek the bear at Monte Cassino."
+ },
+ {
+  "q": "رواية صدرت قبل غرق تيتانيك بـ14 سنة عن سفينة عملاقة تصطدم بجبل جليد! ما اسم السفينة في الرواية؟",
+  "a": "تيتان",
+  "src": [
+   "https://en.wikipedia.org/wiki/The_Wreck_of_the_Titan:_Or,_Futility"
+  ],
+  "fact": "The 1898 novella features the ship Titan."
+ },
+ {
+  "q": "أقصر حرب في التاريخ استمرت نحو 38 دقيقة عام 1896. كانت بين بريطانيا وأي سلطنة؟",
+  "a": "زنجبار",
+  "src": [
+   "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+  ],
+  "fact": "The war lasted between 38 and 45 minutes."
+ },
+ {
+  "q": "أرسل هارون الرشيد إلى الإمبراطور شارلمان هدية ضخمة حيّة اسمها «أبو العباس». ما هي؟",
+  "a": "فيل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Abul-Abbas"
+  ],
+  "fact": "Abul-Abbas was an elephant given to Charlemagne."
+ },
+ {
+  "q": "فنان من بغداد علّم أهل الأندلس الموضة والعناية بالنفس وترتيب الوجبة: شوربة ثم طبق رئيسي ثم حلى. من هو؟",
+  "a": "زرياب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ziryab"
+  ],
+  "fact": "He introduced three-course meals to Cordoba."
+ },
+ {
+  "q": "أخفت موت زوجها السلطان أثناء الحرب حتى لا ينهار الجيش، ثم صارت سلطانة على مصر. من هي؟",
+  "a": "شجر الدر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shajar_al-Durr"
+  ],
+  "fact": "She concealed al-Salih Ayyub's death during the Seventh Crusade."
+ },
+ {
+  "q": "ملك إنجليزي مرض وهو يحارب صلاح الدين، فأرسل له صلاح الدين طبيبه وفاكهة! من هو؟",
+  "a": "ريتشارد قلب الأسد",
+  "src": [
+   "https://ar.wikipedia.org/wiki/ريتشارد_قلب_الأسد"
+  ],
+  "fact": "Saladin sent his own doctor and a load of fruit."
+ },
+ {
+  "q": "نام أهل إيطاليا وإسبانيا ليلة 4 أكتوبر 1582 واستيقظوا يوم 15 أكتوبر. ما السبب؟",
+  "a": "تغيير التقويم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar"
+  ],
+  "fact": "Ten days were skipped when the Gregorian calendar was adopted."
+ },
+ {
+  "q": "شاب روماني خطفه القراصنة، وبعد دفع فديته رجع لهم بأسطول وانتقم. ثم صار أشهر حكام روما! من هو؟",
+  "a": "يوليوس قيصر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Julius_Caesar"
+  ],
+  "fact": "Caesar was ransomed, then came back with a fleet to capture the pirates."
+ },
+ {
+  "q": "أسّس الإسكندر الأكبر مدناً كثيرة باسمه، وسمّى واحدة في شبه القارة الهندية «بوسيفالا» تخليداً لرفيق مات. من كان هذا الرفيق؟",
+  "a": "حصانه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bucephalus"
+  ],
+  "fact": "Alexander named the city Bucephala after his horse Bucephalus (dog option removed: Plutarch also mentions a city named after his dog Peritas)."
+ },
+ {
+  "q": "رحلات ماركو بولو إلى الصين لم يكتبها بيده، بل حكاها لكاتب كان معه في مكان غير متوقع. أين؟",
+  "a": "السجن",
+  "src": [
+   "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+  ],
+  "fact": "Dictated to Rustichello da Pisa while in prison in Genoa."
+ },
+ {
+  "q": "علق كولومبوس في جامايكا بلا طعام، فخوّف السكان بحدث في السماء كان يعرف موعده. ما هو؟",
+  "a": "خسوف القمر",
+  "src": [
+   "https://en.wikipedia.org/wiki/March_1504_lunar_eclipse"
+  ],
+  "fact": "He used the predicted lunar eclipse of March 1504."
+ },
+ {
+  "q": "بقي الجندي الياباني هيرو أونودا يقاتل في غابات الفلبين حتى عام 1974! لماذا؟",
+  "a": "لم يصدّق أن الحرب انتهت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hiroo_Onoda"
+  ],
+  "fact": "He did not believe leaflets saying the war was over."
+ },
+ {
+  "q": "مدينة يابانية نجت من القنبلة الذرية لأن وزير الحرب الأمريكي أصرّ على شطبها لقيمتها التاريخية. ما هي؟",
+  "a": "كيوتو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Henry_L._Stimson"
+  ],
+  "fact": "Stimson had Kyoto removed from the target list."
+ },
+ {
+  "q": "أخفت بريطانيا سر الرادار بإشاعة أن طياريها يرون في الليل بفضل أكلة. ما هي؟",
+  "a": "الجزر",
+  "src": [
+   "https://en.wikipedia.org/wiki/John_Cunningham_(RAF_officer)"
+  ],
+  "fact": "The carrot story covered the secret of airborne radar."
+ },
+ {
+  "q": "عمّال سور الصين العظيم خلطوا الجير بشيء من المطبخ ليصير الملاط أقوى. ما هو؟",
+  "a": "الأرز اللزج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  ],
+  "fact": "Sticky rice mortar held the bricks together."
+ },
+ {
+  "q": "بنى الفينيقيون ثروتهم على صبغ أرجواني فاخر ارتبط بالملوك. من أي كائن استخرجوه؟",
+  "a": "قواقع البحر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tyrian_purple"
+  ],
+  "fact": "Tyrian purple comes from sea snails."
+ },
+ {
+  "q": "دخل مسجد الكوفة ملثماً وقال: «إني لأرى رؤوساً قد أينعت وحان قطافها». من هو؟",
+  "a": "الحجاج بن يوسف",
+  "src": [
+   "https://ar.wikipedia.org/wiki/الحجاج_بن_يوسف_الثقفي"
+  ],
+  "fact": "The opening sermon of al-Hajjaj in Kufa."
+ },
+ {
+  "q": "قهوة «الموكا» أخذت اسمها من ميناء عربي قديم. في أي بلد؟",
+  "a": "اليمن",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mocha,_Yemen"
+  ],
+  "fact": "The Yemeni port of Mokha gave its name to mocha coffee."
+ },
+ {
+  "q": "طريق حج قديم من الكوفة إلى مكة، حمل اسم زوجة خليفة لأنها أنفقت على آباره. زوجة من؟",
+  "a": "هارون الرشيد",
+  "src": [
+   "https://ar.wikipedia.org/wiki/درب_زبيدة"
+  ],
+  "fact": "Darb Zubaydah, named after Zubaydah, wife of Harun al-Rashid."
+ },
+ {
+  "q": "لقب القائد البحري العثماني خير الدين «بربروسا» كلمة إيطالية. ماذا تعني؟",
+  "a": "ذو اللحية الحمراء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hayreddin_Barbarossa"
+  ],
+  "fact": "Barbarossa means Redbeard."
+ },
+ {
+  "q": "حرب عام 1325 بين مدينتين إيطاليتين، تقول القصة إنها بسبب سرقة شيء من بئر! ما هو؟",
+  "a": "دلو خشبي",
+  "src": [
+   "https://en.wikipedia.org/wiki/War_of_the_Bucket"
+  ],
+  "fact": "The War of the Bucket between Bologna and Modena."
+ },
+ {
+  "q": "لقب «صقر قريش» لعبد الرحمن الداخل أطلقه عليه أحد ألدّ أعدائه! من هو؟",
+  "a": "أبو جعفر المنصور",
+  "src": [
+   "https://en.wikipedia.org/wiki/Abd_al-Rahman_I"
+  ],
+  "fact": "The title was bestowed by the Abbasid caliph al-Mansur."
+ },
+ {
+  "q": "معركة طلاس عام 751م بين العباسيين والصين، تقول الرواية إن أسراها نقلوا للمسلمين سر صناعة. ما هي؟",
+  "a": "الورق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Battle_of_Talas"
+  ],
+  "fact": "Al-Tha'alibi: Chinese prisoners from Talas brought papermaking."
+ },
+ {
+  "q": "دليل بدوي عرف الصحراء كأنها كفّه، وساعد الجيولوجيين في الوصول إلى نفط السعودية. من هو؟",
+  "a": "خميس بن رمثان",
+  "src": [
+   "https://ar.wikipedia.org/wiki/خميس_بن_رمثان"
+  ],
+  "fact": "He guided the oil company's exploration mission with Max Steineke."
+ },
+ {
+  "q": "قرية الفاو الأثرية جنوب السعودية كانت عاصمة مملكة ينتمي إليها الشاعر امرؤ القيس. ما المملكة؟",
+  "a": "كندة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Qaryat_al-Faw"
+  ],
+  "fact": "Once the capital of the Kingdom of Kinda."
+ },
+ {
+  "q": "ملك بابل نبونيد ترك عاصمته سنوات طويلة وسكن واحة في شمال السعودية اليوم. ما هي؟",
+  "a": "تيماء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nabonidus"
+  ],
+  "fact": "Nabonidus stayed for a long period in Tayma."
+ },
+ {
+  "q": "أول نقود ورقية سعودية صدرت عام 1953 لخدمة فئة معينة من الناس. من هم؟",
+  "a": "الحجاج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Saudi_riyal"
+  ],
+  "fact": "SAMA issued Hajj Pilgrim Receipts from 1953."
+ },
+ {
+  "q": "أمير سعودي زار بريطانيا عام 1919 نيابة عن والده وعمره 13 سنة، وصار ملكاً لاحقاً. من هو؟",
+  "a": "الملك فيصل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia"
+  ],
+  "fact": "At thirteen Faisal visited the United Kingdom."
+ },
+ {
+  "q": "بلدة أمريكية في ولاية آيوا سمّاها مؤسسوها على قائد عربي أعجبتهم مقاومته للفرنسيين. من هو؟",
+  "a": "عبد القادر الجزائري",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emir_Abdelkader"
+  ],
+  "fact": "Elkader, Iowa was named after him."
+ },
+ {
+  "q": "ممر جبلي في إسبانيا اسمه «زفرة العربي الأخيرة»، لأن حاكماً التفت منه باكياً إلى مدينته. من هو؟",
+  "a": "أبو عبد الله الصغير",
+  "src": [
+   "https://ar.wikipedia.org/wiki/أبو_عبد_الله_محمد_الثاني_عشر"
+  ],
+  "fact": "The last ruler of Granada and \"the Moor's last sigh\"."
+ },
+ {
+  "q": "حاكم إشبيلية الذي استنجد بالمرابطين وقال: «رعي الجمال خير من رعي الخنازير». من هو؟",
+  "a": "المعتمد بن عباد",
+  "src": [
+   "https://ar.wikipedia.org/wiki/المعتمد_بن_عباد"
+  ],
+  "fact": "His famous reply when warned about Yusuf ibn Tashfin."
+ },
+ {
+  "q": "وُلد باسم «تيموجين»، وتقول الأسطورة إن من دفنوه قُتلوا حتى يبقى قبره سراً. بأي اسم نعرفه؟",
+  "a": "جنكيز خان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tomb_of_Genghis_Khan"
+  ],
+  "fact": "His tomb is unknown; legend says the builders were killed."
+ },
+ {
+  "q": "عام 1943 خدع البريطانيون هتلر بوثائق مزيفة رموها في البحر قرب إسبانيا مع شيء غير متوقع. ما هو؟",
+  "a": "جثة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Operation_Mincemeat"
+  ],
+  "fact": "Operation Mincemeat used a corpse dressed as an officer."
+ },
+ {
+  "q": "خاف الألمان في الحرب العالمية الثانية من «ساحرات الليل» السوفييتيات. ماذا كنّ؟",
+  "a": "قائدات طائرات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Night_Witches"
+  ],
+  "fact": "An all-women Soviet night bomber regiment."
+ },
+ {
+  "q": "شفرة أمريكية لم يكسرها اليابانيون أبداً، لأنها كانت مبنية على لغة قبيلة من السكان الأصليين. ما القبيلة؟",
+  "a": "نافاهو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Code_talker"
+  ],
+  "fact": "The Navajo code talkers' code was never broken."
+ },
+ {
+  "q": "بقايا منارة الإسكندرية، إحدى عجائب الدنيا، استُخدمت حجارتها في بناء قلعة ما زالت قائمة. ما اسمها؟",
+  "a": "قلعة قايتباي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+  ],
+  "fact": "The last stones went into the Citadel of Qaitbay."
+ },
+ {
+  "q": "سُمح لعليسة مؤسسة قرطاج بأرض «بقدر جلد ثور» فقط، فأخذت تلاً كاملاً! ماذا فعلت بالجلد؟",
+  "a": "قطّعته شرائط رفيعة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dido"
+  ],
+  "fact": "She cut the oxhide into fine strips to encircle a hill."
+ },
+ {
+  "q": "أقدم شكوى زبون معروفة لوح طيني من العراق عمره نحو 3750 سنة. اشتكى صاحبه من رداءة أي بضاعة؟",
+  "a": "النحاس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
+  ],
+  "fact": "Nanni complained to Ea-nasir about poor-quality copper."
+ },
+ {
+  "q": "ملكة حكمت مصر القديمة كفرعون كامل، فظهرت في تماثيلها بلحية مستعارة. من هي؟",
+  "a": "حتشبسوت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hatshepsut"
+  ],
+  "fact": "She was shown with male royal regalia and a false beard."
+ },
+ {
+  "q": "دولة أفريقية هزمت الجيش الإيطالي في معركة عدوة عام 1896 وحافظت على استقلالها. ما هي؟",
+  "a": "إثيوبيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+  ],
+  "fact": "Ethiopia defeated Italy at Adwa."
+ },
+ {
+  "q": "أميرال صيني مسلم قاد أساطيل عملاقة إلى أفريقيا، وعادت سفنه بزرافة أدهشت الإمبراطور! من هو؟",
+  "a": "تشنغ خه (Zheng He)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Zheng_He"
+  ],
+  "fact": "The giraffe from Malindi was taken for a mythical qilin."
+ },
+ {
+  "q": "جماعة هاجمت مكة عام 930م وسرقت الحجر الأسود، فغاب عن الكعبة نحو 22 سنة. من هم؟",
+  "a": "القرامطة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Qarmatians"
+  ],
+  "fact": "The Qarmatians took the Black Stone."
+ },
+ {
+  "q": "عالم أفتى بأن أمراء المماليك ما زالوا عبيداً، فباعهم في مزاد علني! من هو؟",
+  "a": "العز بن عبد السلام",
+  "src": [
+   "https://ar.wikipedia.org/wiki/العز_بن_عبد_السلام"
+  ],
+  "fact": "He auctioned the Mamluk emirs in Egypt."
+ },
+ {
+  "q": "رحالة أرسله الخليفة من بغداد، فوصف الفايكنغ على نهر الفولغا قبل ألف سنة. من هو؟",
+  "a": "ابن فضلان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan"
+  ],
+  "fact": "His account of the Volga Rus is most notable."
+ },
+ {
+  "q": "جغرافي عربي رسم للملك روجر في صقلية خريطة للعالم، الجنوب فيها إلى الأعلى! من هو؟",
+  "a": "الإدريسي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi"
+  ],
+  "fact": "He made the Tabula Rogeriana for Roger II."
+ },
+ {
+  "q": "خلال حصار دمشق أنزلوا ابن خلدون بالحبال من فوق السور ليقابل قائداً مرعباً. من هو؟",
+  "a": "تيمورلنك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ibn_Khaldun"
+  ],
+  "fact": "He was lowered over the city wall by ropes to negotiate with Timur."
+ },
+ {
+  "q": "إذا كان القرار ظالماً وغريباً قال الناس: «حكم قراقوش». عند أي سلطان كان قراقوش يعمل؟",
+  "a": "صلاح الدين الأيوبي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/بهاء_الدين_قراقوش"
+  ],
+  "fact": "Baha al-Din Qaraqush served Saladin."
+ },
+ {
+  "q": "محتال شهير أقنع تاجر خردة عام 1925 بشراء معلم في باريس كأنه حديد للبيع. ما المعلم؟",
+  "a": "برج إيفل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Victor_Lustig"
+  ],
+  "fact": "Victor Lustig \"sold\" the Eiffel Tower for scrap."
+ },
+ {
+  "q": "ملك فرنسي قاد حملة صليبية على مصر، فأُسر عند المنصورة ودُفعت فيه فدية ضخمة. من هو؟",
+  "a": "لويس التاسع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Louis_IX_of_France"
+  ],
+  "fact": "He was captured and ransomed during the Seventh Crusade."
+ },
+ {
+  "q": "سفينة «فاسا» فخر البحرية السويدية غرقت في أول رحلة لها عام 1628. كم أبحرت قبل أن تغرق؟",
+  "a": "دقائق قليلة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vasa_(ship)"
+  ],
+  "fact": "She sank minutes into her maiden voyage."
+ }
+]

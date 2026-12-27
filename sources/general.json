@@ -1,0 +1,727 @@
+[
+ {
+  "q": "يسمونه «الصندوق الأسود» في الطائرة، لكنه لا يُصنع بهذا اللون أبداً! ما لونه الحقيقي؟",
+  "a": "برتقالي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Flight_recorder"
+  ],
+  "fact": "Required to be painted bright orange to aid recovery"
+ },
+ {
+  "q": "بيتزا هاواي بالأناناس لم تولد في هاواي ولا في إيطاليا! في أي دولة اخترعها صاحب مطعم من أصل يوناني؟",
+  "a": "كندا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hawaiian_pizza"
+  ],
+  "fact": "Sam Panopoulos, a Greek-born Canadian, created it in Ontario in 1962"
+ },
+ {
+  "q": "الكرواسون رمز الفطور الفرنسي، لكن جدّه معجنات هلالية من دولة ثانية. ما هي؟",
+  "a": "النمسا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Croissant"
+  ],
+  "fact": "Inspired by the Austrian kipferl, dated to at least the 13th century"
+ },
+ {
+  "q": "بسكويت الحظ الذي تكسره وتجد فيه ورقة، يقدمونه في المطاعم الصينية، لكن من صنعه أولاً على الأرجح مهاجرون من أي بلد؟",
+  "a": "اليابان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fortune_cookie"
+  ],
+  "fact": "Most likely originated from cookies made by Japanese immigrants to the US"
+ },
+ {
+  "q": "تقول الأسطورة إن راعياً إثيوبياً اكتشف القهوة لما رأى حيواناته أكلت ثمرها وصارت تقفز من النشاط. ما هي؟",
+  "a": "الماعز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kaldi"
+  ],
+  "fact": "Legendary goatherd noticed his goats became energetic after eating the berries"
+ },
+ {
+  "q": "«كوبي لواك» من أغلى أنواع القهوة، والسبب أن حيوان الزباد يأكل حبوبها أولاً. من أين يجمعونها بعد ذلك؟",
+  "a": "من برازه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kopi_luwak"
+  ],
+  "fact": "Coffee made from cherries eaten and defecated by the Asian palm civet"
+ },
+ {
+  "q": "لماذا لا يأكل الطيار ومساعده الوجبة نفسها في الرحلة؟",
+  "a": "خوفاً من التسمم معاً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Airline_meal"
+  ],
+  "fact": "After food-poisoning incidents pilots and co-pilots do not eat the same food"
+ },
+ {
+  "q": "نجوم ميشلان حلم كل مطعم فاخر، لكن الشركة التي تمنحها تبيع شيئاً لا يؤكل. ما هو؟",
+  "a": "إطارات السيارات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Michelin_Guide"
+  ],
+  "fact": "Published by the French tyre company to encourage motorists to drive more"
+ },
+ {
+  "q": "الجيب الصغير داخل جيب بنطلون الجينز يحيّر الناس. ماذا كان يوضع فيه أصلاً؟",
+  "a": "ساعة الجيب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jeans"
+  ],
+  "fact": "The small riveted watch pocket was added by Levi Strauss in the late 1870s"
+ },
+ {
+  "q": "قبل نحو مئة سنة نصحت متاجر أمريكية بلون «قوي» لملابس الأولاد، واليوم نعدّه لون البنات! ما هو؟",
+  "a": "الوردي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pink"
+  ],
+  "fact": "The generally accepted rule is pink for the boys, and blue for the girls (1918)"
+ },
+ {
+  "q": "في الخرافة الغربية، كم سنة من النحس تنتظر من يكسر مرآة؟",
+  "a": "سبع سنوات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mirror"
+  ],
+  "fact": "Breaking a mirror is said to bring seven years of bad luck"
+ },
+ {
+  "q": "في بلدة إسبانية صغيرة تمتلئ الشوارع كل سنة بسائل أحمر، لأن الناس يتراشقون بشيء من المطبخ. ما هو؟",
+  "a": "الطماطم",
+  "src": [
+   "https://en.wikipedia.org/wiki/La_Tomatina"
+  ],
+  "fact": "Festival in Buñol where participants throw tomatoes at each other"
+ },
+ {
+  "q": "كيف يحتفل الناس برأس السنة التايلاندية «سونغكران» في الشوارع، حتى لا يسلم أحد من المارة؟",
+  "a": "يرشون بعضهم بالماء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Songkran_(Thailand)"
+  ],
+  "fact": "Celebrations are known for public water fights"
+ },
+ {
+  "q": "توأمان متطابقان في الشكل والحمض النووي. ما الشيء في أيديهما الذي يفرّق بينهما؟",
+  "a": "بصمات الأصابع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fingerprint"
+  ],
+  "fact": "Even identical twins do not have identical fingerprints"
+ },
+ {
+  "q": "لو قست طولك عدة مرات في اليوم نفسه، ففي أي وقت تكون أطول قليلاً؟",
+  "a": "بعد الاستيقاظ صباحاً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Human_height"
+  ],
+  "fact": "Mean decrease of 1.54 cm between getting out of bed and late afternoon"
+ },
+ {
+  "q": "شيء تفعله بلا إرادة إذا رأيت غيرك يفعله، وقد يأتيك الآن لمجرد أننا سنذكر اسمه! ما هو؟",
+  "a": "التثاؤب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Yawn"
+  ],
+  "fact": "Yawning has a contagious quality; story-induced yawning also studied"
+ },
+ {
+  "q": "الثور لا يميّز اللون الأحمر أصلاً! فما الذي يستفزه في قماشة المصارع؟",
+  "a": "حركتها",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bull",
+   "https://en.wikipedia.org/wiki/Bullfighting"
+  ],
+  "fact": "The red color is irrelevant to the bull since bulls are dichromatic; the movement matters"
+ },
+ {
+  "q": "حلوى أطفال مشهورة يمنع القانون الأمريكي دخولها، لأن في داخلها لعبة! ما هي؟",
+  "a": "كيندر سربرايز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kinder_Surprise"
+  ],
+  "fact": "Illegal to import into the US because of the embedded toy"
+ },
+ {
+  "q": "جرّب الزبائن قبل أكثر من قرن أكياساً حريرية صغيرة وصلتهم من تاجر في نيويورك، فصارت طريقة لتحضير مشروب ساخن. ما الاختراع؟",
+  "a": "أكياس الشاي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tea_bag"
+  ],
+  "fact": "Thomas Sullivan of New York shipped silk tea bags around 1908"
+ },
+ {
+  "q": "عام 2018 استُبعدت 12 متسابقة من مسابقة جمال في السعودية، لأن أصحابها حقنوا وجوهها بالبوتوكس! ما نوع المتسابقات؟",
+  "a": "الإبل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Camel"
+  ],
+  "fact": "In 2018, 12 camels were disqualified from the beauty contest over botox"
+ },
+ {
+  "q": "برج المملكة في الرياض له لقب طريف بالإنجليزية بسبب الفتحة في أعلاه. بأي أداة يشبّهونه؟",
+  "a": "فتاحة قوارير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kingdom_Centre"
+  ],
+  "fact": "Nicknamed the bottle opener due to the shape of the opening at the top"
+ },
+ {
+  "q": "قبل القرص الطائر البلاستيكي «فريسبي»، ماذا كان طلاب الجامعات الأمريكية يرمون لبعضهم؟",
+  "a": "صحون الفطائر المعدنية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Frisbie_Pie_Company"
+  ],
+  "fact": "Students threw the company's pie tins, known as Frisbies"
+ },
+ {
+  "q": "صلصال الأطفال الملون «بلاي دو» لم يُصنع للعب في البداية. فيمَ كانوا يستخدمونه؟",
+  "a": "تنظيف الجدران",
+  "src": [
+   "https://en.wikipedia.org/wiki/Play-Doh"
+  ],
+  "fact": "First manufactured as a wallpaper cleaner in the 1930s"
+ },
+ {
+  "q": "مخترع بريطاني رأى عيني حيوان تلمعان في ظلام الطريق، فصنع العواكس المثبتة في الشوارع. ما الحيوان؟",
+  "a": "القط",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cat%27s_eye_(road)"
+  ],
+  "fact": "Percy Shaw was inspired by the eyeshine of a cat"
+ },
+ {
+  "q": "لماذا بدأ مزارعون يابانيون يزرعون بطيخاً على شكل مكعب؟",
+  "a": "ليناسب الثلاجة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Square_watermelon"
+  ],
+  "fact": "Intended to fit more compactly in fridges"
+ },
+ {
+  "q": "فنادق ومصاعد كثيرة في الصين تحذف رقماً لأن نطقه يشبه كلمة «الموت». ما هو؟",
+  "a": "4",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tetraphobia"
+  ],
+  "fact": "The Chinese word for four sounds similar to the word for death"
+ },
+ {
+  "q": "أداة على سفرتك اليوم، سخر منها الإنجليز قبل 400 سنة وعدّوها دلعاً إيطالياً لا يليق بالرجال. ما هي؟",
+  "a": "الشوكة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fork"
+  ],
+  "fact": "For many years viewed as an unmanly Italian affectation"
+ },
+ {
+  "q": "كان الكاكاو غالياً بعد الحرب، فخلطه حلواني إيطالي بمكسرات ليوفّر، ومن فكرته جاءت نوتيلا. ما المكسرات؟",
+  "a": "البندق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ferrero_SpA",
+   "https://en.wikipedia.org/wiki/Nutella"
+  ],
+  "fact": "Pietro Ferrero used hazelnuts to cut down on the more expensive cocoa"
+ },
+ {
+  "q": "طبيب أسنان شارك عام 1897 في اختراع آلة لحلوى كلها سكر! ما الحلوى؟",
+  "a": "غزل البنات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cotton_candy"
+  ],
+  "fact": "Machine-spun cotton candy was invented in 1897 by dentist William Morrison"
+ },
+ {
+  "q": "الاستوديو الذي صنع لعبة سبايدرمان على بلايستيشن اسمه Insomniac. ممّ يعاني من يحمل هذا الوصف؟",
+  "a": "الأرق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Insomniac_Games",
+   "https://en.wikipedia.org/wiki/Insomnia"
+  ],
+  "fact": "An insomniac is a person with insomnia"
+ },
+ {
+  "q": "في معرض أمريكي عام 1904 نفدت صحون بائع الآيس كريم، فلفّ له جاره السوري حلوى على شكل قمع. ماذا لفّ؟",
+  "a": "الوافل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ice_cream_cone"
+  ],
+  "fact": "Hamwi curled a waffle cookie into a receptacle for the ice cream"
+ },
+ {
+  "q": "قبل اكتشاف الممحاة المطاطية، بماذا كان الناس يمسحون أخطاء قلم الرصاص؟",
+  "a": "الخبز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Eraser"
+  ],
+  "fact": "Breadcrumbs were used before rubber erasers"
+ },
+ {
+  "q": "أول إشارة مرور في العالم كانت في لندن عام 1868. ماذا حدث لها بعد أسابيع قليلة؟",
+  "a": "انفجرت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Traffic_light"
+  ],
+  "fact": "The system exploded on 2 January 1869 and was taken down"
+ },
+ {
+  "q": "لوحة «قف» الحمراء لم تكن حمراء دائماً في أمريكا. ما لون خلفيتها حتى الخمسينات؟",
+  "a": "الأصفر",
+  "src": [
+   "https://en.wikipedia.org/wiki/Stop_sign"
+  ],
+  "fact": "US stop signs were yellow until 1954"
+ },
+ {
+  "q": "في يونيو 1974 مُسح أول باركود على منتج في متجر أمريكي. ما المنتج؟",
+  "a": "علكة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Barcode"
+  ],
+  "fact": "A 10-pack of Wrigley's Juicy Fruit gum was scanned on 26 June 1974"
+ },
+ {
+  "q": "لبست عروس مشهورة فستاناً أبيض عام 1840، فانتشر التقليد في العالم حتى اليوم. من العروس؟",
+  "a": "الملكة فيكتوريا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wedding_dress"
+  ],
+  "fact": "White became popular after Queen Victoria's 1840 wedding"
+ },
+ {
+  "q": "مناديل «كلينكس» الورقية لم تُسوّق أول مرة للزكام. لأي استخدام أُعلن عنها عام 1924؟",
+  "a": "إزالة كريم الوجه",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kleenex"
+  ],
+  "fact": "Marketed as a cold cream remover"
+ },
+ {
+  "q": "بخاخ إزالة الصدأ WD-40 يخفي قصة إصرار في اسمه. ماذا يعني الرقم 40؟",
+  "a": "نجاح المحاولة الأربعين",
+  "src": [
+   "https://en.wikipedia.org/wiki/WD-40"
+  ],
+  "fact": "The product was the result of the fortieth attempt at the formula"
+ },
+ {
+  "q": "يمنع القانون في سويسرا أن تربي خنزير غينيا واحداً فقط في بيتك. ما السبب؟",
+  "a": "حتى لا يعيش وحيداً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Guinea_pig"
+  ],
+  "fact": "Keeping a guinea pig without a companion is illegal in Switzerland"
+ },
+ {
+  "q": "الجزر الذي كان يُزرع قبل ألف سنة في غرب آسيا وأوروبا لم يكن برتقالياً. ما لونه الغالب؟",
+  "a": "بنفسجي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Carrot"
+  ],
+  "fact": "In the 10th century, roots from West Asia, India and Europe were purple"
+ },
+ {
+  "q": "انقطع شراب كوكاكولا عن ألمانيا أيام الحرب العالمية الثانية، فاخترع فرعها هناك مشروباً من المتوفر. ما هو؟",
+  "a": "فانتا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fanta"
+  ],
+  "fact": "Originated after a US trade embargo disrupted Coca-Cola ingredients in Germany"
+ },
+ {
+  "q": "سخر الناس من جوناس هانواي لأنه أول رجل يمشي في لندن وبيده هذا الشيء، مع أن جو المدينة يحتاجه! ما هو؟",
+  "a": "المظلة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Umbrella"
+  ],
+  "fact": "Hanway was the first man to dare public ridicule by carrying one in London"
+ },
+ {
+  "q": "في بريطانيا القرن 19 كان لازم يمشي شخص أمام كل مركبة آلية ليحذّر الناس. ماذا كان يحمل في النهار؟",
+  "a": "راية حمراء",
+  "src": [
+   "https://en.wikipedia.org/wiki/Red_flag_traffic_laws"
+  ],
+  "fact": "The 1865 Act required a person on foot carrying a red flag"
+ },
+ {
+  "q": "يسمونها «ملك الفواكه»، لكن فنادق ومواصلات في سنغافورة تمنعها بسبب رائحتها. ما هي؟",
+  "a": "الدوريان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Durian"
+  ],
+  "fact": "Strong odour led some hotels and public transport in Singapore and Bangkok to ban it"
+ },
+ {
+  "q": "كل 2 فبراير يخرج جرذ الأرض من جحره في أمريكا ليتوقع الطقس. إذا رأى ماذا، قالوا إن الشتاء سيطول؟",
+  "a": "ظله",
+  "src": [
+   "https://en.wikipedia.org/wiki/Groundhog_Day"
+  ],
+  "fact": "If it sees its shadow, winter will go on for six more weeks"
+ },
+ {
+  "q": "عند منتصف ليلة رأس السنة يأكل الإسبان 12 حبة مع 12 دقة ساعة لجلب الحظ. حبات ماذا؟",
+  "a": "العنب",
+  "src": [
+   "https://en.wikipedia.org/wiki/Twelve_Grapes"
+  ],
+  "fact": "Eating a grape with each of the twelve clock bell strikes"
+ },
+ {
+  "q": "أراد مخترع صراف آلي رقماً سرياً من 6 خانات، ثم جعله 4 بعد أن جرّب الفكرة في بيته. ما الذي أقنعه؟",
+  "a": "زوجته لا تتذكر أكثر",
+  "src": [
+   "https://en.wikipedia.org/wiki/John_Shepherd-Barron"
+  ],
+  "fact": "The longest string of numbers his wife could remember was four"
+ },
+ {
+  "q": "يهدي اليابانيون شوكولاتة «كيت كات» لأن اسمها يشبه عبارة «ستفوز بالتأكيد». قبل أي مناسبة تُهدى للطلاب؟",
+  "a": "الامتحانات",
+  "src": [
+   "https://en.wikipedia.org/wiki/KitKat"
+  ],
+  "fact": "Good-luck gifts; the name echoes Kitto Katsu, surely win"
+ },
+ {
+  "q": "رفض الزبائن هذا الاختراع عام 1937، فاستأجر صاحبه ممثلين يدفعونه داخل المتجر حتى يقتنعوا! ما هو؟",
+  "a": "عربة التسوق",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shopping_cart"
+  ],
+  "fact": "Goldman hired models to push his invention around the store"
+ },
+ {
+  "q": "أوصى مخترع علبة شيبس مشهورة أن يُدفن جزء من رماده داخل واحدة منها، وهذا ما حدث! ما العلبة؟",
+  "a": "برينغلز",
+  "src": [
+   "https://en.wikipedia.org/wiki/Fred_Baur"
+  ],
+  "fact": "Some of Baur's ashes were buried in a Pringles can at his request"
+ },
+ {
+  "q": "حصلت الأمريكية ماري أندرسون عام 1903 على براءة قطعة تنقذك وأنت تسوق تحت المطر. ما هي؟",
+  "a": "مسّاحات الزجاج",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mary_Anderson_(inventor)"
+  ],
+  "fact": "Credited with the first operational windshield wiper (1903)"
+ },
+ {
+  "q": "في فجر 3 سبتمبر 1967 توقفت سيارات السويد كلها، ثم تحركت من جديد بعد تغيير كبير. ماذا تغيّر؟",
+  "a": "جهة السير في الشارع",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dagen_H"
+  ],
+  "fact": "Sweden switched from driving on the left-hand side to the right"
+ },
+ {
+  "q": "اخترعت مجلة «إيكونوميست» مؤشراً طريفاً يقارن عملات العالم بسعر أكلة واحدة في كل بلد. ما هي؟",
+  "a": "البيغ ماك",
+  "src": [
+   "https://en.wikipedia.org/wiki/Big_Mac_Index"
+  ],
+  "fact": "Price index published since 1986 by The Economist"
+ },
+ {
+  "q": "في كذبة أبريل 1957 عرضت BBC عائلة سويسرية تقطف من الأشجار أكلة لا تنبت أصلاً، وصدّق كثيرون! ما هي؟",
+  "a": "السباغيتي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax"
+  ],
+  "fact": "Hoax report showed a family harvesting spaghetti from trees"
+ },
+ {
+  "q": "شركة مشهورة قيل عام 2006 إنها أكبر صانع إطارات في العالم بالعدد، مع أن إطاراتها لا تركب على سيارة حقيقية! من هي؟",
+  "a": "ليغو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lego"
+  ],
+  "fact": "Could be considered the world's number-one tyre manufacturer, about 306 million a year"
+ },
+ {
+  "q": "مكسرات نحبها كلنا، تنمو حبة واحدة منها متدلية من أسفل ثمرة تشبه التفاحة. ما هي؟",
+  "a": "الكاجو",
+  "src": [
+   "https://en.wikipedia.org/wiki/Cashew"
+  ],
+  "fact": "The true fruit grows at the end of the cashew apple"
+ },
+ {
+  "q": "أكلة بحرية فاخرة اليوم، لكنها كانت في أمريكا الاستعمارية طعام الفقراء والخدم لكثرتها على الشاطئ. ما هي؟",
+  "a": "اللوبستر (الكركند)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lobster"
+  ],
+  "fact": "Extreme abundance led to a perception of lobster as a poverty food"
+ },
+ {
+  "q": "صُنع أول مكيف كهربائي حديث عام 1902 لأن الرطوبة كانت تفسد العمل، لا لراحة الناس. في أي مكان؟",
+  "a": "مطبعة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Air_conditioning",
+   "https://en.wikipedia.org/wiki/Willis_Carrier"
+  ],
+  "fact": "Carrier's installation stabilised paper dimensions and ink alignment in color printing"
+ },
+ {
+  "q": "سُئل اليابانيون عام 2000 عن أفضل اختراع ياباني في القرن العشرين، فلم يختاروا القطار السريع ولا الووكمان. ماذا اختاروا؟",
+  "a": "النودلز سريعة التحضير",
+  "src": [
+   "https://en.wikipedia.org/wiki/Instant_noodles"
+  ],
+  "fact": "Voted the best Japanese invention of the 20th century"
+ },
+ {
+  "q": "في جزيرة ياب، قطعة نقد ضخمة غرقت في البحر ومع ذلك ظل الناس يتعاملون بها! ممّ صُنعت نقودهم؟",
+  "a": "الحجارة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rai_stones"
+  ],
+  "fact": "A large rai sank to the sea floor but continued to be transacted"
+ },
+ {
+  "q": "تستخدمها في الكيك والآيس كريم، وهي في الأصل من قرون زهرة أوركيد. ما هي؟",
+  "a": "الفانيلا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vanilla"
+  ],
+  "fact": "A spice derived from orchids of the genus Vanilla"
+ },
+ {
+  "q": "سرق رجل بنكين عام 1995 بلا قناع، لأنه دهن وجهه بشيء وظن أن الكاميرات لن تراه! بماذا دهنه؟",
+  "a": "عصير الليمون",
+  "src": [
+   "https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies"
+  ],
+  "fact": "Covered their faces in lemon juice, believing it made them invisible to cameras"
+ },
+ {
+  "q": "رقم النحس في إيطاليا ليس 13، بل رقم تحذفه بعض الطائرات من صفوفها. ما هو؟",
+  "a": "17",
+  "src": [
+   "https://en.wikipedia.org/wiki/Heptadecaphobia"
+  ],
+  "fact": "XVII is an anagram of vixi; Alitalia planes omit row 17"
+ },
+ {
+  "q": "في مدينة واهاكا المكسيكية مسابقة كل ديسمبر لنحت تماثيل من نوع واحد من الخضار. ما هو؟",
+  "a": "الفجل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Night_of_the_Radishes"
+  ],
+  "fact": "Annual event in Oaxaca dedicated to the carving of oversized radishes"
+ },
+ {
+  "q": "كادت شركة «هوفر» البريطانية تنهار عام 1992 بسبب هدية مع كل مكنسة، قيمتها أغلى من المكنسة! ما الهدية؟",
+  "a": "تذاكر طيران",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hoover_free_flights_promotion"
+  ],
+  "fact": "Offered free airline tickets to buyers of its products"
+ },
+ {
+  "q": "أظهر إعلان لبيبسي في التسعينات جائزة مبالغاً فيها على سبيل المزاح، فاشترى شاب النقاط المطلوبة ورفع قضية ليأخذها! ما هي؟",
+  "a": "طائرة حربية",
+  "src": [
+   "https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc."
+  ],
+  "fact": "A Harrier jet shown in an ad for 7,000,000 Pepsi Points"
+ },
+ {
+  "q": "لون بني أحبه رسامو أوروبا قديماً، وسره المرعب أنه كان يُصنع من شيء مسحوب من مقابر مصر. ما هو؟",
+  "a": "المومياوات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mummy_brown"
+  ],
+  "fact": "Historical pigment made with mummified remains"
+ },
+ {
+  "q": "قبل النظارات الشمسية بقرون، لبس أصحاب مهنة في الصين نظارات من كوارتز داكن ليخفوا تعابير وجوههم. من هم؟",
+  "a": "القضاة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sunglasses"
+  ],
+  "fact": "Judges in Chinese courts used them to conceal their facial expressions"
+ },
+ {
+  "q": "أعجب الفرنسيون بمنديل يربطه جنود مرتزقة حول أعناقهم، فصار ربطة العنق الحديثة. من أي بلد كان الجنود؟",
+  "a": "كرواتيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Necktie"
+  ],
+  "fact": "Traces back to Croatian mercenaries serving in France"
+ },
+ {
+  "q": "«تشكن تيكا ماسالا» في كل مطعم هندي، لكن يُعتقد أنها وُلدت في بلد أوروبي. ما هو؟",
+  "a": "بريطانيا",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+  ],
+  "fact": "Thought to have been created in Britain, possibly in Glasgow"
+ },
+ {
+  "q": "التمبورا المقلية نظنها يابانية خالصة، لكن طريقتها وصلت إلى ناغازاكي في القرن 16 مع زوار من بلد أوروبي. ما هو؟",
+  "a": "البرتغال",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tempura"
+  ],
+  "fact": "Portuguese Jesuits brought the frying method in the 16th century"
+ },
+ {
+  "q": "قانون بريطاني حقيقي من عام 1986 يجرّم أن «تمسك هذا الكائن في ظروف مريبة»! ما هو؟",
+  "a": "سمك السلمون",
+  "src": [
+   "https://en.wikipedia.org/wiki/Salmon_Act_1986"
+  ],
+  "fact": "Illegal to handle salmon in suspicious circumstances"
+ },
+ {
+  "q": "جسر في بوسطن مقاس بوحدة غريبة اسمها «سموت»، وطوله 364 منها. من أين جاءت الوحدة؟",
+  "a": "طول طالب جامعي",
+  "src": [
+   "https://en.wikipedia.org/wiki/Smoot"
+  ],
+  "fact": "Oliver Smoot's height was used in 1958 to measure Harvard Bridge"
+ },
+ {
+  "q": "عام 2014 اكتشفت سكك حديد فرنسا أن ألفي قطار جديد فيها غلطة محرجة. ما هي؟",
+  "a": "أعرض من اللازم للمحطات",
+  "src": [
+   "https://en.wikipedia.org/wiki/SNCF"
+  ],
+  "fact": "2,000 new trains were too wide for many regional platforms"
+ },
+ {
+  "q": "عام 1990 انخلع زجاج قمرة طائرة بريطانية وسُحب الكابتن إلى الخارج، ومع ذلك نجا! كيف؟",
+  "a": "أمسكه المضيفون",
+  "src": [
+   "https://en.wikipedia.org/wiki/British_Airways_Flight_5390"
+  ],
+  "fact": "Flight attendants held on to the captain throughout the emergency landing"
+ },
+ {
+  "q": "سقطت جوليان كوبكه عام 1971 من ارتفاع 3 كيلومترات فوق الأمازون بعد تحطم طائرتها، ونجت! ماذا بقي مربوطاً بها؟",
+  "a": "مقعدها",
+  "src": [
+   "https://en.wikipedia.org/wiki/Juliane_Koepcke"
+  ],
+  "fact": "She fell 3,000 m while strapped to her row of seats"
+ },
+ {
+  "q": "كان جسم طائرة الكونكورد يتمدد من الحرارة فتظهر فجوة في قمرتها. ماذا حشر المهندسون فيها ذكرى في رحلات الوداع؟",
+  "a": "قبعاتهم",
+  "src": [
+   "https://en.wikipedia.org/wiki/Concorde"
+  ],
+  "fact": "Flight engineers placed their caps in the expanded gap"
+ },
+ {
+  "q": "«بيت نصيف» في جدة التاريخية اشتهر بلقب، لأنه كان الوحيد في البلد الذي يملك شيئاً أمام بابه. ما هو؟",
+  "a": "شجرة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nasseef_House"
+  ],
+  "fact": "Known as The House with the Tree, the only house in Balad that had one"
+ },
+ {
+  "q": "وزير مالية فرنسي بخيل في القرن 18، صار اسمه يُطلق على الصور السوداء الرخيصة التي تُظهر ظل الشخص. ما اسمه؟",
+  "a": "سيلويت (Silhouette)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Silhouette",
+   "https://en.wikipedia.org/wiki/Étienne_de_Silhouette"
+  ],
+  "fact": "Named after the French finance minister; associated with cheap things"
+ },
+ {
+  "q": "خرج مدير شركة غينيس للصيد عام 1951 واختلف مع رفاقه على سؤال، فولدت فكرة كتاب غينيس. عن أسرع ماذا سألوا؟",
+  "a": "طائر صيد",
+  "src": [
+   "https://en.wikipedia.org/wiki/Guinness_World_Records"
+  ],
+  "fact": "An argument over which was the fastest game bird in Europe"
+ },
+ {
+  "q": "رقائق «دوريتوس» وُلدت في مطعم داخل مكان لا تتوقعه. أين؟",
+  "a": "ديزني لاند",
+  "src": [
+   "https://en.wikipedia.org/wiki/Doritos"
+  ],
+  "fact": "The concept originated at a restaurant in Disneyland"
+ },
+ {
+  "q": "فرقة روك اشترطت في عقودها إزالة حبات إم آند إمز بلون معيّن، لتعرف هل قرأ المنظمون العقد كله! ما اللون؟",
+  "a": "البني",
+  "src": [
+   "https://en.wikipedia.org/wiki/Van_Halen"
+  ],
+  "fact": "All of the brown M&M's were to be removed; a check that the rider was read"
+ },
+ {
+  "q": "غسول الفم «ليسترين» لم يُصنع أصلاً للفم. ما كان استخدامه الأول؟",
+  "a": "تعقيم الجراحات",
+  "src": [
+   "https://en.wikipedia.org/wiki/Listerine"
+  ],
+  "fact": "Developed in 1879 as a surgical antiseptic"
+ },
+ {
+  "q": "كان والتر هنت مديوناً بـ15 دولاراً، فلوى سلكاً واخترع شيئاً نستخدمه حتى اليوم وباعه بـ400 دولار! ما هو؟",
+  "a": "دبوس الأمان",
+  "src": [
+   "https://en.wikipedia.org/wiki/Safety_pin"
+  ],
+  "fact": "Hunt invented it to pay a $15 debt; kept $385 of the $400"
+ },
+ {
+  "q": "ناطحة سحاب في لندن زجاجها مقوّس، فسبّبت عام 2013 ضرراً لسيارات واقفة في الشارع. كيف؟",
+  "a": "عكست أشعة الشمس عليها",
+  "src": [
+   "https://en.wikipedia.org/wiki/20_Fenchurch_Street"
+  ],
+  "fact": "Reflected beam of light up to six times brighter than direct sunlight damaged parked vehicles"
+ },
+ {
+  "q": "تتجعد أصابعك إذا طال بقاؤها في الماء، ودراسات ترى أن لهذا فائدة. ما هي؟",
+  "a": "تحسين المسكة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wrinkle"
+  ],
+  "fact": "A 2021 study found wrinkles decreased the force required to grip wet objects"
+ },
+ {
+  "q": "ترى وجهاً في الغيمة أو في مقبس الكهرباء! ما اسم هذه الظاهرة النفسية؟",
+  "a": "الباريدوليا (Pareidolia)",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pareidolia"
+  ],
+  "fact": "Seeing faces in cloud formations or inanimate objects"
+ },
+ {
+  "q": "أغلب «الواسابي» الذي يُقدم خارج اليابان ليس واسابي حقيقياً! من أي نبات يصنعونه؟",
+  "a": "فجل الخيل",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wasabi"
+  ],
+  "fact": "Western horseradish is widely used in place of wasabi"
+ },
+ {
+  "q": "قبل «باك مان» بسنوات، بدأت شركة نامكو بلعبتين فوق سطح متجر في اليابان. ماذا كانتا؟",
+  "a": "حصانين هزازين",
+  "src": [
+   "https://en.wikipedia.org/wiki/Namco"
+  ],
+  "fact": "Nakamura installed two hand-cranked rocking horses on a department store roof garden"
+ },
+ {
+  "q": "رأى مخترع في نينتندو رجلاً ملولاً يضغط أزرار جهاز في القطار، فخطرت له أول ألعابها المحمولة. ما الجهاز؟",
+  "a": "آلة حاسبة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Game_%26_Watch"
+  ],
+  "fact": "Gunpei Yokoi saw a bored businessman pressing buttons on a pocket calculator"
+ }
+]
