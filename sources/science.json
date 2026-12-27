@@ -176,14 +176,6 @@
   "fact": "The red-orange appearance of Mars is caused by iron(III) oxide (rust)"
  },
  {
-  "q": "سؤال فيه فخ: ما أقرب نجم إلى الأرض؟",
-  "a": "الشمس",
-  "src": [
-   "https://en.wikipedia.org/wiki/List_of_nearest_stars"
-  ],
-  "fact": "The list and maps of the nearest stars are centred on the Sun, the star at zero distance"
- },
- {
   "q": "صاح أرخميدس «وجدتها!» وركض من الفرحة كما تقول القصة. أين كان لحظة الاكتشاف؟",
   "a": "في حوض الاستحمام",
   "src": [
@@ -718,5 +710,13 @@
    "https://en.wikipedia.org/wiki/Ismail_al-Jazari"
   ],
   "fact": "Al-Jazari made the elephant clock and has been described as the father of robotics"
+ },
+ {
+  "q": "فاكهة اسمها بالإنجليزية ينتهي بكلمة «توت» (berry)، لكنها عند علماء النبات ليست توتاً، و«بذورها» على قشرتها! ما هي؟",
+  "a": "الفراولة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Strawberry"
+  ],
+  "fact": "Botanically not a berry; the apparent seeds on the outside are achenes"
  }
 ]

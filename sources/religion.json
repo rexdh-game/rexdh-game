@@ -8,36 +8,12 @@
   "fact": "Quran 34:14: a small creature gnawed the staff until Solomon's body fell."
  },
  {
-  "q": "أي طائر تعلّم منه ابن آدم كيف يدفن أخاه بعد أن قتله؟",
-  "a": "الغراب",
-  "src": [
-   "https://ar.wikipedia.org/wiki/قابيل_وهابيل"
-  ],
-  "fact": "Quran 5:31: God sent a raven scratching the earth to show him how to bury his brother."
- },
- {
   "q": "قطعة ملابس ظهرت في قصة يوسف عليه السلام ثلاث مرات: دم كاذب، ثم دليل براءة، ثم شفاء بصر أبيه. ما هي؟",
   "a": "القميص",
   "src": [
    "https://ar.wikipedia.org/wiki/سورة_يوسف"
   ],
   "fact": "The shirt of Joseph carried three signs in the surah."
- },
- {
-  "q": "من العبد الصالح الذي رافقه موسى عليه السلام ليتعلم منه، فخرق السفينة وأقام الجدار؟",
-  "a": "الخضر",
-  "src": [
-   "https://ar.wikipedia.org/wiki/الخضر"
-  ],
-  "fact": "Al-Khidr made a hole in the ship and set the wall upright in the story with Moses."
- },
- {
-  "q": "غني كانت مفاتيح خزائنه وحدها ثقيلة على مجموعة رجال أقوياء، ثم خسف الله به وبداره الأرض. من هو؟",
-  "a": "قارون",
-  "src": [
-   "https://ar.wikipedia.org/wiki/قارون"
-  ],
-  "fact": "Quran 28:76-81: Qarun's treasure keys burdened a band of strong men."
  },
  {
   "q": "غاب موسى عليه السلام للقاء ربه، فصنع رجل لبني إسرائيل عجلاً له خوار. بماذا يُعرف هذا الرجل؟",
@@ -104,30 +80,6 @@
   "fact": "Nine swords broke in Khalid's hand at Mu'tah."
  },
  {
-  "q": "صحابية شقّت حزامها نصفين لتربط به زاد النبي ﷺ وأبي بكر في الهجرة. من هي؟",
-  "a": "أسماء بنت أبي بكر",
-  "src": [
-   "https://ar.wikipedia.org/wiki/أسماء_بنت_أبي_بكر"
-  ],
-  "fact": "She tore her waist belt to tie the travel food, hence \"of the two belts\"."
- },
- {
-  "q": "صحابي نسي أكثر الناس اسمه واشتهر بكنيته، وسببها قطة صغيرة كان يحملها. من هو؟",
-  "a": "أبو هريرة",
-  "src": [
-   "https://en.wikipedia.org/wiki/Abu_Hurayra"
-  ],
-  "fact": "His kunya comes from a kitten he carried."
- },
- {
-  "q": "لقب يونس عليه السلام في القرآن «ذو النون». فما معنى «النون» هنا؟",
-  "a": "الحوت",
-  "src": [
-   "https://ar.wikipedia.org/wiki/يونس"
-  ],
-  "fact": "\"Al-Nun\" is the whale / big fish."
- },
- {
   "q": "وصف الله الجبال يوم القيامة بأنها تصير «كالعهن المنفوش». ما العهن؟",
   "a": "الصوف",
   "src": [
@@ -176,36 +128,12 @@
   "fact": "Malik, named in Quran 43:77, is the keeper of Hell."
  },
  {
-  "q": "قوم نحتوا بيوتهم في صخور الجبال، وكانت ناقة هي آيتهم فعقروها. من هم؟",
-  "a": "ثمود",
-  "src": [
-   "https://ar.wikipedia.org/wiki/ثمود"
-  ],
-  "fact": "Thamud carved homes in the mountains; prophet Salih was sent to them."
- },
- {
-  "q": "قوم اشتهروا بالغش في الكيل والميزان، فأرسل الله إليهم شعيباً عليه السلام. من هم؟",
-  "a": "أهل مدين",
-  "src": [
-   "https://ar.wikipedia.org/wiki/شعيب"
-  ],
-  "fact": "Shu'ayb warned Madyan against cheating in measure and weight."
- },
- {
   "q": "صحابي أقسم النبي ﷺ أن الشيطان ما لقيه في طريق إلا سلك طريقاً غيره. من هو؟",
   "a": "عمر بن الخطاب",
   "src": [
    "https://ar.wikipedia.org/wiki/عمر_بن_الخطاب"
   ],
   "fact": "Authentic hadith: Satan takes another path than Umar's."
- },
- {
-  "q": "اقترح سلمان الفارسي خطة دفاع لم تعرفها العرب، ففاجأت الأحزاب حول المدينة. ما الخطة؟",
-  "a": "حفر خندق",
-  "src": [
-   "https://ar.wikipedia.org/wiki/غزوة_الخندق"
-  ],
-  "fact": "Salman said Persians dug trenches when they feared cavalry."
  },
  {
   "q": "لهذا الجامع في إسطنبول ست مآذن، لكنه اشتهر بلون بلاطه من الداخل. ما لقبه المشهور؟",
@@ -230,14 +158,6 @@
    "https://ar.wikipedia.org/wiki/كسرى_الثاني"
   ],
   "fact": "Khosrow tore the letter."
- },
- {
-  "q": "كانت لقريش رحلتان مشهورتان للتجارة. رحلة الشتاء إلى اليمن، فإلى أين رحلة الصيف؟",
-  "a": "الشام",
-  "src": [
-   "https://ar.wikipedia.org/wiki/رحلة_الشتاء_والصيف"
-  ],
-  "fact": "Winter to Yemen, summer to al-Sham."
  },
  {
   "q": "كثيرون يظنون أن «أبابيل» اسم نوع من الطيور. فماذا تعني الكلمة فعلاً؟",
@@ -718,5 +638,85 @@
    "https://ar.wikipedia.org/wiki/سلمة_بن_الأكوع"
   ],
   "fact": "\"The best of our foot soldiers is Salama.\""
+ },
+ {
+  "q": "صحابي أعمى نزلت فيه بداية سورة «عبس» كما ذكر المفسرون، وكان يؤذن للنبي ﷺ. من هو؟",
+  "a": "عبد الله بن أم مكتوم",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%A3%D9%85_%D9%85%D9%83%D8%AA%D9%88%D9%85"
+  ],
+  "fact": "Blind companion about whom Surat Abasa was revealed"
+ },
+ {
+  "q": "صحابي قال النبي ﷺ إن عرش الرحمن اهتز لموته، وكان سيد الأوس. من هو؟",
+  "a": "سعد بن معاذ",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF_%D8%A8%D9%86_%D9%85%D8%B9%D8%A7%D8%B0"
+  ],
+  "fact": "The Throne shook at his death"
+ },
+ {
+  "q": "صحابي أخبره النبي ﷺ سراً بأسماء المنافقين، فلُقّب «صاحب السر». من هو؟",
+  "a": "حذيفة بن اليمان",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AD%D8%B0%D9%8A%D9%81%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D9%8A%D9%85%D8%A7%D9%86"
+  ],
+  "fact": "Known as the keeper of the secret of the Prophet"
+ },
+ {
+  "q": "أُعيد إلى قريش بعد صلح الحديبية فهرب، ثم أقام على طريق قوافلها ومعه عشرات المسلمين حتى ضاقت بهم. من هو؟",
+  "a": "أبو بصير",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D8%B5%D9%8A%D8%B1"
+  ],
+  "fact": "Settled at al-Is on the Meccan trade route with some 60-70 Muslims after Hudaybiyya"
+ },
+ {
+  "q": "أراد المشركون أخذ رأس الصحابي عاصم بن ثابت بعد استشهاده، فحماه الله بحشرات أبعدتهم عنه. ما هي؟",
+  "a": "الدبابير",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B5%D9%85_%D8%A8%D9%86_%D8%AB%D8%A7%D8%A8%D8%AA"
+  ],
+  "fact": "A swarm of hornets (al-dabr) protected his body"
+ },
+ {
+  "q": "أسير عند قريش طلب أن يصلي ركعتين قبل قتله، فصار أول من سنّ ذلك. من هو؟",
+  "a": "خبيب بن عدي",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D9%8A%D8%A8_%D8%A8%D9%86_%D8%B9%D8%AF%D9%8A"
+  ],
+  "fact": "First to establish praying two rakahs before being killed in captivity"
+ },
+ {
+  "q": "صحابي كتب إلى قريش سراً يحذرها قبل فتح مكة، فأُدركت المرأة والرسالة مخبأة في شعرها. من هو؟",
+  "a": "حاطب بن أبي بلتعة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%B7%D8%A8_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%A8%D9%84%D8%AA%D8%B9%D8%A9"
+  ],
+  "fact": "Letter to Quraysh was taken out of the woman's hair"
+ },
+ {
+  "q": "خرج عريساً إلى معركة أحد على عجل قبل أن يغتسل فاستُشهد، ولُقّب «غسيل الملائكة». من هو؟",
+  "a": "حنظلة بن أبي عامر",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%AD%D9%86%D8%B8%D9%84%D8%A9_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B9%D8%A7%D9%85%D8%B1"
+  ],
+  "fact": "Called the one washed by the angels, killed at Uhud"
+ },
+ {
+  "q": "سنة قحط شديد في خلافة عمر رضي الله عنه، اسودّت فيها الأرض حتى صارت كلون ما تتركه النار. ما اسمها؟",
+  "a": "عام الرمادة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D9%85_%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D8%A9"
+  ],
+  "fact": "Drought year named because the land turned black like ash"
+ },
+ {
+  "q": "ما السورة الوحيدة التي يرد لفظ الجلالة «الله» في كل آية من آياتها؟",
+  "a": "المجادلة",
+  "src": [
+   "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%AF%D9%84%D8%A9"
+  ],
+  "fact": "The only surah in which the name Allah occurs in every verse"
  }
 ]

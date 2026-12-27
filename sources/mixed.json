@@ -625,5 +625,21 @@
    "https://en.wikipedia.org/wiki/Pavlova_(dessert)"
   ],
   "fact": "Named after the Russian prima ballerina Anna Pavlova"
+ },
+ {
+  "q": "«باربي» و«كين» حبيبان في عالم الدمى، لكنهما سُمّيا على شخصين حقيقيين. ما صلة القرابة بينهما؟",
+  "a": "أخ وأخت",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ken_(doll)"
+  ],
+  "fact": "Named after the creator's son Kenneth, just as Barbie was named after her daughter"
+ },
+ {
+  "q": "حتى مخترع مكعب روبيك لم يعرف كيف يحله في البداية! كم احتاج تقريباً ليرتبه أول مرة؟",
+  "a": "شهراً",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
+  ],
+  "fact": "It took him about a month to solve his own creation"
  }
 ]

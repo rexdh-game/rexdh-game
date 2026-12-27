@@ -440,14 +440,6 @@
   "fact": "Kernel-level anti-cheat criticised as intrusive"
  },
  {
-  "q": "فريق KRÜ الأرجنتيني أسسه نجم كرة قدم سجّل أشهر هدف في تاريخ مانشستر سيتي. من هو؟",
-  "a": "سيرخيو أغويرو",
-  "src": [
-   "https://liquipedia.net/valorant/KR%C3%9C_Esports"
-  ],
-  "fact": "Founded by Sergio Aguero"
- },
- {
   "q": "بلجيكي من أصل مغربي لُقّب بـ«آلة الهيدشوت» من أيام كاونتر سترايك. من هو؟",
   "a": "سكريم (ScreaM)",
   "src": [
@@ -710,5 +702,13 @@
    "https://en.wikipedia.org/wiki/Valorant"
   ],
   "fact": "Surrender vote can be requested after 4 rounds"
+ },
+ {
+  "q": "قبل أن تعلن رايوت اسم «فالورانت»، شوّقت الناس للعبة عام 2019 باسم غامض مؤقت. ما هو؟",
+  "a": "Project A",
+  "src": [
+   "https://en.wikipedia.org/wiki/Valorant"
+  ],
+  "fact": "Teased under the tentative title Project A in October 2019"
  }
 ]

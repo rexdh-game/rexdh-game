@@ -96,22 +96,6 @@
   "fact": "Bitten on the left shoulder by the Uruguay striker at the 2014 World Cup"
  },
  {
-  "q": "ماذا ألبس أمير قطر ليونيل ميسي قبل أن يرفع كأس العالم 2022؟",
-  "a": "البشت",
-  "src": [
-   "https://en.wikipedia.org/wiki/Bisht_(clothing)"
-  ],
-  "fact": "The Emir of Qatar placed a bisht on Messi before he was handed the trophy"
- },
- {
-  "q": "كيف احتفلت السعودية رسمياً في اليوم التالي لفوزها على الأرجنتين في مونديال 2022؟",
-  "a": "إجازة رسمية",
-  "src": [
-   "https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team"
-  ],
-  "fact": "The Saudi King declared a holiday after the win"
- },
- {
   "q": "ملعب 974 في مونديال قطر 2022 صُمم ليُفكك بعد البطولة. ما الأشياء التي بُني منها؟",
   "a": "حاويات الشحن",
   "src": [
@@ -720,5 +704,21 @@
    "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
   ],
   "fact": "Colombia was originally chosen but withdrew largely for economic reasons"
+ },
+ {
+  "q": "حارس قصير خطف الأنظار في مونديال 1994 بقمصان فاقعة الألوان صممها بنفسه، وكان يلعب مهاجماً أيضاً. من هو؟",
+  "a": "خورخي كامبوس",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jorge_Campos"
+  ],
+  "fact": "His trademark self-designed bright kits; also played as a striker"
+ },
+ {
+  "q": "أُخرجت 36 مشجعة لهولندا من مباراة في مونديال 2010 بسبب لبسهن البرتقالي الموحد! بماذا اتهمهن المنظمون؟",
+  "a": "دعاية خفية لشركة",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ambush_marketing"
+  ],
+  "fact": "36 female fans in orange miniskirts were ejected for ambush marketing at the 2010 World Cup"
  }
 ]

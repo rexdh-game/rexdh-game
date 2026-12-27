@@ -371,14 +371,6 @@
   "fact": "The name was found in a dictionary won in a sprint race by Joe Foster as a boy"
  },
  {
-  "q": "بدأت قصة هذه الشركة بطائرة أهداها رئيس أمريكي للملك عبدالعزيز عام 1945. من الرئيس؟",
-  "a": "فرانكلين روزفلت",
-  "src": [
-   "https://en.wikipedia.org/wiki/Saudia"
-  ],
-  "fact": "Roosevelt presented a Douglas DC-3 as a gift to King Abdulaziz in 1945"
- },
- {
   "q": "هذه السيارة الصغيرة ثمرة تعاون مرسيدس مع شركة سويسرية لا علاقة لها بالسيارات. ما هي؟",
   "a": "سواتش (Swatch)",
   "src": [
@@ -722,5 +714,13 @@
    "https://en.wikipedia.org/wiki/Sharp_Corporation"
   ],
   "fact": "The Ever-Ready Sharp mechanical pencil of 1915 gave the company its name"
+ },
+ {
+  "q": "في معظم طائرات هذه الشركة مكان مخصص لا تجده عند أغلب شركات الطيران في العالم. ما هو؟",
+  "a": "مصلى",
+  "src": [
+   "https://en.wikipedia.org/wiki/Saudia"
+  ],
+  "fact": "Most aircraft offer onboard specialized prayer areas"
  }
 ]
